@@ -1,0 +1,220 @@
+{
+  "secCode": "618A",
+  "issuerName": "株式会社ＫＯＭＰＥＩＴＯ",
+  "updated_at": "2026/11/28 19:36 JST",
+  "latestDate": "2026-11-24",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "渡邉　瞬",
+      "shares": 2301600,
+      "ratio": 23.37,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "JICベンチャー・グロース・ファンド1号投資事業有限責任組合",
+      "shares": 1049580,
+      "ratio": 10.66,
+      "category": "government",
+      "category_label": "政府系・公的",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "IF Growth Opportunity Fund I, L.P.（常任代理人　SMBC日興証券株式会社）",
+      "shares": 896910,
+      "ratio": 9.11,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "ニッセイ・キャピタル7号投資事業有限責任組合",
+      "shares": 877310,
+      "ratio": 8.91,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "ニッセイ・キャピタル11号投資事業有限責任組合",
+      "shares": 744240,
+      "ratio": 7.56,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "ニッセイ・キャピタル9号投資事業有限責任組合",
+      "shares": 646450,
+      "ratio": 6.56,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "インキュベイトファンド2号投資事業有限責任組合",
+      "shares": 552370,
+      "ratio": 5.61,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "キユーピー株式会社",
+      "shares": 408240,
+      "ratio": 4.15,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "あおぞらHYBRID3号投資事業有限責任組合",
+      "shares": 305340,
+      "ratio": 3.1,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "鈴与株式会社",
+      "shares": 264670,
+      "ratio": 2.69,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 23.37,
+      "government": 10.66,
+      "securities": 9.11,
+      "other": 31.74,
+      "corporate": 6.84
+    },
+    "individual_total": 23.37,
+    "top10_total": 81.72
+  },
+  "history": [
+    {
+      "submitDate": "2026-11-24",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第14期(2025/09/01－2026/08/31)",
+      "docID": "S100ZJLJ",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "渡邉　瞬",
+          "shares": 2301600,
+          "ratio": 23.37,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "JICベンチャー・グロース・ファンド1号投資事業有限責任組合",
+          "shares": 1049580,
+          "ratio": 10.66,
+          "category": "government",
+          "category_label": "政府系・公的",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "IF Growth Opportunity Fund I, L.P.（常任代理人　SMBC日興証券株式会社）",
+          "shares": 896910,
+          "ratio": 9.11,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "ニッセイ・キャピタル7号投資事業有限責任組合",
+          "shares": 877310,
+          "ratio": 8.91,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "ニッセイ・キャピタル11号投資事業有限責任組合",
+          "shares": 744240,
+          "ratio": 7.56,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "ニッセイ・キャピタル9号投資事業有限責任組合",
+          "shares": 646450,
+          "ratio": 6.56,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "インキュベイトファンド2号投資事業有限責任組合",
+          "shares": 552370,
+          "ratio": 5.61,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "キユーピー株式会社",
+          "shares": 408240,
+          "ratio": 4.15,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "あおぞらHYBRID3号投資事業有限責任組合",
+          "shares": 305340,
+          "ratio": 3.1,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "鈴与株式会社",
+          "shares": 264670,
+          "ratio": 2.69,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 23.37,
+          "government": 10.66,
+          "securities": 9.11,
+          "other": 31.74,
+          "corporate": 6.84
+        },
+        "individual_total": 23.37,
+        "top10_total": 81.72
+      }
+    }
+  ]
+}

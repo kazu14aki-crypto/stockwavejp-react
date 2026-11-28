@@ -1,0 +1,216 @@
+{
+  "secCode": "6025",
+  "issuerName": "日本ＰＣサービス株式会社",
+  "updated_at": "2026/11/28 19:36 JST",
+  "latestDate": "2026-11-24",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "家喜　信行",
+      "shares": 658600,
+      "ratio": 37.85,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "榊原　暢宏",
+      "shares": 404800,
+      "ratio": 23.26,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "イノベーション・エンジン株式会社",
+      "shares": 129295,
+      "ratio": 7.43,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "ギグワークス株式会社",
+      "shares": 54000,
+      "ratio": 3.1,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "守屋　博隆",
+      "shares": 40900,
+      "ratio": 2.35,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "日本ＰＣサービス従業員持株会",
+      "shares": 38800,
+      "ratio": 2.23,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "清板　大亮",
+      "shares": 28200,
+      "ratio": 1.62,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "ＮＵＷＯＲＫＳ株式会社",
+      "shares": 19000,
+      "ratio": 1.09,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "古瀬　博",
+      "shares": 18600,
+      "ratio": 1.06,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "株式会社ＰＥＩ",
+      "shares": 18100,
+      "ratio": 1.04,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 66.14,
+      "corporate": 12.66,
+      "employee": 2.23
+    },
+    "individual_total": 66.14,
+    "top10_total": 81.03
+  },
+  "history": [
+    {
+      "submitDate": "2026-11-24",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第25期(2025/09/01－2026/08/31)",
+      "docID": "S100ZJKV",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "家喜　信行",
+          "shares": 658600,
+          "ratio": 37.85,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "榊原　暢宏",
+          "shares": 404800,
+          "ratio": 23.26,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "イノベーション・エンジン株式会社",
+          "shares": 129295,
+          "ratio": 7.43,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "ギグワークス株式会社",
+          "shares": 54000,
+          "ratio": 3.1,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "守屋　博隆",
+          "shares": 40900,
+          "ratio": 2.35,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "日本ＰＣサービス従業員持株会",
+          "shares": 38800,
+          "ratio": 2.23,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "清板　大亮",
+          "shares": 28200,
+          "ratio": 1.62,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "ＮＵＷＯＲＫＳ株式会社",
+          "shares": 19000,
+          "ratio": 1.09,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "古瀬　博",
+          "shares": 18600,
+          "ratio": 1.06,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "株式会社ＰＥＩ",
+          "shares": 18100,
+          "ratio": 1.04,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 66.14,
+          "corporate": 12.66,
+          "employee": 2.23
+        },
+        "individual_total": 66.14,
+        "top10_total": 81.03
+      }
+    }
+  ]
+}

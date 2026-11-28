@@ -1,0 +1,218 @@
+{
+  "secCode": "3991",
+  "issuerName": "ウォンテッドリー株式会社",
+  "updated_at": "2026/11/28 19:36 JST",
+  "latestDate": "2026-11-24",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "仲暁子",
+      "shares": 6481300,
+      "ratio": 68.17,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "株式会社サイバーエージェント",
+      "shares": 728500,
+      "ratio": 7.66,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "川田尚吾",
+      "shares": 547800,
+      "ratio": 5.76,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "CALLON SAM ANDERBERG",
+      "shares": 358300,
+      "ratio": 3.77,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "アーキタイプグループ株式会社",
+      "shares": 122500,
+      "ratio": 1.29,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "MSIP CLIENT SECURITIES\n（常任代理人 モルガン・スタンレーMUFG証券株式会社）",
+      "shares": 71100,
+      "ratio": 0.75,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "合同会社センス",
+      "shares": 67800,
+      "ratio": 0.71,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "金賢守",
+      "shares": 60000,
+      "ratio": 0.63,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "五味大輔",
+      "shares": 55900,
+      "ratio": 0.59,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "BNYM SA/NV FOR BNYM FOR BNYM GCM CLIENT ACCTS M ILM FE\n（常任代理人 株式会社三菱UFJ銀行）",
+      "shares": 48262,
+      "ratio": 0.51,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 75.15,
+      "corporate": 9.66,
+      "foreign": 4.28,
+      "securities": 0.75
+    },
+    "individual_total": 75.15,
+    "top10_total": 89.84
+  },
+  "history": [
+    {
+      "submitDate": "2026-11-24",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第16期(2025/09/01－2026/08/31)",
+      "docID": "S100ZJKG",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "仲暁子",
+          "shares": 6481300,
+          "ratio": 68.17,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "株式会社サイバーエージェント",
+          "shares": 728500,
+          "ratio": 7.66,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "川田尚吾",
+          "shares": 547800,
+          "ratio": 5.76,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "CALLON SAM ANDERBERG",
+          "shares": 358300,
+          "ratio": 3.77,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "アーキタイプグループ株式会社",
+          "shares": 122500,
+          "ratio": 1.29,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "MSIP CLIENT SECURITIES\n（常任代理人 モルガン・スタンレーMUFG証券株式会社）",
+          "shares": 71100,
+          "ratio": 0.75,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "合同会社センス",
+          "shares": 67800,
+          "ratio": 0.71,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "金賢守",
+          "shares": 60000,
+          "ratio": 0.63,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "五味大輔",
+          "shares": 55900,
+          "ratio": 0.59,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "BNYM SA/NV FOR BNYM FOR BNYM GCM CLIENT ACCTS M ILM FE\n（常任代理人 株式会社三菱UFJ銀行）",
+          "shares": 48262,
+          "ratio": 0.51,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 75.15,
+          "corporate": 9.66,
+          "foreign": 4.28,
+          "securities": 0.75
+        },
+        "individual_total": 75.15,
+        "top10_total": 89.84
+      }
+    }
+  ]
+}

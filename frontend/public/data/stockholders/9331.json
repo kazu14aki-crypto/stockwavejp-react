@@ -1,0 +1,218 @@
+{
+  "secCode": "9331",
+  "issuerName": "株式会社キャスター",
+  "updated_at": "2026/11/28 19:34 JST",
+  "latestDate": "2026-11-25",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社マネーフォワード",
+      "shares": 398000,
+      "ratio": 20.3,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "株式会社ブルーマンデイ",
+      "shares": 340000,
+      "ratio": 17.34,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "インキュベイトファンド２号投資事業有限責任組合",
+      "shares": 194763,
+      "ratio": 9.93,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "株式会社Wiz",
+      "shares": 167600,
+      "ratio": 8.55,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "WiL Fund Ⅱ, L.P.（常任代理人　大和証券株式会社）",
+      "shares": 110960,
+      "ratio": 5.66,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "大和証券株式会社横浜支店",
+      "shares": 67000,
+      "ratio": 3.42,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "中川 祥太",
+      "shares": 60000,
+      "ratio": 3.06,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "IF Growth Opportunity FundI,L.P.（常任代理人 SMBC日興証券株式会社）",
+      "shares": 56320,
+      "ratio": 2.87,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "グリーンコインベスト投資事業有限責任組合",
+      "shares": 56280,
+      "ratio": 2.87,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "鈴木 雅久",
+      "shares": 39200,
+      "ratio": 2.0,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 46.19,
+      "other": 12.8,
+      "securities": 11.95,
+      "individual": 5.06
+    },
+    "individual_total": 5.06,
+    "top10_total": 76.0
+  },
+  "history": [
+    {
+      "submitDate": "2026-11-25",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第12期(2025/09/01－2026/08/31)",
+      "docID": "S100ZDCW",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社マネーフォワード",
+          "shares": 398000,
+          "ratio": 20.3,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "株式会社ブルーマンデイ",
+          "shares": 340000,
+          "ratio": 17.34,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "インキュベイトファンド２号投資事業有限責任組合",
+          "shares": 194763,
+          "ratio": 9.93,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "株式会社Wiz",
+          "shares": 167600,
+          "ratio": 8.55,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "WiL Fund Ⅱ, L.P.（常任代理人　大和証券株式会社）",
+          "shares": 110960,
+          "ratio": 5.66,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "大和証券株式会社横浜支店",
+          "shares": 67000,
+          "ratio": 3.42,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "中川 祥太",
+          "shares": 60000,
+          "ratio": 3.06,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "IF Growth Opportunity FundI,L.P.（常任代理人 SMBC日興証券株式会社）",
+          "shares": 56320,
+          "ratio": 2.87,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "グリーンコインベスト投資事業有限責任組合",
+          "shares": 56280,
+          "ratio": 2.87,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "鈴木 雅久",
+          "shares": 39200,
+          "ratio": 2.0,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 46.19,
+          "other": 12.8,
+          "securities": 11.95,
+          "individual": 5.06
+        },
+        "individual_total": 5.06,
+        "top10_total": 76.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "secCode": "7373",
+  "issuerName": "株式会社アイドマ・ホールディングス",
+  "updated_at": "2026/11/28 19:33 JST",
+  "latestDate": "2026-11-27",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "ＪＰＭ株式会社",
+      "shares": 6000000,
+      "ratio": 41.61,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "三浦陽平",
+      "shares": 3317400,
+      "ratio": 23.01,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "株式会社日本カストディ銀行（信託口）",
+      "shares": 383700,
+      "ratio": 2.66,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "BBH CO FOR ARCUS JAPAN VALUE FUND（常任代理人　株式会社三菱UFJ銀行",
+      "shares": 322000,
+      "ratio": 2.23,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "三浦和広",
+      "shares": 269040,
+      "ratio": 1.87,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "JPモルガン証券株式会社",
+      "shares": 168131,
+      "ratio": 1.17,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "大和証券株式会社",
+      "shares": 143900,
+      "ratio": 1.0,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "MSIP CLIENT SECURITIES（常任代理人　モルガン・スタンレーMUFG証券株式会社）",
+      "shares": 129100,
+      "ratio": 0.9,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "BNY GCM CLIENT ACCOUNT JPRD AC ISG(FE-AC)（常任代理人　株式会社三菱UFJ銀行）",
+      "shares": 128737,
+      "ratio": 0.89,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "BNYM SA/NV FOR BNYM FOR BNYM GCM CLIENT ACCTS M ILM FE（常任代理人　株式会社三菱UFJ銀行）",
+      "shares": 108582,
+      "ratio": 0.75,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 41.61,
+      "individual": 24.88,
+      "trust": 2.66,
+      "foreign": 3.87,
+      "securities": 3.07
+    },
+    "individual_total": 24.88,
+    "top10_total": 76.09
+  },
+  "history": [
+    {
+      "submitDate": "2026-11-27",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第18期(2025/09/01－2026/08/31)",
+      "docID": "S100ZKN1",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "ＪＰＭ株式会社",
+          "shares": 6000000,
+          "ratio": 41.61,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "三浦陽平",
+          "shares": 3317400,
+          "ratio": 23.01,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "株式会社日本カストディ銀行（信託口）",
+          "shares": 383700,
+          "ratio": 2.66,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "BBH CO FOR ARCUS JAPAN VALUE FUND（常任代理人　株式会社三菱UFJ銀行",
+          "shares": 322000,
+          "ratio": 2.23,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "三浦和広",
+          "shares": 269040,
+          "ratio": 1.87,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "JPモルガン証券株式会社",
+          "shares": 168131,
+          "ratio": 1.17,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "大和証券株式会社",
+          "shares": 143900,
+          "ratio": 1.0,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "MSIP CLIENT SECURITIES（常任代理人　モルガン・スタンレーMUFG証券株式会社）",
+          "shares": 129100,
+          "ratio": 0.9,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "BNY GCM CLIENT ACCOUNT JPRD AC ISG(FE-AC)（常任代理人　株式会社三菱UFJ銀行）",
+          "shares": 128737,
+          "ratio": 0.89,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "BNYM SA/NV FOR BNYM FOR BNYM GCM CLIENT ACCTS M ILM FE（常任代理人　株式会社三菱UFJ銀行）",
+          "shares": 108582,
+          "ratio": 0.75,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 41.61,
+          "individual": 24.88,
+          "trust": 2.66,
+          "foreign": 3.87,
+          "securities": 3.07
+        },
+        "individual_total": 24.88,
+        "top10_total": 76.09
+      }
+    }
+  ]
+}

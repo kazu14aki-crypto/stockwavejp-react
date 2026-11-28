@@ -1,0 +1,220 @@
+{
+  "secCode": "9270",
+  "issuerName": "バリュエンスホールディングス株式会社",
+  "updated_at": "2026/11/28 19:36 JST",
+  "latestDate": "2026-11-24",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "ＳＦプロパティマネジメント株式会社",
+      "shares": 7368000,
+      "ratio": 55.89,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "嵜本　晋輔",
+      "shares": 617000,
+      "ratio": 4.68,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "嵜本　晃次",
+      "shares": 448000,
+      "ratio": 3.39,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "SIX SIS LTD.\n（常任代理人　株式会社三菱ＵＦＪ銀行）",
+      "shares": 407000,
+      "ratio": 3.09,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "TAKUMI CAPITAL MANAGEMENT MASTER FUND LP\n（常任代理人　香港上海銀行東京支店）",
+      "shares": 354000,
+      "ratio": 2.68,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "BNY GCM CLIENT ACCOUNT JPRD AC ISG (FE-AC)\n（常任代理人　株式会社三菱ＵＦＪ銀行）",
+      "shares": 312000,
+      "ratio": 2.37,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "MORGAN STANLEY & CO. LLC\n（常任代理人　モルガン・スタンレーＭＵＦＧ証券株式会社）",
+      "shares": 225000,
+      "ratio": 1.7,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "ＪＰモルガン証券株式会社",
+      "shares": 131000,
+      "ratio": 0.99,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "大和証券株式会社",
+      "shares": 113000,
+      "ratio": 0.85,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "BNYM SA/NV FOR BNYM FOR BNY GCM CLIENT ACCOUNTS M LSCB RD\n（常任代理人　株式会社三菱ＵＦＪ銀行）",
+      "shares": 89000,
+      "ratio": 0.67,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 55.89,
+      "individual": 8.07,
+      "financial": 5.77,
+      "foreign": 4.74,
+      "securities": 1.84
+    },
+    "individual_total": 8.07,
+    "top10_total": 76.31
+  },
+  "history": [
+    {
+      "submitDate": "2026-11-24",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第15期(2025/09/01－2026/08/31)",
+      "docID": "S100ZJA4",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "ＳＦプロパティマネジメント株式会社",
+          "shares": 7368000,
+          "ratio": 55.89,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "嵜本　晋輔",
+          "shares": 617000,
+          "ratio": 4.68,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "嵜本　晃次",
+          "shares": 448000,
+          "ratio": 3.39,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "SIX SIS LTD.\n（常任代理人　株式会社三菱ＵＦＪ銀行）",
+          "shares": 407000,
+          "ratio": 3.09,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "TAKUMI CAPITAL MANAGEMENT MASTER FUND LP\n（常任代理人　香港上海銀行東京支店）",
+          "shares": 354000,
+          "ratio": 2.68,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "BNY GCM CLIENT ACCOUNT JPRD AC ISG (FE-AC)\n（常任代理人　株式会社三菱ＵＦＪ銀行）",
+          "shares": 312000,
+          "ratio": 2.37,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "MORGAN STANLEY & CO. LLC\n（常任代理人　モルガン・スタンレーＭＵＦＧ証券株式会社）",
+          "shares": 225000,
+          "ratio": 1.7,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "ＪＰモルガン証券株式会社",
+          "shares": 131000,
+          "ratio": 0.99,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "大和証券株式会社",
+          "shares": 113000,
+          "ratio": 0.85,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "BNYM SA/NV FOR BNYM FOR BNY GCM CLIENT ACCOUNTS M LSCB RD\n（常任代理人　株式会社三菱ＵＦＪ銀行）",
+          "shares": 89000,
+          "ratio": 0.67,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 55.89,
+          "individual": 8.07,
+          "financial": 5.77,
+          "foreign": 4.74,
+          "securities": 1.84
+        },
+        "individual_total": 8.07,
+        "top10_total": 76.31
+      }
+    }
+  ]
+}

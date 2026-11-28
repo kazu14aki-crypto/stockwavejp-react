@@ -1,0 +1,222 @@
+{
+  "secCode": "4433",
+  "issuerName": "株式会社ヒト・コミュニケーションズ・ホールディングス",
+  "updated_at": "2026/11/28 19:33 JST",
+  "latestDate": "2026-11-26",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "野村信託銀行株式会社(信託口2052116)",
+      "shares": 4535000,
+      "ratio": 25.34,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "株式会社ダッチパートナーズ",
+      "shares": 2120000,
+      "ratio": 11.84,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "みずほ信託銀行株式会社有価証券管理信託0700026",
+      "shares": 1748000,
+      "ratio": 9.77,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "管理信託(A001)受託者 株式会社ＳＭＢＣ信託銀行",
+      "shares": 1428400,
+      "ratio": 7.98,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "三井住友信託銀行株式会社（信託口　甲１号）",
+      "shares": 1400000,
+      "ratio": 7.82,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "BNY GCM CLIENT ACCOUNT JPRD AC ISG(FE-AC) （常任代理人　株式会社三菱UFJ銀行）",
+      "shares": 716985,
+      "ratio": 4.01,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "日本マスタートラスト信託銀行株式会社(信託口)",
+      "shares": 579900,
+      "ratio": 3.24,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "安井　豊明",
+      "shares": 212000,
+      "ratio": 1.18,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "JPモルガン証券株式会社",
+      "shares": 83990,
+      "ratio": 0.47,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "野村證券株式会社",
+      "shares": 81029,
+      "ratio": 0.45,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "trust": 36.4,
+      "corporate": 12.29,
+      "financial": 17.75,
+      "foreign": 4.01,
+      "individual": 1.18,
+      "securities": 0.47
+    },
+    "individual_total": 1.18,
+    "top10_total": 72.1
+  },
+  "history": [
+    {
+      "submitDate": "2026-11-26",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第8期(2025/09/01－2026/08/31)",
+      "docID": "S100ZJZF",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "野村信託銀行株式会社(信託口2052116)",
+          "shares": 4535000,
+          "ratio": 25.34,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "株式会社ダッチパートナーズ",
+          "shares": 2120000,
+          "ratio": 11.84,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "みずほ信託銀行株式会社有価証券管理信託0700026",
+          "shares": 1748000,
+          "ratio": 9.77,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "管理信託(A001)受託者 株式会社ＳＭＢＣ信託銀行",
+          "shares": 1428400,
+          "ratio": 7.98,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "三井住友信託銀行株式会社（信託口　甲１号）",
+          "shares": 1400000,
+          "ratio": 7.82,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "BNY GCM CLIENT ACCOUNT JPRD AC ISG(FE-AC) （常任代理人　株式会社三菱UFJ銀行）",
+          "shares": 716985,
+          "ratio": 4.01,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "日本マスタートラスト信託銀行株式会社(信託口)",
+          "shares": 579900,
+          "ratio": 3.24,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "安井　豊明",
+          "shares": 212000,
+          "ratio": 1.18,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "JPモルガン証券株式会社",
+          "shares": 83990,
+          "ratio": 0.47,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "野村證券株式会社",
+          "shares": 81029,
+          "ratio": 0.45,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "trust": 36.4,
+          "corporate": 12.29,
+          "financial": 17.75,
+          "foreign": 4.01,
+          "individual": 1.18,
+          "securities": 0.47
+        },
+        "individual_total": 1.18,
+        "top10_total": 72.1
+      }
+    }
+  ]
+}

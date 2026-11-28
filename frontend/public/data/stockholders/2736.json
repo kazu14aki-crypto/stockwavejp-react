@@ -1,0 +1,220 @@
+{
+  "secCode": "2736",
+  "issuerName": "フェスタリアホールディングス株式会社",
+  "updated_at": "2026/11/28 19:34 JST",
+  "latestDate": "2026-11-25",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "貞松隆弥",
+      "shares": 717290,
+      "ratio": 20.01,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "貞松豊三",
+      "shares": 422935,
+      "ratio": 11.79,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "有限会社隆豊",
+      "shares": 168000,
+      "ratio": 4.68,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "BNYM AS AGT/CLTS NON TREATY JASDEC(常任代理人 株式会社三菱UFJ銀行)",
+      "shares": 137100,
+      "ratio": 3.82,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "貞松佑哉",
+      "shares": 125640,
+      "ratio": 3.5,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "株式会社十八親和銀行",
+      "shares": 108000,
+      "ratio": 3.01,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "貞翔持株会",
+      "shares": 71888,
+      "ratio": 2.0,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "貞松良成",
+      "shares": 45135,
+      "ratio": 1.25,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "貞松智子",
+      "shares": 45000,
+      "ratio": 1.25,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "中尾實郎",
+      "shares": 19200,
+      "ratio": 0.53,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 38.33,
+      "corporate": 4.68,
+      "foreign": 3.82,
+      "financial": 3.01,
+      "employee": 2.0
+    },
+    "individual_total": 38.33,
+    "top10_total": 51.84
+  },
+  "history": [
+    {
+      "submitDate": "2026-11-25",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第63期(2025/09/01－2026/08/31)",
+      "docID": "S100ZJWN",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "貞松隆弥",
+          "shares": 717290,
+          "ratio": 20.01,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "貞松豊三",
+          "shares": 422935,
+          "ratio": 11.79,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "有限会社隆豊",
+          "shares": 168000,
+          "ratio": 4.68,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "BNYM AS AGT/CLTS NON TREATY JASDEC(常任代理人 株式会社三菱UFJ銀行)",
+          "shares": 137100,
+          "ratio": 3.82,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "貞松佑哉",
+          "shares": 125640,
+          "ratio": 3.5,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "株式会社十八親和銀行",
+          "shares": 108000,
+          "ratio": 3.01,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "貞翔持株会",
+          "shares": 71888,
+          "ratio": 2.0,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "貞松良成",
+          "shares": 45135,
+          "ratio": 1.25,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "貞松智子",
+          "shares": 45000,
+          "ratio": 1.25,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "中尾實郎",
+          "shares": 19200,
+          "ratio": 0.53,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 38.33,
+          "corporate": 4.68,
+          "foreign": 3.82,
+          "financial": 3.01,
+          "employee": 2.0
+        },
+        "individual_total": 38.33,
+        "top10_total": 51.84
+      }
+    }
+  ]
+}

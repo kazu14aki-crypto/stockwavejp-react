@@ -1,0 +1,218 @@
+{
+  "secCode": "8783",
+  "issuerName": "ａｂｃ株式会社",
+  "updated_at": "2026/11/28 19:33 JST",
+  "latestDate": "2026-11-27",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "WOWOO PTE. LTD.（常任代理人　六川浩明）",
+      "shares": 3765600,
+      "ratio": 7.55,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "楽天証券株式会社共有口",
+      "shares": 1015900,
+      "ratio": 2.03,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "日本証券金融株式会社",
+      "shares": 825700,
+      "ratio": 1.65,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "山下　博",
+      "shares": 525400,
+      "ratio": 1.05,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "GCMホールディングス株式会社",
+      "shares": 500000,
+      "ratio": 1.0,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "NOMURA INTERNATIONAL PLC A/C JAPAN FLOW（常任代理人　野村證券株式会社）",
+      "shares": 388500,
+      "ratio": 0.77,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "木村　雄幸",
+      "shares": 291510,
+      "ratio": 0.58,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "施　北斗",
+      "shares": 291500,
+      "ratio": 0.58,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "片田　朋希",
+      "shares": 281850,
+      "ratio": 0.56,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "加藤　孝文",
+      "shares": 220300,
+      "ratio": 0.44,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 8.55,
+      "securities": 3.68,
+      "individual": 3.21,
+      "foreign": 0.77
+    },
+    "individual_total": 3.21,
+    "top10_total": 16.21
+  },
+  "history": [
+    {
+      "submitDate": "2026-11-27",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第26期(2025/09/01－2026/08/31)",
+      "docID": "S100ZKP1",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "WOWOO PTE. LTD.（常任代理人　六川浩明）",
+          "shares": 3765600,
+          "ratio": 7.55,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "楽天証券株式会社共有口",
+          "shares": 1015900,
+          "ratio": 2.03,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "日本証券金融株式会社",
+          "shares": 825700,
+          "ratio": 1.65,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "山下　博",
+          "shares": 525400,
+          "ratio": 1.05,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "GCMホールディングス株式会社",
+          "shares": 500000,
+          "ratio": 1.0,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "NOMURA INTERNATIONAL PLC A/C JAPAN FLOW（常任代理人　野村證券株式会社）",
+          "shares": 388500,
+          "ratio": 0.77,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "木村　雄幸",
+          "shares": 291510,
+          "ratio": 0.58,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "施　北斗",
+          "shares": 291500,
+          "ratio": 0.58,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "片田　朋希",
+          "shares": 281850,
+          "ratio": 0.56,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "加藤　孝文",
+          "shares": 220300,
+          "ratio": 0.44,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 8.55,
+          "securities": 3.68,
+          "individual": 3.21,
+          "foreign": 0.77
+        },
+        "individual_total": 3.21,
+        "top10_total": 16.21
+      }
+    }
+  ]
+}
