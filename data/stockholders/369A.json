@@ -1,0 +1,218 @@
+{
+  "secCode": "369A",
+  "issuerName": "株式会社エータイ",
+  "updated_at": "2026/11/28 19:34 JST",
+  "latestDate": "2026-11-26",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社エージーアイ",
+      "shares": 1450000,
+      "ratio": 34.15,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "樺山伸一",
+      "shares": 859400,
+      "ratio": 20.24,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "樺山玄基",
+      "shares": 280000,
+      "ratio": 6.59,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+      "shares": 130800,
+      "ratio": 3.08,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "楽天証券株式会社共有口",
+      "shares": 115800,
+      "ratio": 2.73,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "寺田　英司",
+      "shares": 107500,
+      "ratio": 2.53,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "野村信託銀行株式会社（投信口）",
+      "shares": 97000,
+      "ratio": 2.28,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "竹内　弘樹",
+      "shares": 42000,
+      "ratio": 0.99,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "株式会社日本カストディ銀行（信託口）",
+      "shares": 19100,
+      "ratio": 0.45,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "池森ベンチャーサポート合同会社",
+      "shares": 15400,
+      "ratio": 0.36,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 34.51,
+      "individual": 30.35,
+      "trust": 5.81,
+      "securities": 2.73
+    },
+    "individual_total": 30.35,
+    "top10_total": 73.4
+  },
+  "history": [
+    {
+      "submitDate": "2026-11-26",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第22期(2025/09/01－2026/08/31)",
+      "docID": "S100ZK71",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社エージーアイ",
+          "shares": 1450000,
+          "ratio": 34.15,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "樺山伸一",
+          "shares": 859400,
+          "ratio": 20.24,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "樺山玄基",
+          "shares": 280000,
+          "ratio": 6.59,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+          "shares": 130800,
+          "ratio": 3.08,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "楽天証券株式会社共有口",
+          "shares": 115800,
+          "ratio": 2.73,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "寺田　英司",
+          "shares": 107500,
+          "ratio": 2.53,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "野村信託銀行株式会社（投信口）",
+          "shares": 97000,
+          "ratio": 2.28,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "竹内　弘樹",
+          "shares": 42000,
+          "ratio": 0.99,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "株式会社日本カストディ銀行（信託口）",
+          "shares": 19100,
+          "ratio": 0.45,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "池森ベンチャーサポート合同会社",
+          "shares": 15400,
+          "ratio": 0.36,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 34.51,
+          "individual": 30.35,
+          "trust": 5.81,
+          "securities": 2.73
+        },
+        "individual_total": 30.35,
+        "top10_total": 73.4
+      }
+    }
+  ]
+}

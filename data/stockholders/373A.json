@@ -1,0 +1,218 @@
+{
+  "secCode": "373A",
+  "issuerName": "株式会社リップス",
+  "updated_at": "2026/11/28 19:35 JST",
+  "latestDate": "2026-11-25",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社Akeru",
+      "shares": 1050000,
+      "ratio": 40.58,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "的場　隆光",
+      "shares": 223000,
+      "ratio": 8.62,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "楽天証券株式会社共有口",
+      "shares": 93700,
+      "ratio": 3.62,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "阪田　和弘",
+      "shares": 90500,
+      "ratio": 3.5,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "株式会社日本カストディ銀行（信託口）",
+      "shares": 87700,
+      "ratio": 3.39,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "渡辺　渚",
+      "shares": 76700,
+      "ratio": 2.96,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "花光　雅丸",
+      "shares": 64200,
+      "ratio": 2.48,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "三菱UFJeスマート証券株式会社",
+      "shares": 58800,
+      "ratio": 2.27,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "株式会社SBI証券",
+      "shares": 53704,
+      "ratio": 2.08,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "渡辺　健太",
+      "shares": 50600,
+      "ratio": 1.96,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 40.58,
+      "individual": 19.52,
+      "securities": 7.97,
+      "trust": 3.39
+    },
+    "individual_total": 19.52,
+    "top10_total": 71.46
+  },
+  "history": [
+    {
+      "submitDate": "2026-11-25",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第19期(2025/09/01－2026/08/31)",
+      "docID": "S100ZJGN",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社Akeru",
+          "shares": 1050000,
+          "ratio": 40.58,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "的場　隆光",
+          "shares": 223000,
+          "ratio": 8.62,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "楽天証券株式会社共有口",
+          "shares": 93700,
+          "ratio": 3.62,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "阪田　和弘",
+          "shares": 90500,
+          "ratio": 3.5,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "株式会社日本カストディ銀行（信託口）",
+          "shares": 87700,
+          "ratio": 3.39,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "渡辺　渚",
+          "shares": 76700,
+          "ratio": 2.96,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "花光　雅丸",
+          "shares": 64200,
+          "ratio": 2.48,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "三菱UFJeスマート証券株式会社",
+          "shares": 58800,
+          "ratio": 2.27,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "株式会社SBI証券",
+          "shares": 53704,
+          "ratio": 2.08,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "渡辺　健太",
+          "shares": 50600,
+          "ratio": 1.96,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 40.58,
+          "individual": 19.52,
+          "securities": 7.97,
+          "trust": 3.39
+        },
+        "individual_total": 19.52,
+        "top10_total": 71.46
+      }
+    }
+  ]
+}

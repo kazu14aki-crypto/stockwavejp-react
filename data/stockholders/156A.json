@@ -1,0 +1,222 @@
+{
+  "secCode": "156A",
+  "issuerName": "マテリアルグループ株式会社",
+  "updated_at": "2026/11/28 19:36 JST",
+  "latestDate": "2026-11-24",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "戦略PR投資事業有限責任組合",
+      "shares": 2842856,
+      "ratio": 30.07,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "10X Investment Ltd.",
+      "shares": 916471,
+      "ratio": 9.69,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "金山　卓真",
+      "shares": 508986,
+      "ratio": 5.38,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "青﨑　曹",
+      "shares": 281831,
+      "ratio": 2.98,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "上田八木短資株式会社",
+      "shares": 277200,
+      "ratio": 2.93,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "吉田　和樹",
+      "shares": 243487,
+      "ratio": 2.58,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "Retweet and Share Ltd.",
+      "shares": 238409,
+      "ratio": 2.52,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "株式会社日本カストディ銀行（信託口）",
+      "shares": 178300,
+      "ratio": 1.89,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "NOMURA PB NOMINEES LIMITED OMNIBUS-MARGIN(CASHPB)\n（常任代理人　野村證券株式会社）",
+      "shares": 115400,
+      "ratio": 1.22,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "大和証券株式会社",
+      "shares": 110500,
+      "ratio": 1.17,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "other": 30.07,
+      "foreign": 13.43,
+      "individual": 10.94,
+      "corporate": 2.93,
+      "trust": 1.89,
+      "securities": 1.17
+    },
+    "individual_total": 10.94,
+    "top10_total": 60.43
+  },
+  "history": [
+    {
+      "submitDate": "2026-11-24",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第13期(2025/09/01－2026/08/31)",
+      "docID": "S100ZJMQ",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "戦略PR投資事業有限責任組合",
+          "shares": 2842856,
+          "ratio": 30.07,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "10X Investment Ltd.",
+          "shares": 916471,
+          "ratio": 9.69,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "金山　卓真",
+          "shares": 508986,
+          "ratio": 5.38,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "青﨑　曹",
+          "shares": 281831,
+          "ratio": 2.98,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "上田八木短資株式会社",
+          "shares": 277200,
+          "ratio": 2.93,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "吉田　和樹",
+          "shares": 243487,
+          "ratio": 2.58,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "Retweet and Share Ltd.",
+          "shares": 238409,
+          "ratio": 2.52,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "株式会社日本カストディ銀行（信託口）",
+          "shares": 178300,
+          "ratio": 1.89,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "NOMURA PB NOMINEES LIMITED OMNIBUS-MARGIN(CASHPB)\n（常任代理人　野村證券株式会社）",
+          "shares": 115400,
+          "ratio": 1.22,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "大和証券株式会社",
+          "shares": 110500,
+          "ratio": 1.17,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "other": 30.07,
+          "foreign": 13.43,
+          "individual": 10.94,
+          "corporate": 2.93,
+          "trust": 1.89,
+          "securities": 1.17
+        },
+        "individual_total": 10.94,
+        "top10_total": 60.43
+      }
+    }
+  ]
+}

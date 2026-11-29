@@ -1,0 +1,216 @@
+{
+  "secCode": "9264",
+  "issuerName": "ポエック株式会社",
+  "updated_at": "2026/11/28 19:35 JST",
+  "latestDate": "2026-11-25",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "来山　哲二",
+      "shares": 590100,
+      "ratio": 13.05,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "東洋額装株式会社",
+      "shares": 200000,
+      "ratio": 4.42,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "来山　美佐子",
+      "shares": 136800,
+      "ratio": 3.03,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "宮地　治夫",
+      "shares": 108600,
+      "ratio": 2.4,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "小林　正明",
+      "shares": 80000,
+      "ratio": 1.77,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "ポエック従業員持株会",
+      "shares": 67154,
+      "ratio": 1.49,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "岡部　寛",
+      "shares": 66300,
+      "ratio": 1.47,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "藤田　砂智",
+      "shares": 48600,
+      "ratio": 1.07,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "株式会社ケンセイ舎",
+      "shares": 48000,
+      "ratio": 1.06,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "市川　博久",
+      "shares": 44100,
+      "ratio": 0.98,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 23.77,
+      "corporate": 5.48,
+      "employee": 1.49
+    },
+    "individual_total": 23.77,
+    "top10_total": 30.74
+  },
+  "history": [
+    {
+      "submitDate": "2026-11-25",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第38期(2025/09/01－2026/08/31)",
+      "docID": "S100ZJR7",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "来山　哲二",
+          "shares": 590100,
+          "ratio": 13.05,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "東洋額装株式会社",
+          "shares": 200000,
+          "ratio": 4.42,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "来山　美佐子",
+          "shares": 136800,
+          "ratio": 3.03,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "宮地　治夫",
+          "shares": 108600,
+          "ratio": 2.4,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "小林　正明",
+          "shares": 80000,
+          "ratio": 1.77,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "ポエック従業員持株会",
+          "shares": 67154,
+          "ratio": 1.49,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "岡部　寛",
+          "shares": 66300,
+          "ratio": 1.47,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "藤田　砂智",
+          "shares": 48600,
+          "ratio": 1.07,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "株式会社ケンセイ舎",
+          "shares": 48000,
+          "ratio": 1.06,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "市川　博久",
+          "shares": 44100,
+          "ratio": 0.98,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 23.77,
+          "corporate": 5.48,
+          "employee": 1.49
+        },
+        "individual_total": 23.77,
+        "top10_total": 30.74
+      }
+    }
+  ]
+}

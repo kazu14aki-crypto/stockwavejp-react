@@ -1,0 +1,218 @@
+{
+  "secCode": "8904",
+  "issuerName": "株式会社ＡＶＡＮＴＩＡ",
+  "updated_at": "2026/11/28 19:34 JST",
+  "latestDate": "2026-11-26",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社ＳＫエイト",
+      "shares": 4030400,
+      "ratio": 27.79,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "沢田康成",
+      "shares": 392400,
+      "ratio": 2.7,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "ＡＶＡＮＴＩＡはなみずき持株会",
+      "shares": 202800,
+      "ratio": 1.39,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "株式会社三菱ＵＦＪ銀行",
+      "shares": 192000,
+      "ratio": 1.32,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "株式会社十六銀行",
+      "shares": 160000,
+      "ratio": 1.1,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "株式会社ＬＩＸＩＬ",
+      "shares": 144000,
+      "ratio": 0.99,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "株式会社あいち銀行",
+      "shares": 136000,
+      "ratio": 0.93,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "海老澤孝樹",
+      "shares": 132800,
+      "ratio": 0.91,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "ＡＶＡＮＴＩＡ従業員持株会",
+      "shares": 115187,
+      "ratio": 0.79,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "松井建設株式会社",
+      "shares": 101800,
+      "ratio": 0.7,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 29.48,
+      "individual": 3.61,
+      "employee": 2.18,
+      "financial": 3.35
+    },
+    "individual_total": 3.61,
+    "top10_total": 38.62
+  },
+  "history": [
+    {
+      "submitDate": "2026-11-26",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第37期(2025/09/01－2026/08/31)",
+      "docID": "S100ZK88",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社ＳＫエイト",
+          "shares": 4030400,
+          "ratio": 27.79,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "沢田康成",
+          "shares": 392400,
+          "ratio": 2.7,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "ＡＶＡＮＴＩＡはなみずき持株会",
+          "shares": 202800,
+          "ratio": 1.39,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "株式会社三菱ＵＦＪ銀行",
+          "shares": 192000,
+          "ratio": 1.32,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "株式会社十六銀行",
+          "shares": 160000,
+          "ratio": 1.1,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "株式会社ＬＩＸＩＬ",
+          "shares": 144000,
+          "ratio": 0.99,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "株式会社あいち銀行",
+          "shares": 136000,
+          "ratio": 0.93,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "海老澤孝樹",
+          "shares": 132800,
+          "ratio": 0.91,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "ＡＶＡＮＴＩＡ従業員持株会",
+          "shares": 115187,
+          "ratio": 0.79,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "松井建設株式会社",
+          "shares": 101800,
+          "ratio": 0.7,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 29.48,
+          "individual": 3.61,
+          "employee": 2.18,
+          "financial": 3.35
+        },
+        "individual_total": 3.61,
+        "top10_total": 38.62
+      }
+    }
+  ]
+}

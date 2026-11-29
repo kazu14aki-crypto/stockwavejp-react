@@ -1,0 +1,218 @@
+{
+  "secCode": "4199",
+  "issuerName": "ワンダープラネット株式会社",
+  "updated_at": "2026/11/28 19:36 JST",
+  "latestDate": "2026-11-24",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "常川友樹",
+      "shares": 356000,
+      "ratio": 13.97,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "Happy Elements株式会社",
+      "shares": 350000,
+      "ratio": 13.73,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "石川篤",
+      "shares": 225000,
+      "ratio": 8.84,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "久手堅憲彦",
+      "shares": 106000,
+      "ratio": 4.14,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "ユナイテッド株式会社",
+      "shares": 90000,
+      "ratio": 3.54,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "松井証券株式会社",
+      "shares": 76000,
+      "ratio": 2.98,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "モルガン・スタンレーMUFG証券株式会社",
+      "shares": 75000,
+      "ratio": 2.93,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "松本光雄",
+      "shares": 71000,
+      "ratio": 2.79,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "LINE Ventures Japan有限責任事業組合",
+      "shares": 60000,
+      "ratio": 2.35,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "佐藤彰紀",
+      "shares": 51000,
+      "ratio": 1.98,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 31.72,
+      "corporate": 17.27,
+      "securities": 5.91,
+      "other": 2.35
+    },
+    "individual_total": 31.72,
+    "top10_total": 57.25
+  },
+  "history": [
+    {
+      "submitDate": "2026-11-24",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第14期(2025/09/01－2026/08/31)",
+      "docID": "S100ZJG5",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "常川友樹",
+          "shares": 356000,
+          "ratio": 13.97,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "Happy Elements株式会社",
+          "shares": 350000,
+          "ratio": 13.73,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "石川篤",
+          "shares": 225000,
+          "ratio": 8.84,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "久手堅憲彦",
+          "shares": 106000,
+          "ratio": 4.14,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "ユナイテッド株式会社",
+          "shares": 90000,
+          "ratio": 3.54,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "松井証券株式会社",
+          "shares": 76000,
+          "ratio": 2.98,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "モルガン・スタンレーMUFG証券株式会社",
+          "shares": 75000,
+          "ratio": 2.93,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "松本光雄",
+          "shares": 71000,
+          "ratio": 2.79,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "LINE Ventures Japan有限責任事業組合",
+          "shares": 60000,
+          "ratio": 2.35,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "佐藤彰紀",
+          "shares": 51000,
+          "ratio": 1.98,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 31.72,
+          "corporate": 17.27,
+          "securities": 5.91,
+          "other": 2.35
+        },
+        "individual_total": 31.72,
+        "top10_total": 57.25
+      }
+    }
+  ]
+}

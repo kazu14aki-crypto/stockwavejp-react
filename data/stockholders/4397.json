@@ -1,0 +1,222 @@
+{
+  "secCode": "4397",
+  "issuerName": "株式会社チームスピリット",
+  "updated_at": "2026/11/28 19:35 JST",
+  "latestDate": "2026-11-25",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "荻島　浩司",
+      "shares": 3628600,
+      "ratio": 23.84,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "Draper Nexus Technology Partners 2号投資事業有限責任組合",
+      "shares": 1532800,
+      "ratio": 10.07,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "INTERACTIVE BROKERS LLC\n\n \n\n（常任代理人　インタラクティブ・ブローカーズ証券株式会社）",
+      "shares": 1388700,
+      "ratio": 9.12,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "JPMSLLC CLIENT ASSETS SK JPY\n\n \n\n（常任代理人　シティバンク、エヌ・エイ東京支店）",
+      "shares": 432000,
+      "ratio": 2.84,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "BNY GCM CLIENT ACCOUNT JPRD AC ISG(FE-AC)\n\n \n\n（常任代理人　株式会社三菱UFJ銀行）",
+      "shares": 231162,
+      "ratio": 1.52,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "楽天証券株式会社　共有口",
+      "shares": 201800,
+      "ratio": 1.33,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "チームスピリット従業員持株会",
+      "shares": 184351,
+      "ratio": 1.21,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "有本　陽助",
+      "shares": 175000,
+      "ratio": 1.15,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "大田　宜明",
+      "shares": 145700,
+      "ratio": 0.96,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "BNP PARIBAS FINANCIAL MARKETS\n\n \n\n（常任代理人　BNPパリバ証券株式会社）",
+      "shares": 139800,
+      "ratio": 0.92,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 25.95,
+      "other": 10.07,
+      "securities": 11.37,
+      "corporate": 2.84,
+      "foreign": 1.52,
+      "employee": 1.21
+    },
+    "individual_total": 25.95,
+    "top10_total": 52.96
+  },
+  "history": [
+    {
+      "submitDate": "2026-11-25",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第30期(2025/09/01－2026/08/31)",
+      "docID": "S100ZJO4",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "荻島　浩司",
+          "shares": 3628600,
+          "ratio": 23.84,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "Draper Nexus Technology Partners 2号投資事業有限責任組合",
+          "shares": 1532800,
+          "ratio": 10.07,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "INTERACTIVE BROKERS LLC\n\n \n\n（常任代理人　インタラクティブ・ブローカーズ証券株式会社）",
+          "shares": 1388700,
+          "ratio": 9.12,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "JPMSLLC CLIENT ASSETS SK JPY\n\n \n\n（常任代理人　シティバンク、エヌ・エイ東京支店）",
+          "shares": 432000,
+          "ratio": 2.84,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "BNY GCM CLIENT ACCOUNT JPRD AC ISG(FE-AC)\n\n \n\n（常任代理人　株式会社三菱UFJ銀行）",
+          "shares": 231162,
+          "ratio": 1.52,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "楽天証券株式会社　共有口",
+          "shares": 201800,
+          "ratio": 1.33,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "チームスピリット従業員持株会",
+          "shares": 184351,
+          "ratio": 1.21,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "有本　陽助",
+          "shares": 175000,
+          "ratio": 1.15,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "大田　宜明",
+          "shares": 145700,
+          "ratio": 0.96,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "BNP PARIBAS FINANCIAL MARKETS\n\n \n\n（常任代理人　BNPパリバ証券株式会社）",
+          "shares": 139800,
+          "ratio": 0.92,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 25.95,
+          "other": 10.07,
+          "securities": 11.37,
+          "corporate": 2.84,
+          "foreign": 1.52,
+          "employee": 1.21
+        },
+        "individual_total": 25.95,
+        "top10_total": 52.96
+      }
+    }
+  ]
+}

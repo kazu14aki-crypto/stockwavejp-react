@@ -1,0 +1,218 @@
+{
+  "secCode": "3440",
+  "issuerName": "日創グループ株式会社",
+  "updated_at": "2026/11/28 19:34 JST",
+  "latestDate": "2026-11-25",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "NTi company株式会社",
+      "shares": 1191400,
+      "ratio": 18.55,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "石田 洋子",
+      "shares": 843400,
+      "ratio": 13.13,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "石田 徹",
+      "shares": 513600,
+      "ratio": 7.99,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "井上 亜希",
+      "shares": 372000,
+      "ratio": 5.79,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "株式会社福岡銀行",
+      "shares": 192000,
+      "ratio": 2.99,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "INTERACTIVE BROKERS LLC\n（常任代理人　インタラクティブ・ブローカーズ証券株式会社）",
+      "shares": 189900,
+      "ratio": 2.95,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "山崎 勝明",
+      "shares": 170000,
+      "ratio": 2.64,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "株式会社商工組合中央金庫",
+      "shares": 128000,
+      "ratio": 1.99,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "大里 和生",
+      "shares": 93600,
+      "ratio": 1.45,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "MSIP CLIENT SECURITIES\n（常任代理人　モルガン・スタンレーMUFG証券株式会社）",
+      "shares": 60300,
+      "ratio": 0.93,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 20.54,
+      "individual": 31.0,
+      "financial": 2.99,
+      "securities": 3.88
+    },
+    "individual_total": 31.0,
+    "top10_total": 58.41
+  },
+  "history": [
+    {
+      "submitDate": "2026-11-25",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第43期(2025/09/01－2026/08/31)",
+      "docID": "S100ZJO1",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "NTi company株式会社",
+          "shares": 1191400,
+          "ratio": 18.55,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "石田 洋子",
+          "shares": 843400,
+          "ratio": 13.13,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "石田 徹",
+          "shares": 513600,
+          "ratio": 7.99,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "井上 亜希",
+          "shares": 372000,
+          "ratio": 5.79,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "株式会社福岡銀行",
+          "shares": 192000,
+          "ratio": 2.99,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "INTERACTIVE BROKERS LLC\n（常任代理人　インタラクティブ・ブローカーズ証券株式会社）",
+          "shares": 189900,
+          "ratio": 2.95,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "山崎 勝明",
+          "shares": 170000,
+          "ratio": 2.64,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "株式会社商工組合中央金庫",
+          "shares": 128000,
+          "ratio": 1.99,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "大里 和生",
+          "shares": 93600,
+          "ratio": 1.45,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "MSIP CLIENT SECURITIES\n（常任代理人　モルガン・スタンレーMUFG証券株式会社）",
+          "shares": 60300,
+          "ratio": 0.93,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 20.54,
+          "individual": 31.0,
+          "financial": 2.99,
+          "securities": 3.88
+        },
+        "individual_total": 31.0,
+        "top10_total": 58.41
+      }
+    }
+  ]
+}

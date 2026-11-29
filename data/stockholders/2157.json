@@ -1,0 +1,218 @@
+{
+  "secCode": "2157",
+  "issuerName": "株式会社コシダカホールディングス",
+  "updated_at": "2026/11/28 19:34 JST",
+  "latestDate": "2026-11-26",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社ヨウザン",
+      "shares": 22578000,
+      "ratio": 25.59,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "株式会社ふくる",
+      "shares": 8368000,
+      "ratio": 9.48,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+      "shares": 4859200,
+      "ratio": 5.5,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "NORTHERN TRUST CO.（AVFC）RE FIDELITY FUNDS（常任代理人　香港上海銀行東京支店カストディ業務部）",
+      "shares": 2823302,
+      "ratio": 3.2,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "UBS AG SINGAPORE （常任代理人　シティバンク、エヌ・エイ東京支店）",
+      "shares": 1359100,
+      "ratio": 1.54,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "株式会社日本カストディ銀行（信託E口）",
+      "shares": 1355680,
+      "ratio": 1.53,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "INTERACTIVE BROKERS LLC （常任代理人　インタラクティブ・ブローカーズ証券株式会社）",
+      "shares": 1342000,
+      "ratio": 1.52,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "BNY GCM CLIENT ACCOUNT JPRD AC ISG（FE-AC） （常任代理人　株式会社三菱UFJ決済事業部）",
+      "shares": 1205454,
+      "ratio": 1.36,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "株式会社日本カストディ銀行（信託口）",
+      "shares": 1090800,
+      "ratio": 1.23,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "BNPパリバ証券株式会社",
+      "shares": 985400,
+      "ratio": 1.11,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 35.07,
+      "trust": 8.26,
+      "foreign": 6.1,
+      "securities": 2.63
+    },
+    "individual_total": 0,
+    "top10_total": 52.06
+  },
+  "history": [
+    {
+      "submitDate": "2026-11-26",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第57期(2025/09/01－2026/08/31)",
+      "docID": "S100ZK22",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社ヨウザン",
+          "shares": 22578000,
+          "ratio": 25.59,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "株式会社ふくる",
+          "shares": 8368000,
+          "ratio": 9.48,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+          "shares": 4859200,
+          "ratio": 5.5,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "NORTHERN TRUST CO.（AVFC）RE FIDELITY FUNDS（常任代理人　香港上海銀行東京支店カストディ業務部）",
+          "shares": 2823302,
+          "ratio": 3.2,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "UBS AG SINGAPORE （常任代理人　シティバンク、エヌ・エイ東京支店）",
+          "shares": 1359100,
+          "ratio": 1.54,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "株式会社日本カストディ銀行（信託E口）",
+          "shares": 1355680,
+          "ratio": 1.53,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "INTERACTIVE BROKERS LLC （常任代理人　インタラクティブ・ブローカーズ証券株式会社）",
+          "shares": 1342000,
+          "ratio": 1.52,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "BNY GCM CLIENT ACCOUNT JPRD AC ISG（FE-AC） （常任代理人　株式会社三菱UFJ決済事業部）",
+          "shares": 1205454,
+          "ratio": 1.36,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "株式会社日本カストディ銀行（信託口）",
+          "shares": 1090800,
+          "ratio": 1.23,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "BNPパリバ証券株式会社",
+          "shares": 985400,
+          "ratio": 1.11,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 35.07,
+          "trust": 8.26,
+          "foreign": 6.1,
+          "securities": 2.63
+        },
+        "individual_total": 0,
+        "top10_total": 52.06
+      }
+    }
+  ]
+}
