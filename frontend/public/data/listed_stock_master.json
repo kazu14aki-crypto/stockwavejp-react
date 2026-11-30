@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-23T09:56:42+09:00",
+  "updated_at": "2026-11-30T10:59:28+09:00",
   "source": "金融庁 EDINETコードリスト",
   "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-  "count": 3754,
+  "count": 3753,
   "stocks": [
     {
       "ticker": "1300.T",
@@ -20094,16 +20094,6 @@
       "curated": false
     },
     {
-      "ticker": "6044.T",
-      "code": "6044",
-      "name": "株式会社三機サービス",
-      "market": "上場",
-      "industry": "サービス業",
-      "filer_type": "内国法人・組合",
-      "themes": [],
-      "curated": false
-    },
-    {
       "ticker": "6045.T",
       "code": "6045",
       "name": "株式会社レントラックス",
@@ -23751,6 +23741,16 @@
       "name": "株式会社ミマキエンジニアリング",
       "market": "上場",
       "industry": "電気機器",
+      "filer_type": "内国法人・組合",
+      "themes": [],
+      "curated": false
+    },
+    {
+      "ticker": "6640.T",
+      "code": "6640",
+      "name": "株式会社TOKIUM",
+      "market": "上場",
+      "industry": "情報・通信業",
       "filer_type": "内国法人・組合",
       "themes": [],
       "curated": false
@@ -28497,16 +28497,6 @@
       "ticker": "7522.T",
       "code": "7522",
       "name": "ワタミ株式会社",
-      "market": "上場",
-      "industry": "小売業",
-      "filer_type": "内国法人・組合",
-      "themes": [],
-      "curated": false
-    },
-    {
-      "ticker": "7523.T",
-      "code": "7523",
-      "name": "アールビバン株式会社",
       "market": "上場",
       "industry": "小売業",
       "filer_type": "内国法人・組合",
