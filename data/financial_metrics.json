@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-02T07:07:00+00:00",
+  "updated_at": "2026-12-04T18:13:05+00:00",
   "source": "TDnet XBRL",
   "definitions": {
     "net_cash": "現金及び預金−有利子負債（リース負債・仕入債務を除く）",
@@ -44701,10 +44701,10 @@
       "revenue_type": "売上高・売上収益",
       "operating_income": 21623000000,
       "ordinary_income": 20212000000,
-      "net_income_parent": 22604000000,
-      "net_income": 24247000000,
-      "eps": 134.76,
-      "eps_diluted": 134.28,
+      "net_income_parent": 21789000000,
+      "net_income": 22839000000,
+      "eps": 129.91,
+      "eps_diluted": 129.44,
       "prior_revenue": 436893000000,
       "prior_eps": 50.99,
       "total_shares_issued": 175692457,
@@ -44727,40 +44727,40 @@
       },
       "guidance_field_sources": {
         "revenue": {
-          "disclosed_at": "2026-11-12 16:30:00",
-          "filing_title": "2027年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
-          "source_url": "https://www.release.tdnet.info/inbs/081220261112575356.zip"
+          "disclosed_at": "2026-12-04 16:30:00",
+          "filing_title": "（訂正・数値データ訂正）「2027 年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）」の一部訂正のお知らせ",
+          "source_url": "https://www.release.tdnet.info/inbs/081220261204591779.zip"
         },
         "operating_income": {
-          "disclosed_at": "2026-11-12 16:30:00",
-          "filing_title": "2027年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
-          "source_url": "https://www.release.tdnet.info/inbs/081220261112575356.zip"
+          "disclosed_at": "2026-12-04 16:30:00",
+          "filing_title": "（訂正・数値データ訂正）「2027 年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）」の一部訂正のお知らせ",
+          "source_url": "https://www.release.tdnet.info/inbs/081220261204591779.zip"
         },
         "ordinary_income": {
-          "disclosed_at": "2026-11-12 16:30:00",
-          "filing_title": "2027年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
-          "source_url": "https://www.release.tdnet.info/inbs/081220261112575356.zip"
+          "disclosed_at": "2026-12-04 16:30:00",
+          "filing_title": "（訂正・数値データ訂正）「2027 年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）」の一部訂正のお知らせ",
+          "source_url": "https://www.release.tdnet.info/inbs/081220261204591779.zip"
         },
         "net_income_parent": {
-          "disclosed_at": "2026-11-12 16:30:00",
-          "filing_title": "2027年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
-          "source_url": "https://www.release.tdnet.info/inbs/081220261112575356.zip"
+          "disclosed_at": "2026-12-04 16:30:00",
+          "filing_title": "（訂正・数値データ訂正）「2027 年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）」の一部訂正のお知らせ",
+          "source_url": "https://www.release.tdnet.info/inbs/081220261204591779.zip"
         },
         "eps": {
-          "disclosed_at": "2026-11-12 16:30:00",
-          "filing_title": "2027年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
-          "source_url": "https://www.release.tdnet.info/inbs/081220261112575356.zip"
+          "disclosed_at": "2026-12-04 16:30:00",
+          "filing_title": "（訂正・数値データ訂正）「2027 年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）」の一部訂正のお知らせ",
+          "source_url": "https://www.release.tdnet.info/inbs/081220261204591779.zip"
         },
         "dps": {
-          "disclosed_at": "2026-11-12 16:30:00",
-          "filing_title": "2027年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
-          "source_url": "https://www.release.tdnet.info/inbs/081220261112575356.zip"
+          "disclosed_at": "2026-12-04 16:30:00",
+          "filing_title": "（訂正・数値データ訂正）「2027 年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）」の一部訂正のお知らせ",
+          "source_url": "https://www.release.tdnet.info/inbs/081220261204591779.zip"
         }
       },
       "guidance_status": "company_forecast",
-      "guidance_disclosed_at": "2026-11-12 16:30:00",
-      "guidance_filing_title": "2027年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
-      "guidance_source_url": "https://www.release.tdnet.info/inbs/081220261112575356.zip",
+      "guidance_disclosed_at": "2026-12-04 16:30:00",
+      "guidance_filing_title": "（訂正・数値データ訂正）「2027 年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）」の一部訂正のお知らせ",
+      "guidance_source_url": "https://www.release.tdnet.info/inbs/081220261204591779.zip",
       "consolidation": "consolidated",
       "metric_details": {
         "revenue": {
@@ -44809,7 +44809,7 @@
           "dimensions": []
         },
         "net_income_parent": {
-          "value": 22604000000,
+          "value": 21789000000,
           "canonical_key": "net_income_parent",
           "mapper": "summary_mapper",
           "concept": "ProfitAttributableToOwnersOfParent",
@@ -44833,7 +44833,7 @@
           ]
         },
         "net_income": {
-          "value": 24247000000,
+          "value": 22839000000,
           "canonical_key": "net_income",
           "mapper": "summary_mapper",
           "concept": "ProfitLoss",
@@ -44848,7 +44848,7 @@
           "dimensions": []
         },
         "eps": {
-          "value": 134.76,
+          "value": 129.91,
           "canonical_key": "eps",
           "mapper": "summary_mapper",
           "concept": "NetIncomePerShare",
@@ -44872,7 +44872,7 @@
           ]
         },
         "eps_diluted": {
-          "value": 134.28,
+          "value": 129.44,
           "canonical_key": "eps_diluted",
           "mapper": "summary_mapper",
           "concept": "DilutedNetIncomePerShare",
@@ -45157,10 +45157,10 @@
       },
       "period_type": "当期累計",
       "fcf_definition": "営業CF−有形固定資産取得支出",
-      "disclosed_at": "2026-11-12 16:30:00",
-      "filing_title": "2027年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
+      "disclosed_at": "2026-12-04 16:30:00",
+      "filing_title": "（訂正・数値データ訂正）「2027 年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）」の一部訂正のお知らせ",
       "source": "TDnet XBRL",
-      "source_url": "https://www.release.tdnet.info/inbs/081220261112575356.zip"
+      "source_url": "https://www.release.tdnet.info/inbs/081220261204591779.zip"
     },
     "9064.T": {
       "net_cash": 126451000000,
@@ -140922,135 +140922,90 @@
       "source_url": "https://www.release.tdnet.info/inbs/081220261030561938.zip"
     },
     "3662.T": {
-      "net_cash": 4082000000,
-      "net_cash_ratio": 30.69,
-      "operating_cf": -467000000,
-      "free_cf": -541000000,
-      "cash_and_deposits": 5038000000,
-      "interest_bearing_debt": 956000000,
-      "revenue": 22997000000,
+      "net_cash": null,
+      "net_cash_ratio": null,
+      "operating_cf": null,
+      "free_cf": null,
+      "cash_and_deposits": null,
+      "interest_bearing_debt": null,
+      "revenue": 5677000000,
       "revenue_type": "売上高・売上収益",
-      "operating_income": 1095000000,
-      "ordinary_income": 584000000,
-      "net_income_parent": 359000000,
-      "net_income": 395000000,
-      "eps": 19.36,
-      "eps_diluted": 17.45,
-      "prior_revenue": 23917000000,
-      "prior_eps": 55.75,
-      "total_shares_issued": 18811135,
-      "treasury_stock_shares": 225019,
-      "shares_outstanding": 18586116,
-      "average_shares": 18584503,
-      "forecast_revenue": 24000000000,
-      "forecast_operating_income": 600000000,
-      "forecast_ordinary_income": 600000000,
-      "forecast_net_income_parent": 300000000,
-      "forecast_eps": 16.14,
-      "forecast_dps": 14,
+      "operating_income": 227000000,
+      "ordinary_income": 232000000,
+      "net_income_parent": 129000000,
+      "net_income": null,
+      "eps": 6.97,
+      "eps_diluted": 5.76,
+      "prior_revenue": 5974000000,
+      "prior_eps": -7.67,
+      "total_shares_issued": 19789200,
+      "treasury_stock_shares": 1222082,
+      "shares_outstanding": 18567118,
+      "average_shares": 18565366,
+      "forecast_revenue": 25000000000,
+      "forecast_operating_income": 1000000000,
+      "forecast_ordinary_income": 1000000000,
+      "forecast_net_income_parent": 560000000,
+      "forecast_eps": 30.17,
+      "forecast_dps": 0,
       "guidance": {
-        "revenue": 24000000000,
-        "operating_income": 600000000,
-        "ordinary_income": 600000000,
-        "net_income_parent": 300000000,
-        "eps": 16.14,
-        "dps": 14
+        "revenue": 25000000000,
+        "operating_income": 1000000000,
+        "ordinary_income": 1000000000,
+        "net_income_parent": 560000000,
+        "eps": 30.17,
+        "dps": 0
       },
       "guidance_field_sources": {
         "revenue": {
-          "disclosed_at": "2026-09-04 15:30:00",
-          "filing_title": "2026年７月期　決算短信〔日本基準〕（連結）",
-          "source_url": "https://www2.jpx.co.jp/disc/36620/081220260904531731.zip"
+          "disclosed_at": "2026-12-04 15:30:00",
+          "filing_title": "（訂正・数値データ訂正）「2025年７月期 第１四半期決算短信〔日本基準〕（連結）」の一部訂正に関するお知らせ",
+          "source_url": "https://www.release.tdnet.info/inbs/081220261203591619.zip"
         },
         "operating_income": {
-          "disclosed_at": "2026-09-04 15:30:00",
-          "filing_title": "2026年７月期　決算短信〔日本基準〕（連結）",
-          "source_url": "https://www2.jpx.co.jp/disc/36620/081220260904531731.zip"
+          "disclosed_at": "2026-12-04 15:30:00",
+          "filing_title": "（訂正・数値データ訂正）「2025年７月期 第１四半期決算短信〔日本基準〕（連結）」の一部訂正に関するお知らせ",
+          "source_url": "https://www.release.tdnet.info/inbs/081220261203591619.zip"
         },
         "ordinary_income": {
-          "disclosed_at": "2026-09-04 15:30:00",
-          "filing_title": "2026年７月期　決算短信〔日本基準〕（連結）",
-          "source_url": "https://www2.jpx.co.jp/disc/36620/081220260904531731.zip"
+          "disclosed_at": "2026-12-04 15:30:00",
+          "filing_title": "（訂正・数値データ訂正）「2025年７月期 第１四半期決算短信〔日本基準〕（連結）」の一部訂正に関するお知らせ",
+          "source_url": "https://www.release.tdnet.info/inbs/081220261203591619.zip"
         },
         "net_income_parent": {
-          "disclosed_at": "2026-09-04 15:30:00",
-          "filing_title": "2026年７月期　決算短信〔日本基準〕（連結）",
-          "source_url": "https://www2.jpx.co.jp/disc/36620/081220260904531731.zip"
+          "disclosed_at": "2026-12-04 15:30:00",
+          "filing_title": "（訂正・数値データ訂正）「2025年７月期 第１四半期決算短信〔日本基準〕（連結）」の一部訂正に関するお知らせ",
+          "source_url": "https://www.release.tdnet.info/inbs/081220261203591619.zip"
         },
         "eps": {
-          "disclosed_at": "2026-09-04 15:30:00",
-          "filing_title": "2026年７月期　決算短信〔日本基準〕（連結）",
-          "source_url": "https://www2.jpx.co.jp/disc/36620/081220260904531731.zip"
+          "disclosed_at": "2026-12-04 15:30:00",
+          "filing_title": "（訂正・数値データ訂正）「2025年７月期 第１四半期決算短信〔日本基準〕（連結）」の一部訂正に関するお知らせ",
+          "source_url": "https://www.release.tdnet.info/inbs/081220261203591619.zip"
         },
         "dps": {
-          "disclosed_at": "2026-09-04 15:30:00",
-          "filing_title": "2026年７月期　決算短信〔日本基準〕（連結）",
-          "source_url": "https://www2.jpx.co.jp/disc/36620/081220260904531731.zip"
+          "disclosed_at": "2026-12-04 15:30:00",
+          "filing_title": "（訂正・数値データ訂正）「2025年７月期 第１四半期決算短信〔日本基準〕（連結）」の一部訂正に関するお知らせ",
+          "source_url": "https://www.release.tdnet.info/inbs/081220261203591619.zip"
         }
       },
       "guidance_status": "company_forecast",
-      "guidance_disclosed_at": "2026-09-04 15:30:00",
-      "guidance_filing_title": "2026年７月期　決算短信〔日本基準〕（連結）",
-      "guidance_source_url": "https://www2.jpx.co.jp/disc/36620/081220260904531731.zip",
+      "guidance_disclosed_at": "2026-12-04 15:30:00",
+      "guidance_filing_title": "（訂正・数値データ訂正）「2025年７月期 第１四半期決算短信〔日本基準〕（連結）」の一部訂正に関するお知らせ",
+      "guidance_source_url": "https://www.release.tdnet.info/inbs/081220261203591619.zip",
       "consolidation": "consolidated",
       "metric_details": {
         "revenue": {
-          "value": 22997000000,
+          "value": 5677000000,
           "canonical_key": "revenue",
           "mapper": "summary_mapper",
           "concept": "NetSales",
-          "namespace": "http://disclosure.edinet-fsa.go.jp/taxonomy/jppfs/2025-11-01/jppfs_cor",
-          "unit": "JPY",
-          "decimals": -6,
-          "period": {
-            "instant": null,
-            "start_date": "2025-08-01",
-            "end_date": "2026-07-31"
-          },
-          "dimensions": []
-        },
-        "operating_income": {
-          "value": 1095000000,
-          "canonical_key": "operating_income",
-          "mapper": "summary_mapper",
-          "concept": "OperatingIncome",
-          "namespace": "http://disclosure.edinet-fsa.go.jp/taxonomy/jppfs/2025-11-01/jppfs_cor",
-          "unit": "JPY",
-          "decimals": -6,
-          "period": {
-            "instant": null,
-            "start_date": "2025-08-01",
-            "end_date": "2026-07-31"
-          },
-          "dimensions": []
-        },
-        "ordinary_income": {
-          "value": 584000000,
-          "canonical_key": "ordinary_income",
-          "mapper": "summary_mapper",
-          "concept": "OrdinaryIncome",
-          "namespace": "http://disclosure.edinet-fsa.go.jp/taxonomy/jppfs/2025-11-01/jppfs_cor",
-          "unit": "JPY",
-          "decimals": -6,
-          "period": {
-            "instant": null,
-            "start_date": "2025-08-01",
-            "end_date": "2026-07-31"
-          },
-          "dimensions": []
-        },
-        "net_income_parent": {
-          "value": 359000000,
-          "canonical_key": "net_income_parent",
-          "mapper": "summary_mapper",
-          "concept": "ProfitAttributableToOwnersOfParent",
           "namespace": "http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12",
           "unit": "JPY",
           "decimals": -6,
           "period": {
             "instant": null,
-            "start_date": "2025-08-01",
-            "end_date": "2026-07-31"
+            "start_date": "2024-08-01",
+            "end_date": "2024-10-31"
           },
           "dimensions": [
             {
@@ -141063,23 +141018,80 @@
             }
           ]
         },
-        "net_income": {
-          "value": 395000000,
-          "canonical_key": "net_income",
+        "operating_income": {
+          "value": 227000000,
+          "canonical_key": "operating_income",
           "mapper": "summary_mapper",
-          "concept": "ProfitLoss",
-          "namespace": "http://disclosure.edinet-fsa.go.jp/taxonomy/jppfs/2025-11-01/jppfs_cor",
+          "concept": "OperatingIncome",
+          "namespace": "http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12",
           "unit": "JPY",
           "decimals": -6,
           "period": {
             "instant": null,
-            "start_date": "2025-08-01",
-            "end_date": "2026-07-31"
+            "start_date": "2024-08-01",
+            "end_date": "2024-10-31"
           },
-          "dimensions": []
+          "dimensions": [
+            {
+              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultForecastAxis",
+              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultMember"
+            },
+            {
+              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedNonconsolidatedAxis",
+              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedMember"
+            }
+          ]
+        },
+        "ordinary_income": {
+          "value": 232000000,
+          "canonical_key": "ordinary_income",
+          "mapper": "summary_mapper",
+          "concept": "OrdinaryIncome",
+          "namespace": "http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12",
+          "unit": "JPY",
+          "decimals": -6,
+          "period": {
+            "instant": null,
+            "start_date": "2024-08-01",
+            "end_date": "2024-10-31"
+          },
+          "dimensions": [
+            {
+              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultForecastAxis",
+              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultMember"
+            },
+            {
+              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedNonconsolidatedAxis",
+              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedMember"
+            }
+          ]
+        },
+        "net_income_parent": {
+          "value": 129000000,
+          "canonical_key": "net_income_parent",
+          "mapper": "summary_mapper",
+          "concept": "ProfitAttributableToOwnersOfParent",
+          "namespace": "http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12",
+          "unit": "JPY",
+          "decimals": -6,
+          "period": {
+            "instant": null,
+            "start_date": "2024-08-01",
+            "end_date": "2024-10-31"
+          },
+          "dimensions": [
+            {
+              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultForecastAxis",
+              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultMember"
+            },
+            {
+              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedNonconsolidatedAxis",
+              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedMember"
+            }
+          ]
         },
         "eps": {
-          "value": 19.36,
+          "value": 6.97,
           "canonical_key": "eps",
           "mapper": "summary_mapper",
           "concept": "NetIncomePerShare",
@@ -141088,8 +141100,8 @@
           "decimals": 2,
           "period": {
             "instant": null,
-            "start_date": "2025-08-01",
-            "end_date": "2026-07-31"
+            "start_date": "2024-08-01",
+            "end_date": "2024-10-31"
           },
           "dimensions": [
             {
@@ -141103,7 +141115,7 @@
           ]
         },
         "eps_diluted": {
-          "value": 17.45,
+          "value": 5.76,
           "canonical_key": "eps_diluted",
           "mapper": "summary_mapper",
           "concept": "DilutedNetIncomePerShare",
@@ -141112,8 +141124,8 @@
           "decimals": 2,
           "period": {
             "instant": null,
-            "start_date": "2025-08-01",
-            "end_date": "2026-07-31"
+            "start_date": "2024-08-01",
+            "end_date": "2024-10-31"
           },
           "dimensions": [
             {
@@ -141127,7 +141139,7 @@
           ]
         },
         "total_shares_issued": {
-          "value": 18811135,
+          "value": 19789200,
           "canonical_key": "total_shares_issued",
           "mapper": "summary_mapper",
           "concept": "NumberOfIssuedAndOutstandingSharesAtTheEndOfFiscalYearIncludingTreasuryStock",
@@ -141135,23 +141147,23 @@
           "unit": "Shares",
           "decimals": 0,
           "period": {
-            "instant": "2026-07-31",
+            "instant": "2024-10-31",
             "start_date": null,
             "end_date": null
           },
           "dimensions": [
             {
-              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedNonconsolidatedAxis",
-              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}NonConsolidatedMember"
-            },
-            {
               "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultForecastAxis",
               "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultMember"
+            },
+            {
+              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedNonconsolidatedAxis",
+              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}NonConsolidatedMember"
             }
           ]
         },
         "treasury_stock_shares": {
-          "value": 225019,
+          "value": 1222082,
           "canonical_key": "treasury_stock_shares",
           "mapper": "summary_mapper",
           "concept": "NumberOfTreasuryStockAtTheEndOfFiscalYear",
@@ -141159,23 +141171,23 @@
           "unit": "Shares",
           "decimals": 0,
           "period": {
-            "instant": "2026-07-31",
+            "instant": "2024-10-31",
             "start_date": null,
             "end_date": null
           },
           "dimensions": [
             {
-              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedNonconsolidatedAxis",
-              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}NonConsolidatedMember"
-            },
-            {
               "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultForecastAxis",
               "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultMember"
+            },
+            {
+              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedNonconsolidatedAxis",
+              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}NonConsolidatedMember"
             }
           ]
         },
         "average_shares": {
-          "value": 18584503,
+          "value": 18565366,
           "canonical_key": "average_shares",
           "mapper": "summary_mapper",
           "concept": "AverageNumberOfShares",
@@ -141184,8 +141196,32 @@
           "decimals": 0,
           "period": {
             "instant": null,
-            "start_date": "2025-08-01",
-            "end_date": "2026-07-31"
+            "start_date": "2024-08-01",
+            "end_date": "2024-10-31"
+          },
+          "dimensions": [
+            {
+              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedNonconsolidatedAxis",
+              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}NonConsolidatedMember"
+            },
+            {
+              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultForecastAxis",
+              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultMember"
+            }
+          ]
+        },
+        "prior_revenue": {
+          "value": 5974000000,
+          "canonical_key": "revenue",
+          "mapper": "summary_mapper",
+          "concept": "NetSales",
+          "namespace": "http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12",
+          "unit": "JPY",
+          "decimals": -6,
+          "period": {
+            "instant": null,
+            "start_date": "2023-08-01",
+            "end_date": "2023-10-31"
           },
           "dimensions": [
             {
@@ -141194,27 +141230,12 @@
             },
             {
               "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedNonconsolidatedAxis",
-              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}NonConsolidatedMember"
+              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedMember"
             }
           ]
         },
-        "prior_revenue": {
-          "value": 23917000000,
-          "canonical_key": "revenue",
-          "mapper": "summary_mapper",
-          "concept": "NetSales",
-          "namespace": "http://disclosure.edinet-fsa.go.jp/taxonomy/jppfs/2025-11-01/jppfs_cor",
-          "unit": "JPY",
-          "decimals": -6,
-          "period": {
-            "instant": null,
-            "start_date": "2024-08-01",
-            "end_date": "2025-07-31"
-          },
-          "dimensions": []
-        },
         "prior_eps": {
-          "value": 55.75,
+          "value": -7.67,
           "canonical_key": "eps",
           "mapper": "summary_mapper",
           "concept": "NetIncomePerShare",
@@ -141223,6 +141244,30 @@
           "decimals": 2,
           "period": {
             "instant": null,
+            "start_date": "2023-08-01",
+            "end_date": "2023-10-31"
+          },
+          "dimensions": [
+            {
+              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultForecastAxis",
+              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultMember"
+            },
+            {
+              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedNonconsolidatedAxis",
+              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedMember"
+            }
+          ]
+        },
+        "forecast_revenue": {
+          "value": 25000000000,
+          "canonical_key": "forecast_revenue",
+          "mapper": "forecast_mapper",
+          "concept": "NetSales",
+          "namespace": "http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12",
+          "unit": "JPY",
+          "decimals": -6,
+          "period": {
+            "instant": null,
             "start_date": "2024-08-01",
             "end_date": "2025-07-31"
           },
@@ -141233,36 +141278,12 @@
             },
             {
               "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultForecastAxis",
-              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultMember"
-            }
-          ]
-        },
-        "forecast_revenue": {
-          "value": 24000000000,
-          "canonical_key": "forecast_revenue",
-          "mapper": "forecast_mapper",
-          "concept": "NetSales",
-          "namespace": "http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12",
-          "unit": "JPY",
-          "decimals": -6,
-          "period": {
-            "instant": null,
-            "start_date": "2026-08-01",
-            "end_date": "2027-07-31"
-          },
-          "dimensions": [
-            {
-              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultForecastAxis",
               "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ForecastMember"
-            },
-            {
-              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedNonconsolidatedAxis",
-              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedMember"
             }
           ]
         },
         "forecast_operating_income": {
-          "value": 600000000,
+          "value": 1000000000,
           "canonical_key": "forecast_operating_income",
           "mapper": "forecast_mapper",
           "concept": "OperatingIncome",
@@ -141271,22 +141292,22 @@
           "decimals": -6,
           "period": {
             "instant": null,
-            "start_date": "2026-08-01",
-            "end_date": "2027-07-31"
+            "start_date": "2024-08-01",
+            "end_date": "2025-07-31"
           },
           "dimensions": [
             {
-              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultForecastAxis",
-              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ForecastMember"
-            },
-            {
               "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedNonconsolidatedAxis",
               "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedMember"
+            },
+            {
+              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultForecastAxis",
+              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ForecastMember"
             }
           ]
         },
         "forecast_ordinary_income": {
-          "value": 600000000,
+          "value": 1000000000,
           "canonical_key": "forecast_ordinary_income",
           "mapper": "forecast_mapper",
           "concept": "OrdinaryIncome",
@@ -141295,22 +141316,22 @@
           "decimals": -6,
           "period": {
             "instant": null,
-            "start_date": "2026-08-01",
-            "end_date": "2027-07-31"
+            "start_date": "2024-08-01",
+            "end_date": "2025-07-31"
           },
           "dimensions": [
             {
-              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultForecastAxis",
-              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ForecastMember"
-            },
-            {
               "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedNonconsolidatedAxis",
               "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedMember"
+            },
+            {
+              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultForecastAxis",
+              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ForecastMember"
             }
           ]
         },
         "forecast_net_income_parent": {
-          "value": 300000000,
+          "value": 560000000,
           "canonical_key": "forecast_net_income_parent",
           "mapper": "forecast_mapper",
           "concept": "ProfitAttributableToOwnersOfParent",
@@ -141319,22 +141340,22 @@
           "decimals": -6,
           "period": {
             "instant": null,
-            "start_date": "2026-08-01",
-            "end_date": "2027-07-31"
+            "start_date": "2024-08-01",
+            "end_date": "2025-07-31"
           },
           "dimensions": [
             {
-              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultForecastAxis",
-              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ForecastMember"
-            },
-            {
               "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedNonconsolidatedAxis",
               "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedMember"
+            },
+            {
+              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultForecastAxis",
+              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ForecastMember"
             }
           ]
         },
         "forecast_eps": {
-          "value": 16.14,
+          "value": 30.17,
           "canonical_key": "forecast_eps",
           "mapper": "forecast_mapper",
           "concept": "NetIncomePerShare",
@@ -141343,22 +141364,22 @@
           "decimals": 2,
           "period": {
             "instant": null,
-            "start_date": "2026-08-01",
-            "end_date": "2027-07-31"
+            "start_date": "2024-08-01",
+            "end_date": "2025-07-31"
           },
           "dimensions": [
             {
-              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultForecastAxis",
-              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ForecastMember"
-            },
-            {
               "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedNonconsolidatedAxis",
               "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedMember"
+            },
+            {
+              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultForecastAxis",
+              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ForecastMember"
             }
           ]
         },
         "forecast_dps": {
-          "value": 14,
+          "value": 0,
           "canonical_key": "forecast_dps",
           "mapper": "forecast_mapper",
           "concept": "DividendPerShare",
@@ -141367,31 +141388,31 @@
           "decimals": 2,
           "period": {
             "instant": null,
-            "start_date": "2026-08-01",
-            "end_date": "2027-07-31"
+            "start_date": "2024-08-01",
+            "end_date": "2025-07-31"
           },
           "dimensions": [
             {
-              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultForecastAxis",
-              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ForecastMember"
+              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedNonconsolidatedAxis",
+              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}NonConsolidatedMember"
             },
             {
               "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}AnnualDividendPaymentScheduleAxis",
               "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}SecondQuarterMember"
             },
             {
-              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ConsolidatedNonconsolidatedAxis",
-              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}NonConsolidatedMember"
+              "axis": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ResultForecastAxis",
+              "member": "{http://www.xbrl.tdnet.info/taxonomy/jp/tse/tdnet/ed/t/2014-01-12}ForecastMember"
             }
           ]
         }
       },
       "period_type": "当期累計",
       "fcf_definition": "営業CF−有形固定資産取得支出",
-      "disclosed_at": "2026-09-04 15:30:00",
-      "filing_title": "2026年７月期　決算短信〔日本基準〕（連結）",
+      "disclosed_at": "2026-12-04 15:30:00",
+      "filing_title": "（訂正・数値データ訂正）「2025年７月期 第１四半期決算短信〔日本基準〕（連結）」の一部訂正に関するお知らせ",
       "source": "TDnet XBRL",
-      "source_url": "https://www2.jpx.co.jp/disc/36620/081220260904531731.zip"
+      "source_url": "https://www.release.tdnet.info/inbs/081220261203591619.zip"
     },
     "2432.T": {
       "net_cash": 80272000000,
@@ -170448,38 +170469,38 @@
         "revenue": {
           "disclosed_at": "2026-10-26 16:00:00",
           "filing_title": "令和９年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
-          "source_url": "https://www.release.tdnet.info/inbs/081220261023554911.zip"
+          "source_url": "https://www2.jpx.co.jp/disc/36350/081220261023554911.zip"
         },
         "operating_income": {
           "disclosed_at": "2026-10-26 16:00:00",
           "filing_title": "令和９年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
-          "source_url": "https://www.release.tdnet.info/inbs/081220261023554911.zip"
+          "source_url": "https://www2.jpx.co.jp/disc/36350/081220261023554911.zip"
         },
         "ordinary_income": {
           "disclosed_at": "2026-10-26 16:00:00",
           "filing_title": "令和９年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
-          "source_url": "https://www.release.tdnet.info/inbs/081220261023554911.zip"
+          "source_url": "https://www2.jpx.co.jp/disc/36350/081220261023554911.zip"
         },
         "net_income_parent": {
           "disclosed_at": "2026-10-26 16:00:00",
           "filing_title": "令和９年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
-          "source_url": "https://www.release.tdnet.info/inbs/081220261023554911.zip"
+          "source_url": "https://www2.jpx.co.jp/disc/36350/081220261023554911.zip"
         },
         "eps": {
           "disclosed_at": "2026-10-26 16:00:00",
           "filing_title": "令和９年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
-          "source_url": "https://www.release.tdnet.info/inbs/081220261023554911.zip"
+          "source_url": "https://www2.jpx.co.jp/disc/36350/081220261023554911.zip"
         },
         "dps": {
           "disclosed_at": "2026-10-26 16:00:00",
           "filing_title": "令和９年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
-          "source_url": "https://www.release.tdnet.info/inbs/081220261023554911.zip"
+          "source_url": "https://www2.jpx.co.jp/disc/36350/081220261023554911.zip"
         }
       },
       "guidance_status": "company_forecast",
       "guidance_disclosed_at": "2026-10-26 16:00:00",
       "guidance_filing_title": "令和９年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
-      "guidance_source_url": "https://www.release.tdnet.info/inbs/081220261023554911.zip",
+      "guidance_source_url": "https://www2.jpx.co.jp/disc/36350/081220261023554911.zip",
       "consolidation": "consolidated",
       "metric_details": {
         "revenue": {
@@ -170855,7 +170876,7 @@
       "disclosed_at": "2026-10-26 16:00:00",
       "filing_title": "令和９年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
       "source": "TDnet XBRL",
-      "source_url": "https://www.release.tdnet.info/inbs/081220261023554911.zip"
+      "source_url": "https://www2.jpx.co.jp/disc/36350/081220261023554911.zip"
     },
     "7832.T": {
       "net_cash": null,
