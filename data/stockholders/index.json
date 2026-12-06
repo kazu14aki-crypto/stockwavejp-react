@@ -1,7 +1,70 @@
 {
-  "updated_at": "2026/12/01",
-  "count": 2126,
+  "updated_at": "2026/12/05",
+  "count": 2128,
   "items": [
+    {
+      "secCode": "3070",
+      "issuerName": "株式会社ジェリービーンズグループ",
+      "latestDate": "2026-12-04",
+      "holderCount": 10,
+      "topHolder": "須田　忠雄",
+      "topHolderCategory": "individual",
+      "individualTotal": 25.72
+    },
+    {
+      "secCode": "3662",
+      "issuerName": "株式会社エイチームホールディングス",
+      "latestDate": "2026-12-04",
+      "holderCount": 10,
+      "topHolder": "株式会社林家族",
+      "topHolderCategory": "corporate",
+      "individualTotal": 7.0
+    },
+    {
+      "secCode": "3048",
+      "issuerName": "株式会社ビックカメラ",
+      "latestDate": "2026-12-04",
+      "holderCount": 10,
+      "topHolder": "管理信託 (A001) 受託者 株式会社ＳＭＢＣ信託銀行",
+      "topHolderCategory": "financial",
+      "individualTotal": 0
+    },
+    {
+      "secCode": "7261",
+      "issuerName": "マツダ株式会社",
+      "latestDate": "2026-12-04",
+      "holderCount": 10,
+      "topHolder": "日本マスタートラスト信託銀行株式会社(信託口)",
+      "topHolderCategory": "trust",
+      "individualTotal": 0
+    },
+    {
+      "secCode": "4307",
+      "issuerName": "株式会社野村総合研究所",
+      "latestDate": "2026-12-04",
+      "holderCount": 10,
+      "topHolder": "野村ホールディングス㈱",
+      "topHolderCategory": "corporate",
+      "individualTotal": 2.81
+    },
+    {
+      "secCode": "367A",
+      "issuerName": "プリモグローバルホールディングス株式会社",
+      "latestDate": "2026-12-03",
+      "holderCount": 10,
+      "topHolder": "インテグラル３号投資事業有限責任組合",
+      "topHolderCategory": "other",
+      "individualTotal": 2.94
+    },
+    {
+      "secCode": "2475",
+      "issuerName": "ＷＤＢホールディングス株式会社",
+      "latestDate": "2026-12-03",
+      "holderCount": 10,
+      "topHolder": "中野商店株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 5.63
+    },
     {
       "secCode": "6167",
       "issuerName": "冨士ダイス株式会社",
@@ -624,15 +687,6 @@
       "individualTotal": 14.74
     },
     {
-      "secCode": "367A",
-      "issuerName": "プリモグローバルホールディングス株式会社",
-      "latestDate": "2026-11-24",
-      "holderCount": 10,
-      "topHolder": "インテグラル３号投資事業有限責任組合",
-      "topHolderCategory": "other",
-      "individualTotal": 2.94
-    },
-    {
       "secCode": "6289",
       "issuerName": "株式会社技研製作所",
       "latestDate": "2026-11-24",
@@ -991,15 +1045,6 @@
       "topHolder": "株式会社ＡＦＣ－ＨＤアムスライフサイエンス",
       "topHolderCategory": "corporate",
       "individualTotal": 13.69
-    },
-    {
-      "secCode": "3048",
-      "issuerName": "株式会社ビックカメラ",
-      "latestDate": "2026-11-17",
-      "holderCount": 10,
-      "topHolder": "管理信託 (A001) 受託者 株式会社ＳＭＢＣ信託銀行",
-      "topHolderCategory": "financial",
-      "individualTotal": 0
     },
     {
       "secCode": "9640",
@@ -1414,15 +1459,6 @@
       "topHolder": "齋藤　佐和子",
       "topHolderCategory": "individual",
       "individualTotal": 69.75
-    },
-    {
-      "secCode": "3662",
-      "issuerName": "株式会社エイチームホールディングス",
-      "latestDate": "2026-10-27",
-      "holderCount": 10,
-      "topHolder": "株式会社林家族",
-      "topHolderCategory": "corporate",
-      "individualTotal": 7.0
     },
     {
       "secCode": "1844",
@@ -4789,15 +4825,6 @@
       "topHolder": "河村　康宏",
       "topHolderCategory": "individual",
       "individualTotal": 71.6
-    },
-    {
-      "secCode": "3070",
-      "issuerName": "株式会社ジェリービーンズグループ",
-      "latestDate": "2026-07-28",
-      "holderCount": 10,
-      "topHolder": "須田　忠雄",
-      "topHolderCategory": "individual",
-      "individualTotal": 25.72
     },
     {
       "secCode": "3329",
@@ -16030,15 +16057,6 @@
       "topHolder": "株式会社エーエヌホールディングス",
       "topHolderCategory": "corporate",
       "individualTotal": 1.7
-    },
-    {
-      "secCode": "7261",
-      "issuerName": "マツダ株式会社",
-      "latestDate": "2026-06-23",
-      "holderCount": 10,
-      "topHolder": "日本マスタートラスト信託銀行株式会社(信託口)",
-      "topHolderCategory": "trust",
-      "individualTotal": 0
     },
     {
       "secCode": "3417",
