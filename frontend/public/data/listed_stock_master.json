@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-30T10:59:28+09:00",
+  "updated_at": "2026-12-07T10:55:30+09:00",
   "source": "金融庁 EDINETコードリスト",
   "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-  "count": 3753,
+  "count": 3754,
   "stocks": [
     {
       "ticker": "1300.T",
@@ -11913,16 +11913,6 @@
       "curated": false
     },
     {
-      "ticker": "4178.T",
-      "code": "4178",
-      "name": "株式会社Sharing Innovations",
-      "market": "上場",
-      "industry": "情報・通信業",
-      "filer_type": "内国法人・組合",
-      "themes": [],
-      "curated": false
-    },
-    {
       "ticker": "4179.T",
       "code": "4179",
       "name": "株式会社ジーネクスト",
@@ -20346,7 +20336,7 @@
     {
       "ticker": "6086.T",
       "code": "6086",
-      "name": "シンメンテホールディングス株式会社",
+      "name": "三機シンメンテホールディングス株式会社",
       "market": "上場",
       "industry": "サービス業",
       "filer_type": "内国法人・組合",
@@ -23945,6 +23935,16 @@
       "curated": false
     },
     {
+      "ticker": "6670.T",
+      "code": "6670",
+      "name": "ジャパンホームシールド株式会社",
+      "market": "上場",
+      "industry": "サービス業",
+      "filer_type": "内国法人・組合",
+      "themes": [],
+      "curated": false
+    },
+    {
       "ticker": "6674.T",
       "code": "6674",
       "name": "GSユアサ",
@@ -23994,6 +23994,16 @@
       "name": "株式会社テクノメディカ",
       "market": "上場",
       "industry": "電気機器",
+      "filer_type": "内国法人・組合",
+      "themes": [],
+      "curated": false
+    },
+    {
+      "ticker": "6690.T",
+      "code": "6690",
+      "name": "M&Aロイヤルアドバイザリー株式会社",
+      "market": "上場",
+      "industry": "サービス業",
       "filer_type": "内国法人・組合",
       "themes": [],
       "curated": false
@@ -28868,7 +28878,7 @@
     {
       "ticker": "7606.T",
       "code": "7606",
-      "name": "株式会社ユナイテッドアローズ",
+      "name": "株式会社TABAYAホールディングス",
       "market": "上場",
       "industry": "小売業",
       "filer_type": "内国法人・組合",
@@ -29272,7 +29282,7 @@
     {
       "ticker": "7695.T",
       "code": "7695",
-      "name": "株式会社交換できるくん",
+      "name": "リフォームテクノロジー株式会社",
       "market": "上場",
       "industry": "サービス業",
       "filer_type": "内国法人・組合",
@@ -33250,7 +33260,7 @@
     {
       "ticker": "8566.T",
       "code": "8566",
-      "name": "リコーリース株式会社",
+      "name": "リトレス株式会社",
       "market": "上場",
       "industry": "その他金融業",
       "filer_type": "内国法人・組合",
