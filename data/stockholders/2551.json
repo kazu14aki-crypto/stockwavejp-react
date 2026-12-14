@@ -1,0 +1,216 @@
+{
+  "secCode": "2551",
+  "issuerName": "マルサンアイ株式会社",
+  "updated_at": "2026/12/13 03:56 JST",
+  "latestDate": "2026-12-11",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社K&M associates",
+      "shares": 305060,
+      "ratio": 13.61,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "佐藤公信",
+      "shares": 179784,
+      "ratio": 8.02,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "マルサンアイ取引先持株会",
+      "shares": 141100,
+      "ratio": 6.3,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "石田典子",
+      "shares": 74966,
+      "ratio": 3.34,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "福島裕子",
+      "shares": 73366,
+      "ratio": 3.27,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "マルサンアイ従業員持株会",
+      "shares": 55780,
+      "ratio": 2.49,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "中島晋平",
+      "shares": 43040,
+      "ratio": 1.92,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "ひかり味噌株式会社",
+      "shares": 42500,
+      "ratio": 1.9,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "佐藤明子",
+      "shares": 41660,
+      "ratio": 1.86,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "福島みなみ",
+      "shares": 41640,
+      "ratio": 1.86,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 15.51,
+      "individual": 20.27,
+      "employee": 8.79
+    },
+    "individual_total": 20.27,
+    "top10_total": 44.57
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-11",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第75期(2025/09/21－2026/09/20)",
+      "docID": "S100ZLO1",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社K&M associates",
+          "shares": 305060,
+          "ratio": 13.61,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "佐藤公信",
+          "shares": 179784,
+          "ratio": 8.02,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "マルサンアイ取引先持株会",
+          "shares": 141100,
+          "ratio": 6.3,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "石田典子",
+          "shares": 74966,
+          "ratio": 3.34,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "福島裕子",
+          "shares": 73366,
+          "ratio": 3.27,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "マルサンアイ従業員持株会",
+          "shares": 55780,
+          "ratio": 2.49,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "中島晋平",
+          "shares": 43040,
+          "ratio": 1.92,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "ひかり味噌株式会社",
+          "shares": 42500,
+          "ratio": 1.9,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "佐藤明子",
+          "shares": 41660,
+          "ratio": 1.86,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "福島みなみ",
+          "shares": 41640,
+          "ratio": 1.86,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 15.51,
+          "individual": 20.27,
+          "employee": 8.79
+        },
+        "individual_total": 20.27,
+        "top10_total": 44.57
+      }
+    }
+  ]
+}
