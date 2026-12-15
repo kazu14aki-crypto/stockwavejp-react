@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T10:55:30+09:00",
+  "updated_at": "2026-12-14T17:59:57+09:00",
   "source": "金融庁 EDINETコードリスト",
   "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
   "count": 3754,
@@ -8418,16 +8418,6 @@
       "name": "株式会社コメダホールディングス",
       "market": "上場",
       "industry": "卸売業",
-      "filer_type": "内国法人・組合",
-      "themes": [],
-      "curated": false
-    },
-    {
-      "ticker": "3544.T",
-      "code": "3544",
-      "name": "サツドラホールディングス株式会社",
-      "market": "上場",
-      "industry": "小売業",
       "filer_type": "内国法人・組合",
       "themes": [],
       "curated": false
@@ -24241,9 +24231,9 @@
     {
       "ticker": "6740.T",
       "code": "6740",
-      "name": "株式会社ジャパンディスプレイ",
+      "name": "株式会社Beyont",
       "market": "上場",
-      "industry": "電気機器",
+      "industry": "情報・通信業",
       "filer_type": "内国法人・組合",
       "themes": [],
       "curated": false
@@ -24438,7 +24428,7 @@
       "code": "6770",
       "name": "アルプスアルパイン",
       "market": "上場",
-      "industry": "電気機器",
+      "industry": "証券、商品先物取引業",
       "filer_type": "内国法人・組合",
       "themes": [
         "エッジAI",
@@ -26377,6 +26367,16 @@
       "name": "株式会社さくらさくプラス",
       "market": "上場",
       "industry": "サービス業",
+      "filer_type": "内国法人・組合",
+      "themes": [],
+      "curated": false
+    },
+    {
+      "ticker": "7100.T",
+      "code": "7100",
+      "name": "株式会社GROWTH VERSE",
+      "market": "上場",
+      "industry": "情報・通信業",
       "filer_type": "内国法人・組合",
       "themes": [],
       "curated": false
