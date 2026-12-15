@@ -1,0 +1,220 @@
+{
+  "secCode": "7711",
+  "issuerName": "助川電気工業株式会社",
+  "updated_at": "2026/12/15 15:20 JST",
+  "latestDate": "2026-12-14",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社ドウメキエンタープライズ",
+      "shares": 939000,
+      "ratio": 17.02,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "東京中小企業投資育成株式会社",
+      "shares": 357000,
+      "ratio": 6.48,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "株式会社常陽銀行",
+      "shares": 263000,
+      "ratio": 4.78,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+      "shares": 86000,
+      "ratio": 1.57,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "楽天証券株式会社",
+      "shares": 67000,
+      "ratio": 1.21,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "神谷　信一",
+      "shares": 66000,
+      "ratio": 1.2,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "高橋　光俊",
+      "shares": 60000,
+      "ratio": 1.08,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "佐藤　一雄",
+      "shares": 51000,
+      "ratio": 0.93,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "百目鬼　孝一",
+      "shares": 51000,
+      "ratio": 0.93,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "源利株式会社",
+      "shares": 50000,
+      "ratio": 0.91,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 24.41,
+      "financial": 4.78,
+      "trust": 1.57,
+      "securities": 1.21,
+      "individual": 4.14
+    },
+    "individual_total": 4.14,
+    "top10_total": 36.11
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-14",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第89期(2025/10/01－2026/09/30)",
+      "docID": "S100ZNQW",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社ドウメキエンタープライズ",
+          "shares": 939000,
+          "ratio": 17.02,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "東京中小企業投資育成株式会社",
+          "shares": 357000,
+          "ratio": 6.48,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "株式会社常陽銀行",
+          "shares": 263000,
+          "ratio": 4.78,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+          "shares": 86000,
+          "ratio": 1.57,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "楽天証券株式会社",
+          "shares": 67000,
+          "ratio": 1.21,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "神谷　信一",
+          "shares": 66000,
+          "ratio": 1.2,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "高橋　光俊",
+          "shares": 60000,
+          "ratio": 1.08,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "佐藤　一雄",
+          "shares": 51000,
+          "ratio": 0.93,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "百目鬼　孝一",
+          "shares": 51000,
+          "ratio": 0.93,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "源利株式会社",
+          "shares": 50000,
+          "ratio": 0.91,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 24.41,
+          "financial": 4.78,
+          "trust": 1.57,
+          "securities": 1.21,
+          "individual": 4.14
+        },
+        "individual_total": 4.14,
+        "top10_total": 36.11
+      }
+    }
+  ]
+}

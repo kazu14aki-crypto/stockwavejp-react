@@ -1,0 +1,216 @@
+{
+  "secCode": "3461",
+  "issuerName": "株式会社パルマ",
+  "updated_at": "2026/12/15 15:20 JST",
+  "latestDate": "2026-12-15",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社ディア・ライフ",
+      "shares": 2658400,
+      "ratio": 39.29,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "日本郵政キャピタル株式会社",
+      "shares": 1280000,
+      "ratio": 18.92,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "阿部　幸広",
+      "shares": 213600,
+      "ratio": 3.15,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "山田　直樹",
+      "shares": 120000,
+      "ratio": 1.77,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "株式会社加瀬資産管理",
+      "shares": 119500,
+      "ratio": 1.76,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "松下　祐士",
+      "shares": 91500,
+      "ratio": 1.35,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "株式会社ストレージ王",
+      "shares": 39300,
+      "ratio": 0.58,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "パルマ役員持株会",
+      "shares": 27300,
+      "ratio": 0.4,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "小泉　洋二朗",
+      "shares": 27000,
+      "ratio": 0.39,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "塚本　周平",
+      "shares": 18900,
+      "ratio": 0.27,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 60.55,
+      "individual": 6.93,
+      "employee": 0.4
+    },
+    "individual_total": 6.93,
+    "top10_total": 67.88
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-15",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第59期(2025/10/01－2026/09/30)",
+      "docID": "S100ZNQN",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社ディア・ライフ",
+          "shares": 2658400,
+          "ratio": 39.29,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "日本郵政キャピタル株式会社",
+          "shares": 1280000,
+          "ratio": 18.92,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "阿部　幸広",
+          "shares": 213600,
+          "ratio": 3.15,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "山田　直樹",
+          "shares": 120000,
+          "ratio": 1.77,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "株式会社加瀬資産管理",
+          "shares": 119500,
+          "ratio": 1.76,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "松下　祐士",
+          "shares": 91500,
+          "ratio": 1.35,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "株式会社ストレージ王",
+          "shares": 39300,
+          "ratio": 0.58,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "パルマ役員持株会",
+          "shares": 27300,
+          "ratio": 0.4,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "小泉　洋二朗",
+          "shares": 27000,
+          "ratio": 0.39,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "塚本　周平",
+          "shares": 18900,
+          "ratio": 0.27,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 60.55,
+          "individual": 6.93,
+          "employee": 0.4
+        },
+        "individual_total": 6.93,
+        "top10_total": 67.88
+      }
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "secCode": "4958",
+  "issuerName": "長谷川香料株式会社",
+  "updated_at": "2026/12/15 15:20 JST",
+  "latestDate": "2026-12-15",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社長谷川藤太郎商店",
+      "shares": 6620600,
+      "ratio": 16.31,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "THE CHASE MANHATTAN BANK, N.A. LONDON SPECIAL ACCOUNT NO.1\n\n \n\n（常任代理人：株式会社みずほ銀行決済営業部）",
+      "shares": 5223100,
+      "ratio": 12.86,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+      "shares": 4514800,
+      "ratio": 11.12,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "THE CHASE MANHATTAN BANK, N.A. LONDONSECS LENDING OMNIBUS ACCOUNT\n\n \n\n（常任代理人：株式会社みずほ銀行決済営業部）",
+      "shares": 2372600,
+      "ratio": 5.84,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "公益財団法人長谷川留学生奨学財団",
+      "shares": 2000000,
+      "ratio": 4.92,
+      "category": "foundation",
+      "category_label": "財団・学校法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "RBC IST 15 PCT NON LENDING ACCOUNT - CLIENT ACCOUNT\n\n \n\n（常任代理人：シティバンク、エヌ・エイ東京支店）",
+      "shares": 1250500,
+      "ratio": 3.08,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "長谷川香料従業員持株会",
+      "shares": 993500,
+      "ratio": 2.44,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "株式会社日本カストディ銀行\n（信託口）",
+      "shares": 949000,
+      "ratio": 2.33,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "味の素株式会社",
+      "shares": 900000,
+      "ratio": 2.21,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "THE BANK OF NEW YORK MELLON 140042\n\n \n\n（常任代理人：株式会社みずほ銀行決済営業部）",
+      "shares": 825900,
+      "ratio": 2.03,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 18.52,
+      "foreign": 23.81,
+      "trust": 13.45,
+      "foundation": 4.92,
+      "employee": 2.44
+    },
+    "individual_total": 0,
+    "top10_total": 63.14
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-15",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第65期(2025/10/01－2026/09/30)",
+      "docID": "S100ZNJJ",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社長谷川藤太郎商店",
+          "shares": 6620600,
+          "ratio": 16.31,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "THE CHASE MANHATTAN BANK, N.A. LONDON SPECIAL ACCOUNT NO.1\n\n \n\n（常任代理人：株式会社みずほ銀行決済営業部）",
+          "shares": 5223100,
+          "ratio": 12.86,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+          "shares": 4514800,
+          "ratio": 11.12,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "THE CHASE MANHATTAN BANK, N.A. LONDONSECS LENDING OMNIBUS ACCOUNT\n\n \n\n（常任代理人：株式会社みずほ銀行決済営業部）",
+          "shares": 2372600,
+          "ratio": 5.84,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "公益財団法人長谷川留学生奨学財団",
+          "shares": 2000000,
+          "ratio": 4.92,
+          "category": "foundation",
+          "category_label": "財団・学校法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "RBC IST 15 PCT NON LENDING ACCOUNT - CLIENT ACCOUNT\n\n \n\n（常任代理人：シティバンク、エヌ・エイ東京支店）",
+          "shares": 1250500,
+          "ratio": 3.08,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "長谷川香料従業員持株会",
+          "shares": 993500,
+          "ratio": 2.44,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "株式会社日本カストディ銀行\n（信託口）",
+          "shares": 949000,
+          "ratio": 2.33,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "味の素株式会社",
+          "shares": 900000,
+          "ratio": 2.21,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "THE BANK OF NEW YORK MELLON 140042\n\n \n\n（常任代理人：株式会社みずほ銀行決済営業部）",
+          "shares": 825900,
+          "ratio": 2.03,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 18.52,
+          "foreign": 23.81,
+          "trust": 13.45,
+          "foundation": 4.92,
+          "employee": 2.44
+        },
+        "individual_total": 0,
+        "top10_total": 63.14
+      }
+    }
+  ]
+}

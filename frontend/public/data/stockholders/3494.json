@@ -1,0 +1,216 @@
+{
+  "secCode": "3494",
+  "issuerName": "株式会社マリオン",
+  "updated_at": "2026/12/15 15:20 JST",
+  "latestDate": "2026-12-15",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "福田敬司",
+      "shares": 2855000,
+      "ratio": 36.4,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "SBIホールディングス株式会社",
+      "shares": 960000,
+      "ratio": 12.24,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "公益財団法人マリオン財団",
+      "shares": 707000,
+      "ratio": 9.01,
+      "category": "foundation",
+      "category_label": "財団・学校法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "西川　勝子",
+      "shares": 461000,
+      "ratio": 5.88,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "株式会社ベルーナ",
+      "shares": 450000,
+      "ratio": 5.74,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "田中　俊彦",
+      "shares": 230000,
+      "ratio": 2.93,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "笹原　みなみ",
+      "shares": 222500,
+      "ratio": 2.84,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "株式会社フレンドステージ",
+      "shares": 200000,
+      "ratio": 2.55,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "須田　忠雄",
+      "shares": 126000,
+      "ratio": 1.61,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "内藤　久子",
+      "shares": 118500,
+      "ratio": 1.51,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 51.17,
+      "corporate": 20.53,
+      "foundation": 9.01
+    },
+    "individual_total": 51.17,
+    "top10_total": 80.71
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-15",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第40期(2025/10/01－2026/09/30)",
+      "docID": "S100ZNJV",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "福田敬司",
+          "shares": 2855000,
+          "ratio": 36.4,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "SBIホールディングス株式会社",
+          "shares": 960000,
+          "ratio": 12.24,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "公益財団法人マリオン財団",
+          "shares": 707000,
+          "ratio": 9.01,
+          "category": "foundation",
+          "category_label": "財団・学校法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "西川　勝子",
+          "shares": 461000,
+          "ratio": 5.88,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "株式会社ベルーナ",
+          "shares": 450000,
+          "ratio": 5.74,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "田中　俊彦",
+          "shares": 230000,
+          "ratio": 2.93,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "笹原　みなみ",
+          "shares": 222500,
+          "ratio": 2.84,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "株式会社フレンドステージ",
+          "shares": 200000,
+          "ratio": 2.55,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "須田　忠雄",
+          "shares": 126000,
+          "ratio": 1.61,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "内藤　久子",
+          "shares": 118500,
+          "ratio": 1.51,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 51.17,
+          "corporate": 20.53,
+          "foundation": 9.01
+        },
+        "individual_total": 51.17,
+        "top10_total": 80.71
+      }
+    }
+  ]
+}
