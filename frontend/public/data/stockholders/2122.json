@@ -1,0 +1,218 @@
+{
+  "secCode": "2122",
+  "issuerName": "株式会社インタースペース",
+  "updated_at": "2026/12/19 16:33 JST",
+  "latestDate": "2026-12-17",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "河端  伸一郎",
+      "shares": 2933200,
+      "ratio": 46.73,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "河端  隼平",
+      "shares": 520000,
+      "ratio": 8.28,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "藤田  由里子",
+      "shares": 420000,
+      "ratio": 6.69,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "河端  雄樹",
+      "shares": 288000,
+      "ratio": 4.59,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "河端  繁",
+      "shares": 232000,
+      "ratio": 3.7,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "株式会社ユーズ",
+      "shares": 100000,
+      "ratio": 1.59,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "インタースペース社員持株会",
+      "shares": 93800,
+      "ratio": 1.49,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "小川　三穂子",
+      "shares": 59800,
+      "ratio": 0.95,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "尾久　一也",
+      "shares": 33600,
+      "ratio": 0.54,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "岩井コスモ証券株式会社",
+      "shares": 24900,
+      "ratio": 0.4,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 71.48,
+      "corporate": 1.59,
+      "employee": 1.49,
+      "securities": 0.4
+    },
+    "individual_total": 71.48,
+    "top10_total": 74.96
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-17",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第27期(2025/10/01－2026/09/30)",
+      "docID": "S100ZOFZ",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "河端  伸一郎",
+          "shares": 2933200,
+          "ratio": 46.73,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "河端  隼平",
+          "shares": 520000,
+          "ratio": 8.28,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "藤田  由里子",
+          "shares": 420000,
+          "ratio": 6.69,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "河端  雄樹",
+          "shares": 288000,
+          "ratio": 4.59,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "河端  繁",
+          "shares": 232000,
+          "ratio": 3.7,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "株式会社ユーズ",
+          "shares": 100000,
+          "ratio": 1.59,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "インタースペース社員持株会",
+          "shares": 93800,
+          "ratio": 1.49,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "小川　三穂子",
+          "shares": 59800,
+          "ratio": 0.95,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "尾久　一也",
+          "shares": 33600,
+          "ratio": 0.54,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "岩井コスモ証券株式会社",
+          "shares": 24900,
+          "ratio": 0.4,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 71.48,
+          "corporate": 1.59,
+          "employee": 1.49,
+          "securities": 0.4
+        },
+        "individual_total": 71.48,
+        "top10_total": 74.96
+      }
+    }
+  ]
+}

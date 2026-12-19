@@ -1,0 +1,218 @@
+{
+  "secCode": "3723",
+  "issuerName": "日本ファルコム株式会社",
+  "updated_at": "2026/12/19 16:31 JST",
+  "latestDate": "2026-12-18",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社日本ファルコムホールディングス",
+      "shares": 4160000,
+      "ratio": 42.16,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "加藤圭",
+      "shares": 1073900,
+      "ratio": 10.88,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "加藤翔",
+      "shares": 1070000,
+      "ratio": 10.84,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "五味大輔",
+      "shares": 465000,
+      "ratio": 4.71,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "INTERACTIVE BROKERS LLC（常任代理人 インタラクティブ・ブローカーズ証券株式会社）",
+      "shares": 208100,
+      "ratio": 2.1,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "CLEARSTREAM BANKING S.A.（常任代理人 香港上海銀行東京支店）",
+      "shares": 179394,
+      "ratio": 1.81,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "NORTHERN TRUST CO. (AVFC) RE NON TREATY CLIENTS ACCOUNT（常任代理人 香港上海銀行東京支店）",
+      "shares": 165850,
+      "ratio": 1.68,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "株式会社ＳＢＩ証券",
+      "shares": 160294,
+      "ratio": 1.62,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "石川三恵子",
+      "shares": 151700,
+      "ratio": 1.53,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "草野孝之",
+      "shares": 144100,
+      "ratio": 1.46,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 42.16,
+      "individual": 29.42,
+      "securities": 3.72,
+      "foreign": 3.49
+    },
+    "individual_total": 29.42,
+    "top10_total": 78.79
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-18",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第25期(2025/10/01－2026/09/30)",
+      "docID": "S100ZOWA",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社日本ファルコムホールディングス",
+          "shares": 4160000,
+          "ratio": 42.16,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "加藤圭",
+          "shares": 1073900,
+          "ratio": 10.88,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "加藤翔",
+          "shares": 1070000,
+          "ratio": 10.84,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "五味大輔",
+          "shares": 465000,
+          "ratio": 4.71,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "INTERACTIVE BROKERS LLC（常任代理人 インタラクティブ・ブローカーズ証券株式会社）",
+          "shares": 208100,
+          "ratio": 2.1,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "CLEARSTREAM BANKING S.A.（常任代理人 香港上海銀行東京支店）",
+          "shares": 179394,
+          "ratio": 1.81,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "NORTHERN TRUST CO. (AVFC) RE NON TREATY CLIENTS ACCOUNT（常任代理人 香港上海銀行東京支店）",
+          "shares": 165850,
+          "ratio": 1.68,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "株式会社ＳＢＩ証券",
+          "shares": 160294,
+          "ratio": 1.62,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "石川三恵子",
+          "shares": 151700,
+          "ratio": 1.53,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "草野孝之",
+          "shares": 144100,
+          "ratio": 1.46,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 42.16,
+          "individual": 29.42,
+          "securities": 3.72,
+          "foreign": 3.49
+        },
+        "individual_total": 29.42,
+        "top10_total": 78.79
+      }
+    }
+  ]
+}

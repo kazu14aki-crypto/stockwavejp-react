@@ -1,0 +1,220 @@
+{
+  "secCode": "5036",
+  "issuerName": "日本ビジネスシステムズ株式会社",
+  "updated_at": "2026/12/19 16:31 JST",
+  "latestDate": "2026-12-18",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社ロマネ",
+      "shares": 19460000,
+      "ratio": 40.83,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "株式会社三菱総合研究所",
+      "shares": 7275200,
+      "ratio": 15.26,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "日本マスタートラスト信託銀行株式会社（株式付与ＥＳＯＰ信託口）",
+      "shares": 2200000,
+      "ratio": 4.62,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "日本ビジネスシステムズ社員持株会",
+      "shares": 1835100,
+      "ratio": 3.85,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+      "shares": 1598500,
+      "ratio": 3.35,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "牧田　幸弘",
+      "shares": 1020000,
+      "ratio": 2.14,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "有限会社セブンレイヤーズ",
+      "shares": 684500,
+      "ratio": 1.44,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "ＣＡＣＥＩＳ　ＢＡＮＫ／ＱＵＩＮＴＥＴ　ＬＵＸＥＭＢＯＵＲＧ　ＳＵＢ　ＡＣ　／　ＵＣＩＴＳ　ＣＵＳＴＯＭＥＲＳ　ＡＣＣＯＵＮＴ\n（常任代理人　香港上海銀行東京支店）",
+      "shares": 359200,
+      "ratio": 0.75,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "森屋　正樹",
+      "shares": 304960,
+      "ratio": 0.64,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "日本マスタートラスト信託銀行株式会社（役員報酬ＢＩＰ信託口）",
+      "shares": 300000,
+      "ratio": 0.63,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 57.53,
+      "trust": 8.6,
+      "employee": 3.85,
+      "individual": 2.78,
+      "financial": 0.75
+    },
+    "individual_total": 2.78,
+    "top10_total": 73.51
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-18",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第36期(2025/10/01－2026/09/30)",
+      "docID": "S100ZOSW",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社ロマネ",
+          "shares": 19460000,
+          "ratio": 40.83,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "株式会社三菱総合研究所",
+          "shares": 7275200,
+          "ratio": 15.26,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "日本マスタートラスト信託銀行株式会社（株式付与ＥＳＯＰ信託口）",
+          "shares": 2200000,
+          "ratio": 4.62,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "日本ビジネスシステムズ社員持株会",
+          "shares": 1835100,
+          "ratio": 3.85,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+          "shares": 1598500,
+          "ratio": 3.35,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "牧田　幸弘",
+          "shares": 1020000,
+          "ratio": 2.14,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "有限会社セブンレイヤーズ",
+          "shares": 684500,
+          "ratio": 1.44,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "ＣＡＣＥＩＳ　ＢＡＮＫ／ＱＵＩＮＴＥＴ　ＬＵＸＥＭＢＯＵＲＧ　ＳＵＢ　ＡＣ　／　ＵＣＩＴＳ　ＣＵＳＴＯＭＥＲＳ　ＡＣＣＯＵＮＴ\n（常任代理人　香港上海銀行東京支店）",
+          "shares": 359200,
+          "ratio": 0.75,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "森屋　正樹",
+          "shares": 304960,
+          "ratio": 0.64,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "日本マスタートラスト信託銀行株式会社（役員報酬ＢＩＰ信託口）",
+          "shares": 300000,
+          "ratio": 0.63,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 57.53,
+          "trust": 8.6,
+          "employee": 3.85,
+          "individual": 2.78,
+          "financial": 0.75
+        },
+        "individual_total": 2.78,
+        "top10_total": 73.51
+      }
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "secCode": "8944",
+  "issuerName": "株式会社ランドビジネス",
+  "updated_at": "2026/12/19 16:31 JST",
+  "latestDate": "2026-12-18",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "亀井　正通",
+      "shares": 7641000,
+      "ratio": 38.5,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "亀井　綾子",
+      "shares": 4395900,
+      "ratio": 22.14,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "永井　詳二",
+      "shares": 700000,
+      "ratio": 3.52,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "東海東京証券株式会社",
+      "shares": 333600,
+      "ratio": 1.68,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "WILL FIELD CAPITAL PTE.LTD\n（常任代理人　立花証券株式会社）",
+      "shares": 306300,
+      "ratio": 1.54,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "森作 哲朗",
+      "shares": 263000,
+      "ratio": 1.32,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "一般社団法人飯田",
+      "shares": 260000,
+      "ratio": 1.31,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "株式会社ＫＳマネジメント",
+      "shares": 237800,
+      "ratio": 1.19,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "楽天証券株式会社共有口",
+      "shares": 223600,
+      "ratio": 1.12,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "松井証券株式会社",
+      "shares": 164900,
+      "ratio": 0.83,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 66.79,
+      "securities": 5.17,
+      "corporate": 1.19
+    },
+    "individual_total": 66.79,
+    "top10_total": 73.15
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-18",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第42期(2025/10/01－2026/09/30)",
+      "docID": "S100ZOWZ",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "亀井　正通",
+          "shares": 7641000,
+          "ratio": 38.5,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "亀井　綾子",
+          "shares": 4395900,
+          "ratio": 22.14,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "永井　詳二",
+          "shares": 700000,
+          "ratio": 3.52,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "東海東京証券株式会社",
+          "shares": 333600,
+          "ratio": 1.68,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "WILL FIELD CAPITAL PTE.LTD\n（常任代理人　立花証券株式会社）",
+          "shares": 306300,
+          "ratio": 1.54,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "森作 哲朗",
+          "shares": 263000,
+          "ratio": 1.32,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "一般社団法人飯田",
+          "shares": 260000,
+          "ratio": 1.31,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "株式会社ＫＳマネジメント",
+          "shares": 237800,
+          "ratio": 1.19,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "楽天証券株式会社共有口",
+          "shares": 223600,
+          "ratio": 1.12,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "松井証券株式会社",
+          "shares": 164900,
+          "ratio": 0.83,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 66.79,
+          "securities": 5.17,
+          "corporate": 1.19
+        },
+        "individual_total": 66.79,
+        "top10_total": 73.15
+      }
+    }
+  ]
+}

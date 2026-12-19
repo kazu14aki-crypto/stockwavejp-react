@@ -1,0 +1,220 @@
+{
+  "secCode": "9553",
+  "issuerName": "株式会社マイクロアド",
+  "updated_at": "2026/12/19 16:33 JST",
+  "latestDate": "2026-12-17",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社サイバーエージェント",
+      "shares": 12338000,
+      "ratio": 46.51,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "株式会社SWAY",
+      "shares": 1825000,
+      "ratio": 6.88,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+      "shares": 728000,
+      "ratio": 2.75,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "時水大志",
+      "shares": 513000,
+      "ratio": 1.94,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "株式会社日本カストディ銀行（信託口）",
+      "shares": 420000,
+      "ratio": 1.58,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "渡辺健太郎",
+      "shares": 329000,
+      "ratio": 1.24,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "山中剛志",
+      "shares": 267000,
+      "ratio": 1.01,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "マイクロアド従業員持株会",
+      "shares": 241000,
+      "ratio": 0.91,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "日本証券金融株式会社",
+      "shares": 219000,
+      "ratio": 0.83,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "田中宏幸",
+      "shares": 177000,
+      "ratio": 0.67,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 53.39,
+      "trust": 4.33,
+      "individual": 4.86,
+      "employee": 0.91,
+      "securities": 0.83
+    },
+    "individual_total": 4.86,
+    "top10_total": 64.32
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-17",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第20期(2025/10/01－2026/09/30)",
+      "docID": "S100ZOSN",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社サイバーエージェント",
+          "shares": 12338000,
+          "ratio": 46.51,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "株式会社SWAY",
+          "shares": 1825000,
+          "ratio": 6.88,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+          "shares": 728000,
+          "ratio": 2.75,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "時水大志",
+          "shares": 513000,
+          "ratio": 1.94,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "株式会社日本カストディ銀行（信託口）",
+          "shares": 420000,
+          "ratio": 1.58,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "渡辺健太郎",
+          "shares": 329000,
+          "ratio": 1.24,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "山中剛志",
+          "shares": 267000,
+          "ratio": 1.01,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "マイクロアド従業員持株会",
+          "shares": 241000,
+          "ratio": 0.91,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "日本証券金融株式会社",
+          "shares": 219000,
+          "ratio": 0.83,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "田中宏幸",
+          "shares": 177000,
+          "ratio": 0.67,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 53.39,
+          "trust": 4.33,
+          "individual": 4.86,
+          "employee": 0.91,
+          "securities": 0.83
+        },
+        "individual_total": 4.86,
+        "top10_total": 64.32
+      }
+    }
+  ]
+}
