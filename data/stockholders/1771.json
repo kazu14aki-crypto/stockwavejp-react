@@ -1,0 +1,214 @@
+{
+  "secCode": "1771",
+  "issuerName": "日本乾溜工業株式会社",
+  "updated_at": "2026/12/19 16:33 JST",
+  "latestDate": "2026-12-17",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社麻生",
+      "shares": 5425000,
+      "ratio": 50.1,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "伊藤忠丸紅住商テクノスチール株式会社",
+      "shares": 736000,
+      "ratio": 6.8,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "株式会社福岡銀行",
+      "shares": 245000,
+      "ratio": 2.26,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "日鉄建材株式会社",
+      "shares": 225000,
+      "ratio": 2.08,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "株式会社西日本シティ銀行",
+      "shares": 191000,
+      "ratio": 1.76,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "株式会社にしけい",
+      "shares": 188000,
+      "ratio": 1.74,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "大阪中小企業投資育成株式会社",
+      "shares": 134000,
+      "ratio": 1.24,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "株式会社スノーボールキャピタル",
+      "shares": 126000,
+      "ratio": 1.17,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "ＪＦＥ建材株式会社",
+      "shares": 123000,
+      "ratio": 1.14,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "株式会社山水製作所",
+      "shares": 121000,
+      "ratio": 1.12,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 65.39,
+      "financial": 4.02
+    },
+    "individual_total": 0,
+    "top10_total": 69.41
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-17",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第89期(2025/10/01－2026/09/30)",
+      "docID": "S100ZOKN",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社麻生",
+          "shares": 5425000,
+          "ratio": 50.1,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "伊藤忠丸紅住商テクノスチール株式会社",
+          "shares": 736000,
+          "ratio": 6.8,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "株式会社福岡銀行",
+          "shares": 245000,
+          "ratio": 2.26,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "日鉄建材株式会社",
+          "shares": 225000,
+          "ratio": 2.08,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "株式会社西日本シティ銀行",
+          "shares": 191000,
+          "ratio": 1.76,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "株式会社にしけい",
+          "shares": 188000,
+          "ratio": 1.74,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "大阪中小企業投資育成株式会社",
+          "shares": 134000,
+          "ratio": 1.24,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "株式会社スノーボールキャピタル",
+          "shares": 126000,
+          "ratio": 1.17,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "ＪＦＥ建材株式会社",
+          "shares": 123000,
+          "ratio": 1.14,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "株式会社山水製作所",
+          "shares": 121000,
+          "ratio": 1.12,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 65.39,
+          "financial": 4.02
+        },
+        "individual_total": 0,
+        "top10_total": 69.41
+      }
+    }
+  ]
+}

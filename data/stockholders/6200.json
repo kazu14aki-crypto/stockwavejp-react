@@ -1,0 +1,220 @@
+{
+  "secCode": "6200",
+  "issuerName": "株式会社インソース",
+  "updated_at": "2026/12/19 16:33 JST",
+  "latestDate": "2026-12-16",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社ルプラス",
+      "shares": 25359000,
+      "ratio": 31.18,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "日本マスタートラスト信託銀行株式会社(信託口)",
+      "shares": 5648000,
+      "ratio": 6.95,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "舟橋　孝之",
+      "shares": 5478000,
+      "ratio": 6.74,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "川端　久美子",
+      "shares": 3012000,
+      "ratio": 3.7,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "株式会社日本カストディ銀行（信託口）",
+      "shares": 2823000,
+      "ratio": 3.47,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "ＳＴＡＴＥ　ＳＴＲＥＥＴ　ＢＡＮＫ　ＡＮＤ　ＴＲＵＳＴ　ＣＯＭＰＡＮＹ　　５０５３０１（常任代理人　株式会社みずほ銀行決済営業部）",
+      "shares": 2804000,
+      "ratio": 3.45,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "ＭＳＩＰ　ＣＬＩＥＮＴ　ＳＥＣＵＲＩＴＩＥＳ（常任代理人モルガン・スタンレーＭＵＦＧ証券株式会社）",
+      "shares": 2487000,
+      "ratio": 3.06,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "株式会社ブレイク",
+      "shares": 1600000,
+      "ratio": 1.97,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "ＮＯＲＴＨＥＲＮ　ＴＲＵＳＴ　ＣＯ．（ＡＶＦＣ）　ＲＥ　ＵＫＡＩ　ＡＩＦ　ＣＬＩＥＮＴＳ　ＮＯＮ　ＬＥＮＤＩＮＧ　１０ＰＣＴ　ＴＲＥＡＴＹ　ＡＣＣＯＵＮＴ（常任代理人　香港上海銀行東京支店）",
+      "shares": 1170000,
+      "ratio": 1.44,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "ＮＯＲＴＨＥＲＮ　ＴＲＵＳＴ　ＣＯ．（ＡＶＦＣ）　ＲＥ　ＩＥＤＵ　ＵＣＩＴＳ　ＣＬＩＥＮＴＳ　ＮＯＮ　ＴＲＥＡＴＹ　ＡＣＣＯＵＮＴ　１５．３１５　ＰＣＴ（香港上海銀行東京支店）",
+      "shares": 1151000,
+      "ratio": 1.42,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 33.15,
+      "trust": 10.42,
+      "individual": 10.44,
+      "financial": 6.31,
+      "securities": 3.06
+    },
+    "individual_total": 10.44,
+    "top10_total": 63.38
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-16",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第24期(2025/10/01－2026/09/30)",
+      "docID": "S100ZODS",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社ルプラス",
+          "shares": 25359000,
+          "ratio": 31.18,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "日本マスタートラスト信託銀行株式会社(信託口)",
+          "shares": 5648000,
+          "ratio": 6.95,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "舟橋　孝之",
+          "shares": 5478000,
+          "ratio": 6.74,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "川端　久美子",
+          "shares": 3012000,
+          "ratio": 3.7,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "株式会社日本カストディ銀行（信託口）",
+          "shares": 2823000,
+          "ratio": 3.47,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "ＳＴＡＴＥ　ＳＴＲＥＥＴ　ＢＡＮＫ　ＡＮＤ　ＴＲＵＳＴ　ＣＯＭＰＡＮＹ　　５０５３０１（常任代理人　株式会社みずほ銀行決済営業部）",
+          "shares": 2804000,
+          "ratio": 3.45,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "ＭＳＩＰ　ＣＬＩＥＮＴ　ＳＥＣＵＲＩＴＩＥＳ（常任代理人モルガン・スタンレーＭＵＦＧ証券株式会社）",
+          "shares": 2487000,
+          "ratio": 3.06,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "株式会社ブレイク",
+          "shares": 1600000,
+          "ratio": 1.97,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "ＮＯＲＴＨＥＲＮ　ＴＲＵＳＴ　ＣＯ．（ＡＶＦＣ）　ＲＥ　ＵＫＡＩ　ＡＩＦ　ＣＬＩＥＮＴＳ　ＮＯＮ　ＬＥＮＤＩＮＧ　１０ＰＣＴ　ＴＲＥＡＴＹ　ＡＣＣＯＵＮＴ（常任代理人　香港上海銀行東京支店）",
+          "shares": 1170000,
+          "ratio": 1.44,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "ＮＯＲＴＨＥＲＮ　ＴＲＵＳＴ　ＣＯ．（ＡＶＦＣ）　ＲＥ　ＩＥＤＵ　ＵＣＩＴＳ　ＣＬＩＥＮＴＳ　ＮＯＮ　ＴＲＥＡＴＹ　ＡＣＣＯＵＮＴ　１５．３１５　ＰＣＴ（香港上海銀行東京支店）",
+          "shares": 1151000,
+          "ratio": 1.42,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 33.15,
+          "trust": 10.42,
+          "individual": 10.44,
+          "financial": 6.31,
+          "securities": 3.06
+        },
+        "individual_total": 10.44,
+        "top10_total": 63.38
+      }
+    }
+  ]
+}

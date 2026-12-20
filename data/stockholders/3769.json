@@ -1,0 +1,220 @@
+{
+  "secCode": "3769",
+  "issuerName": "ＧＭＯペイメントゲートウェイ株式会社",
+  "updated_at": "2026/12/19 16:33 JST",
+  "latestDate": "2026-12-17",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "GMOインターネットグループ株式会社",
+      "shares": 31172200,
+      "ratio": 40.72,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+      "shares": 9088300,
+      "ratio": 11.87,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "株式会社日本カストディ銀行（信託口）",
+      "shares": 6184065,
+      "ratio": 8.07,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "CEP LUX-ORBIS SICA V（常任代理人　シティバンク、エヌ・エイ東京支店）",
+      "shares": 2792726,
+      "ratio": 3.64,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "株式会社三井住友銀行",
+      "shares": 2501600,
+      "ratio": 3.26,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "STATE STREET BANK AND TRUST COMPANY 505001（常任代理人　株式会社みずほ銀行決済営業部）",
+      "shares": 1439274,
+      "ratio": 1.88,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "STATE STREET BANK AND TRUST COMPANY 505103（常任代理人　株式会社みずほ銀行決済営業部）",
+      "shares": 1116584,
+      "ratio": 1.45,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "JP MORGAN CHASE BANK 385781（常任代理人　株式会社みずほ銀行決済営業部）",
+      "shares": 1047502,
+      "ratio": 1.36,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "BNP PARIBAS PARIS/2S/JASDEC/CDC AVOIRS CLIENTS AIFM（常任代理人　香港上海銀行東京支店セキュリティーズ・サービシズ・オペレーションズ）",
+      "shares": 857296,
+      "ratio": 1.11,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "STATE STREET BANK AND TRUST CLIENT OMNIBUS ACCOUNT OM02 505002（常任代理人　株式会社みずほ銀行決済営業部）",
+      "shares": 782194,
+      "ratio": 1.02,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 40.72,
+      "trust": 19.94,
+      "other": 3.64,
+      "financial": 4.37,
+      "foreign": 5.71
+    },
+    "individual_total": 0,
+    "top10_total": 74.38
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-17",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第33期(2025/10/01－2026/09/30)",
+      "docID": "S100ZOG3",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "GMOインターネットグループ株式会社",
+          "shares": 31172200,
+          "ratio": 40.72,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+          "shares": 9088300,
+          "ratio": 11.87,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "株式会社日本カストディ銀行（信託口）",
+          "shares": 6184065,
+          "ratio": 8.07,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "CEP LUX-ORBIS SICA V（常任代理人　シティバンク、エヌ・エイ東京支店）",
+          "shares": 2792726,
+          "ratio": 3.64,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "株式会社三井住友銀行",
+          "shares": 2501600,
+          "ratio": 3.26,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "STATE STREET BANK AND TRUST COMPANY 505001（常任代理人　株式会社みずほ銀行決済営業部）",
+          "shares": 1439274,
+          "ratio": 1.88,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "STATE STREET BANK AND TRUST COMPANY 505103（常任代理人　株式会社みずほ銀行決済営業部）",
+          "shares": 1116584,
+          "ratio": 1.45,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "JP MORGAN CHASE BANK 385781（常任代理人　株式会社みずほ銀行決済営業部）",
+          "shares": 1047502,
+          "ratio": 1.36,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "BNP PARIBAS PARIS/2S/JASDEC/CDC AVOIRS CLIENTS AIFM（常任代理人　香港上海銀行東京支店セキュリティーズ・サービシズ・オペレーションズ）",
+          "shares": 857296,
+          "ratio": 1.11,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "STATE STREET BANK AND TRUST CLIENT OMNIBUS ACCOUNT OM02 505002（常任代理人　株式会社みずほ銀行決済営業部）",
+          "shares": 782194,
+          "ratio": 1.02,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 40.72,
+          "trust": 19.94,
+          "other": 3.64,
+          "financial": 4.37,
+          "foreign": 5.71
+        },
+        "individual_total": 0,
+        "top10_total": 74.38
+      }
+    }
+  ]
+}

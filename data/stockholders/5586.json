@@ -1,0 +1,216 @@
+{
+  "secCode": "5586",
+  "issuerName": "株式会社Ｌａｂｏｒｏ．ＡＩ",
+  "updated_at": "2026/12/19 16:32 JST",
+  "latestDate": "2026-12-18",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "椎橋 徹夫",
+      "shares": 3811800,
+      "ratio": 23.9,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "藤原 弘将",
+      "shares": 3811800,
+      "ratio": 23.9,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "株式会社博報堂",
+      "shares": 1173709,
+      "ratio": 7.3,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "松藤 洋介",
+      "shares": 847100,
+      "ratio": 5.3,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "株式会社SCREENホールディングス",
+      "shares": 352112,
+      "ratio": 2.2,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "楽天証券株式会社",
+      "shares": 230800,
+      "ratio": 1.4,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "株式会社SCREENアドバンストシステムソリューションズ",
+      "shares": 230414,
+      "ratio": 1.4,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "山口 浩司",
+      "shares": 152800,
+      "ratio": 1.0,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "福田 朋秋",
+      "shares": 136900,
+      "ratio": 0.9,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "株式会社SBI証券",
+      "shares": 90805,
+      "ratio": 0.6,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 55.0,
+      "corporate": 10.9,
+      "securities": 2.0
+    },
+    "individual_total": 55.0,
+    "top10_total": 67.9
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-18",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第11期(2025/10/01－2026/09/30)",
+      "docID": "S100ZOTM",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "椎橋 徹夫",
+          "shares": 3811800,
+          "ratio": 23.9,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "藤原 弘将",
+          "shares": 3811800,
+          "ratio": 23.9,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "株式会社博報堂",
+          "shares": 1173709,
+          "ratio": 7.3,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "松藤 洋介",
+          "shares": 847100,
+          "ratio": 5.3,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "株式会社SCREENホールディングス",
+          "shares": 352112,
+          "ratio": 2.2,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "楽天証券株式会社",
+          "shares": 230800,
+          "ratio": 1.4,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "株式会社SCREENアドバンストシステムソリューションズ",
+          "shares": 230414,
+          "ratio": 1.4,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "山口 浩司",
+          "shares": 152800,
+          "ratio": 1.0,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "福田 朋秋",
+          "shares": 136900,
+          "ratio": 0.9,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "株式会社SBI証券",
+          "shares": 90805,
+          "ratio": 0.6,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 55.0,
+          "corporate": 10.9,
+          "securities": 2.0
+        },
+        "individual_total": 55.0,
+        "top10_total": 67.9
+      }
+    }
+  ]
+}

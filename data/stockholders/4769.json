@@ -1,0 +1,220 @@
+{
+  "secCode": "4769",
+  "issuerName": "株式会社ＩＣ",
+  "updated_at": "2026/12/19 16:33 JST",
+  "latestDate": "2026-12-17",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "一般財団法人IC齋藤育英会",
+      "shares": 1161000,
+      "ratio": 15.84,
+      "category": "foundation",
+      "category_label": "財団・学校法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "IC従業員持株会",
+      "shares": 555000,
+      "ratio": 7.58,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "光通信KK投資事業有限責任組合",
+      "shares": 362000,
+      "ratio": 4.94,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "株式会社スカラ",
+      "shares": 250000,
+      "ratio": 3.41,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "史　海　波",
+      "shares": 220000,
+      "ratio": 3.0,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "山　田　亨",
+      "shares": 182000,
+      "ratio": 2.49,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "小　沢　庸　司",
+      "shares": 160000,
+      "ratio": 2.19,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "庄　子　浩",
+      "shares": 155000,
+      "ratio": 2.12,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "須　賀　明　宏",
+      "shares": 133000,
+      "ratio": 1.82,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "上　野　誠　治",
+      "shares": 107000,
+      "ratio": 1.47,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "foundation": 15.84,
+      "employee": 7.58,
+      "other": 4.94,
+      "corporate": 3.41,
+      "individual": 13.09
+    },
+    "individual_total": 13.09,
+    "top10_total": 44.86
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-17",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第49期(2025/10/01－2026/09/30)",
+      "docID": "S100ZOAI",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "一般財団法人IC齋藤育英会",
+          "shares": 1161000,
+          "ratio": 15.84,
+          "category": "foundation",
+          "category_label": "財団・学校法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "IC従業員持株会",
+          "shares": 555000,
+          "ratio": 7.58,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "光通信KK投資事業有限責任組合",
+          "shares": 362000,
+          "ratio": 4.94,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "株式会社スカラ",
+          "shares": 250000,
+          "ratio": 3.41,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "史　海　波",
+          "shares": 220000,
+          "ratio": 3.0,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "山　田　亨",
+          "shares": 182000,
+          "ratio": 2.49,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "小　沢　庸　司",
+          "shares": 160000,
+          "ratio": 2.19,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "庄　子　浩",
+          "shares": 155000,
+          "ratio": 2.12,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "須　賀　明　宏",
+          "shares": 133000,
+          "ratio": 1.82,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "上　野　誠　治",
+          "shares": 107000,
+          "ratio": 1.47,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "foundation": 15.84,
+          "employee": 7.58,
+          "other": 4.94,
+          "corporate": 3.41,
+          "individual": 13.09
+        },
+        "individual_total": 13.09,
+        "top10_total": 44.86
+      }
+    }
+  ]
+}

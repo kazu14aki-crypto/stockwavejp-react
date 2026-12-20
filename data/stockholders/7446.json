@@ -1,13 +1,13 @@
 {
   "secCode": "7446",
   "issuerName": "東北化学薬品株式会社",
-  "updated_at": "2026/12/15 15:20 JST",
-  "latestDate": "2026-12-15",
+  "updated_at": "2026/12/19 16:34 JST",
+  "latestDate": "2026-12-16",
   "latest": [
     {
       "rank": 1,
       "name": "㈱青森みちのく銀行",
-      "shares": 89600,
+      "shares": 89500,
       "ratio": 9.9,
       "category": "financial",
       "category_label": "銀行・保険",
@@ -16,23 +16,14 @@
     {
       "rank": 2,
       "name": "東北化学薬品取引先持株会",
-      "shares": 82300,
-      "ratio": 9.1,
+      "shares": 86300,
+      "ratio": 9.6,
       "category": "employee",
       "category_label": "従業員持株会",
       "is_founder_family": false
     },
     {
       "rank": 3,
-      "name": "東北化学薬品従業員持株会",
-      "shares": 51940,
-      "ratio": 5.8,
-      "category": "employee",
-      "category_label": "従業員持株会",
-      "is_founder_family": false
-    },
-    {
-      "rank": 4,
       "name": "東京中小企業投資育成㈱",
       "shares": 50800,
       "ratio": 5.6,
@@ -41,10 +32,19 @@
       "is_founder_family": false
     },
     {
+      "rank": 4,
+      "name": "東北化学薬品従業員持株会",
+      "shares": 47240,
+      "ratio": 5.2,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
       "rank": 5,
       "name": "東　康夫",
-      "shares": 41060,
-      "ratio": 4.6,
+      "shares": 40060,
+      "ratio": 4.5,
       "category": "individual",
       "category_label": "個人（創業者一族の可能性）",
       "is_founder_family": false
@@ -52,8 +52,8 @@
     {
       "rank": 6,
       "name": "東　康之",
-      "shares": 32200,
-      "ratio": 3.6,
+      "shares": 34600,
+      "ratio": 3.8,
       "category": "individual",
       "category_label": "個人（創業者一族の可能性）",
       "is_founder_family": false
@@ -98,13 +98,120 @@
   "latestSummary": {
     "by_category": {
       "financial": 9.9,
-      "employee": 14.9,
-      "individual": 24.1
+      "employee": 14.8,
+      "individual": 24.2
     },
-    "individual_total": 24.1,
+    "individual_total": 24.2,
     "top10_total": 48.9
   },
   "history": [
+    {
+      "submitDate": "2026-12-16",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第75期(2025/10/01－2026/09/30)",
+      "docID": "S100ZO0H",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "㈱青森みちのく銀行",
+          "shares": 89500,
+          "ratio": 9.9,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "東北化学薬品取引先持株会",
+          "shares": 86300,
+          "ratio": 9.6,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "東京中小企業投資育成㈱",
+          "shares": 50800,
+          "ratio": 5.6,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "東北化学薬品従業員持株会",
+          "shares": 47240,
+          "ratio": 5.2,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "東　康夫",
+          "shares": 40060,
+          "ratio": 4.5,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "東　康之",
+          "shares": 34600,
+          "ratio": 3.8,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "東ソー・ニッケミ㈱",
+          "shares": 30200,
+          "ratio": 3.4,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "日本曹達㈱",
+          "shares": 22000,
+          "ratio": 2.4,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "シスメックス㈱",
+          "shares": 20400,
+          "ratio": 2.3,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "丸山　美奈子",
+          "shares": 19790,
+          "ratio": 2.2,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "financial": 9.9,
+          "employee": 14.8,
+          "individual": 24.2
+        },
+        "individual_total": 24.2,
+        "top10_total": 48.9
+      }
+    },
     {
       "submitDate": "2026-12-15",
       "docType": "130",

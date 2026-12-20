@@ -1,0 +1,218 @@
+{
+  "secCode": "9679",
+  "issuerName": "ホウライ株式会社",
+  "updated_at": "2026/12/19 16:33 JST",
+  "latestDate": "2026-12-17",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "室町ビルサービス株式会社",
+      "shares": 534300,
+      "ratio": 12.74,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "THE HONGKONG AND SHANGHAI BANKING CORPORATION LIMITED - HONG KONG PRIVATE BANKING DIVISION CLIENT A/C 8028-394841\n(常任代理人　香港上海銀行東京支店)",
+      "shares": 304300,
+      "ratio": 7.25,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "株式会社帝国倉庫",
+      "shares": 300300,
+      "ratio": 7.16,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "室町殖産株式会社",
+      "shares": 297300,
+      "ratio": 7.09,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "THE HONGKONG AND SHANGHAI BANKING CORPORATION LTD - SINGAPORE BRANCH PRIVATE BANKING DIVISION CLIENTS A/C 8221-623793\n(常任代理人　香港上海銀行東京支店)",
+      "shares": 230200,
+      "ratio": 5.49,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "日本駐車場開発株式会社",
+      "shares": 210300,
+      "ratio": 5.01,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "株式会社三井住友銀行",
+      "shares": 208200,
+      "ratio": 4.96,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "ホウライ従業員持株会",
+      "shares": 117300,
+      "ratio": 2.8,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "宜本  正夫",
+      "shares": 105000,
+      "ratio": 2.5,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "株式会社スノーボールキャピタル",
+      "shares": 99900,
+      "ratio": 2.38,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 34.38,
+      "financial": 17.7,
+      "employee": 2.8,
+      "individual": 2.5
+    },
+    "individual_total": 2.5,
+    "top10_total": 57.38
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-17",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第143期(2025/10/01－2026/09/30)",
+      "docID": "S100ZO85",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "室町ビルサービス株式会社",
+          "shares": 534300,
+          "ratio": 12.74,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "THE HONGKONG AND SHANGHAI BANKING CORPORATION LIMITED - HONG KONG PRIVATE BANKING DIVISION CLIENT A/C 8028-394841\n(常任代理人　香港上海銀行東京支店)",
+          "shares": 304300,
+          "ratio": 7.25,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "株式会社帝国倉庫",
+          "shares": 300300,
+          "ratio": 7.16,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "室町殖産株式会社",
+          "shares": 297300,
+          "ratio": 7.09,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "THE HONGKONG AND SHANGHAI BANKING CORPORATION LTD - SINGAPORE BRANCH PRIVATE BANKING DIVISION CLIENTS A/C 8221-623793\n(常任代理人　香港上海銀行東京支店)",
+          "shares": 230200,
+          "ratio": 5.49,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "日本駐車場開発株式会社",
+          "shares": 210300,
+          "ratio": 5.01,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "株式会社三井住友銀行",
+          "shares": 208200,
+          "ratio": 4.96,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "ホウライ従業員持株会",
+          "shares": 117300,
+          "ratio": 2.8,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "宜本  正夫",
+          "shares": 105000,
+          "ratio": 2.5,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "株式会社スノーボールキャピタル",
+          "shares": 99900,
+          "ratio": 2.38,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 34.38,
+          "financial": 17.7,
+          "employee": 2.8,
+          "individual": 2.5
+        },
+        "individual_total": 2.5,
+        "top10_total": 57.38
+      }
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "secCode": "7527",
+  "issuerName": "株式会社システムソフト",
+  "updated_at": "2026/12/19 16:33 JST",
+  "latestDate": "2026-12-17",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "EL CAMINO REAL株式会社",
+      "shares": 21272000,
+      "ratio": 20.1,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "REGROWTH１号有限責任事業組合",
+      "shares": 11720000,
+      "ratio": 11.07,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+      "shares": 3806000,
+      "ratio": 3.59,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "楽天証券株式会社",
+      "shares": 3757000,
+      "ratio": 3.55,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "丸山　三千夫",
+      "shares": 2745000,
+      "ratio": 2.59,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "藤井　英樹",
+      "shares": 1400000,
+      "ratio": 1.32,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "松井証券株式会社",
+      "shares": 1354000,
+      "ratio": 1.28,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "丸山　光子",
+      "shares": 1140000,
+      "ratio": 1.07,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "合同会社ミライニホン・アセットマネジメント",
+      "shares": 1000000,
+      "ratio": 0.94,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "JP JPMSE LUX RE UBS AG LONDON BRANCH EQ CO（常任代理人　株式会社三菱UFJ銀行）",
+      "shares": 903000,
+      "ratio": 0.85,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 21.04,
+      "other": 11.07,
+      "trust": 3.59,
+      "securities": 4.83,
+      "individual": 4.98,
+      "foreign": 0.85
+    },
+    "individual_total": 4.98,
+    "top10_total": 46.36
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-17",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第45期(2025/10/01－2026/09/30)",
+      "docID": "S100ZOIE",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "EL CAMINO REAL株式会社",
+          "shares": 21272000,
+          "ratio": 20.1,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "REGROWTH１号有限責任事業組合",
+          "shares": 11720000,
+          "ratio": 11.07,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+          "shares": 3806000,
+          "ratio": 3.59,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "楽天証券株式会社",
+          "shares": 3757000,
+          "ratio": 3.55,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "丸山　三千夫",
+          "shares": 2745000,
+          "ratio": 2.59,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "藤井　英樹",
+          "shares": 1400000,
+          "ratio": 1.32,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "松井証券株式会社",
+          "shares": 1354000,
+          "ratio": 1.28,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "丸山　光子",
+          "shares": 1140000,
+          "ratio": 1.07,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "合同会社ミライニホン・アセットマネジメント",
+          "shares": 1000000,
+          "ratio": 0.94,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "JP JPMSE LUX RE UBS AG LONDON BRANCH EQ CO（常任代理人　株式会社三菱UFJ銀行）",
+          "shares": 903000,
+          "ratio": 0.85,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 21.04,
+          "other": 11.07,
+          "trust": 3.59,
+          "securities": 4.83,
+          "individual": 4.98,
+          "foreign": 0.85
+        },
+        "individual_total": 4.98,
+        "top10_total": 46.36
+      }
+    }
+  ]
+}

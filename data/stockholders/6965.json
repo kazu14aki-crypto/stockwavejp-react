@@ -1,0 +1,218 @@
+{
+  "secCode": "6965",
+  "issuerName": "浜松ホトニクス株式会社",
+  "updated_at": "2026/12/19 16:32 JST",
+  "latestDate": "2026-12-17",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+      "shares": 44800000,
+      "ratio": 15.52,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "株式会社日本カストディ銀行（信託口）",
+      "shares": 15251000,
+      "ratio": 5.28,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "浜松ホトニクス従業員持株会",
+      "shares": 8642000,
+      "ratio": 2.99,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "野村信託銀行株式会社（投信口）",
+      "shares": 5742000,
+      "ratio": 1.99,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "株式会社日本カストディ銀行（信託口４）",
+      "shares": 4900000,
+      "ratio": 1.7,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "ステート　ストリート　バンク　アンド　トラスト　カンパニー　505301\n（常任代理人　株式会社みずほ銀行決済営業部）",
+      "shares": 4674000,
+      "ratio": 1.62,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "ステート　ストリート　バンク　アンド　トラスト　カンパニー 505001\n（常任代理人　株式会社みずほ銀行決済営業部）",
+      "shares": 4141000,
+      "ratio": 1.43,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "ジェーピー　モルガン　チェース　バンク　385781\n（常任代理人　株式会社みずほ銀行決済営業部）",
+      "shares": 4118000,
+      "ratio": 1.43,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "ステート　ストリート　バンク　アンド　トラスト　カンパニー　505223\n（常任代理人　株式会社みずほ銀行決済営業部",
+      "shares": 3830000,
+      "ratio": 1.33,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "ＪＰモルガン証券株式会社",
+      "shares": 3362000,
+      "ratio": 1.16,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "trust": 24.49,
+      "employee": 2.99,
+      "financial": 5.81,
+      "securities": 1.16
+    },
+    "individual_total": 0,
+    "top10_total": 34.45
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-17",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第79期(2025/10/01－2026/09/30)",
+      "docID": "S100ZOOR",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+          "shares": 44800000,
+          "ratio": 15.52,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "株式会社日本カストディ銀行（信託口）",
+          "shares": 15251000,
+          "ratio": 5.28,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "浜松ホトニクス従業員持株会",
+          "shares": 8642000,
+          "ratio": 2.99,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "野村信託銀行株式会社（投信口）",
+          "shares": 5742000,
+          "ratio": 1.99,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "株式会社日本カストディ銀行（信託口４）",
+          "shares": 4900000,
+          "ratio": 1.7,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "ステート　ストリート　バンク　アンド　トラスト　カンパニー　505301\n（常任代理人　株式会社みずほ銀行決済営業部）",
+          "shares": 4674000,
+          "ratio": 1.62,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "ステート　ストリート　バンク　アンド　トラスト　カンパニー 505001\n（常任代理人　株式会社みずほ銀行決済営業部）",
+          "shares": 4141000,
+          "ratio": 1.43,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "ジェーピー　モルガン　チェース　バンク　385781\n（常任代理人　株式会社みずほ銀行決済営業部）",
+          "shares": 4118000,
+          "ratio": 1.43,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "ステート　ストリート　バンク　アンド　トラスト　カンパニー　505223\n（常任代理人　株式会社みずほ銀行決済営業部",
+          "shares": 3830000,
+          "ratio": 1.33,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "ＪＰモルガン証券株式会社",
+          "shares": 3362000,
+          "ratio": 1.16,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "trust": 24.49,
+          "employee": 2.99,
+          "financial": 5.81,
+          "securities": 1.16
+        },
+        "individual_total": 0,
+        "top10_total": 34.45
+      }
+    }
+  ]
+}

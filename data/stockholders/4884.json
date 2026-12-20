@@ -1,0 +1,218 @@
+{
+  "secCode": "4884",
+  "issuerName": "クリングルファーマ株式会社",
+  "updated_at": "2026/12/19 16:31 JST",
+  "latestDate": "2026-12-18",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "日本全薬工業株式会社",
+      "shares": 500840,
+      "ratio": 5.83,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "株式会社ＳＢＩ証券",
+      "shares": 442341,
+      "ratio": 5.15,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "山田　哲夫",
+      "shares": 179900,
+      "ratio": 2.09,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "MSIP CLIENT SECURITIES\n（常任代理人　モルガン・スタンレーＭＵＦＧ証券株式会社）",
+      "shares": 144500,
+      "ratio": 1.68,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "米澤　仁志",
+      "shares": 140200,
+      "ratio": 1.63,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "高山　二郎",
+      "shares": 120500,
+      "ratio": 1.4,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "上田八木短資株式会社",
+      "shares": 111800,
+      "ratio": 1.3,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "BNYM SA/NV FOR BNYM FOR BNYM GCM CLIENT ACCTS M ILM FE\n（常任代理人　株式会社三菱ＵＦＪ銀行）",
+      "shares": 108977,
+      "ratio": 1.27,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "安達　喜一",
+      "shares": 108400,
+      "ratio": 1.26,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "服部　祐昌",
+      "shares": 100000,
+      "ratio": 1.16,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 7.13,
+      "securities": 6.83,
+      "individual": 7.54,
+      "foreign": 1.27
+    },
+    "individual_total": 7.54,
+    "top10_total": 22.77
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-18",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第25期(2025/10/01－2026/09/30)",
+      "docID": "S100ZP42",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "日本全薬工業株式会社",
+          "shares": 500840,
+          "ratio": 5.83,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "株式会社ＳＢＩ証券",
+          "shares": 442341,
+          "ratio": 5.15,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "山田　哲夫",
+          "shares": 179900,
+          "ratio": 2.09,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "MSIP CLIENT SECURITIES\n（常任代理人　モルガン・スタンレーＭＵＦＧ証券株式会社）",
+          "shares": 144500,
+          "ratio": 1.68,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "米澤　仁志",
+          "shares": 140200,
+          "ratio": 1.63,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "高山　二郎",
+          "shares": 120500,
+          "ratio": 1.4,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "上田八木短資株式会社",
+          "shares": 111800,
+          "ratio": 1.3,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "BNYM SA/NV FOR BNYM FOR BNYM GCM CLIENT ACCTS M ILM FE\n（常任代理人　株式会社三菱ＵＦＪ銀行）",
+          "shares": 108977,
+          "ratio": 1.27,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "安達　喜一",
+          "shares": 108400,
+          "ratio": 1.26,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "服部　祐昌",
+          "shares": 100000,
+          "ratio": 1.16,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 7.13,
+          "securities": 6.83,
+          "individual": 7.54,
+          "foreign": 1.27
+        },
+        "individual_total": 7.54,
+        "top10_total": 22.77
+      }
+    }
+  ]
+}

@@ -1,14 +1,14 @@
 {
   "secCode": "9699",
   "issuerName": "ニシオホールディングス株式会社",
-  "updated_at": "2026/11/17 03:39 JST",
-  "latestDate": "2026-11-10",
+  "updated_at": "2026/12/19 16:31 JST",
+  "latestDate": "2026-12-18",
   "latest": [
     {
       "rank": 1,
       "name": "サンコー機販㈱",
       "shares": 3060000,
-      "ratio": 11.02,
+      "ratio": 11.2,
       "category": "individual",
       "category_label": "個人（創業者一族の可能性）",
       "is_founder_family": false
@@ -16,26 +16,26 @@
     {
       "rank": 2,
       "name": "日本マスタートラスト信託銀行㈱（信託口）",
-      "shares": 2976000,
-      "ratio": 10.72,
+      "shares": 2807000,
+      "ratio": 10.27,
       "category": "trust",
       "category_label": "信託口（国内機関・年金/投信）",
       "is_founder_family": false
     },
     {
       "rank": 3,
-      "name": "THE SFP VALUE REALIZATION MASTER FUND LTD．\n（常任代理人　立花証券㈱）",
-      "shares": 2904000,
-      "ratio": 10.46,
-      "category": "securities",
-      "category_label": "証券会社",
+      "name": "GOLDMAN SACHS INTERNATIONAL\n（常任代理人　ゴールドマン・サックス証券㈱）",
+      "shares": 2518000,
+      "ratio": 9.21,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
       "is_founder_family": false
     },
     {
       "rank": 4,
       "name": "西尾　公志",
       "shares": 1311000,
-      "ratio": 4.72,
+      "ratio": 4.8,
       "category": "individual",
       "category_label": "個人（創業者一族の可能性）",
       "is_founder_family": false
@@ -43,53 +43,53 @@
     {
       "rank": 5,
       "name": "ニシオホールディングス社員持株会",
-      "shares": 1212000,
-      "ratio": 4.37,
+      "shares": 1200000,
+      "ratio": 4.39,
       "category": "employee",
       "category_label": "従業員持株会",
       "is_founder_family": false
     },
     {
       "rank": 6,
-      "name": "㈱日本カストディ銀行（信託口）",
-      "shares": 984000,
-      "ratio": 3.55,
-      "category": "trust",
-      "category_label": "信託口（国内機関・年金/投信）",
+      "name": "ニシオホールディングス取引先持株会",
+      "shares": 883000,
+      "ratio": 3.23,
+      "category": "employee",
+      "category_label": "従業員持株会",
       "is_founder_family": false
     },
     {
       "rank": 7,
-      "name": "ニシオホールディングス取引先持株会",
-      "shares": 924000,
-      "ratio": 3.33,
-      "category": "employee",
-      "category_label": "従業員持株会",
+      "name": "㈱日本カストディ銀行（信託口）",
+      "shares": 879000,
+      "ratio": 3.22,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
       "is_founder_family": false
     },
     {
       "rank": 8,
       "name": "一般財団法人レントオール奨学財団",
       "shares": 840000,
-      "ratio": 3.03,
+      "ratio": 3.07,
       "category": "foundation",
       "category_label": "財団・学校法人",
       "is_founder_family": false
     },
     {
       "rank": 9,
-      "name": "日浦　知子",
-      "shares": 705000,
-      "ratio": 2.54,
-      "category": "individual",
-      "category_label": "個人（創業者一族の可能性）",
+      "name": "STATE STREET BANK AND TRUST COMPANY 505223　（常任代理人　㈱みずほ銀行）",
+      "shares": 787000,
+      "ratio": 2.88,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
       "is_founder_family": false
     },
     {
       "rank": 10,
-      "name": "㈲ニシオトレーディング",
-      "shares": 700000,
-      "ratio": 2.52,
+      "name": "日浦　知子",
+      "shares": 705000,
+      "ratio": 2.58,
       "category": "individual",
       "category_label": "個人（創業者一族の可能性）",
       "is_founder_family": false
@@ -97,16 +97,125 @@
   ],
   "latestSummary": {
     "by_category": {
-      "individual": 20.8,
-      "trust": 14.27,
-      "securities": 10.46,
-      "employee": 7.7,
-      "foundation": 3.03
+      "individual": 18.58,
+      "trust": 13.49,
+      "foreign": 12.09,
+      "employee": 7.62,
+      "foundation": 3.07
     },
-    "individual_total": 20.8,
-    "top10_total": 56.26
+    "individual_total": 18.58,
+    "top10_total": 54.85
   },
   "history": [
+    {
+      "submitDate": "2026-12-18",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第68期(2025/10/01－2026/09/30)",
+      "docID": "S100ZOPE",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "サンコー機販㈱",
+          "shares": 3060000,
+          "ratio": 11.2,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "日本マスタートラスト信託銀行㈱（信託口）",
+          "shares": 2807000,
+          "ratio": 10.27,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "GOLDMAN SACHS INTERNATIONAL\n（常任代理人　ゴールドマン・サックス証券㈱）",
+          "shares": 2518000,
+          "ratio": 9.21,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "西尾　公志",
+          "shares": 1311000,
+          "ratio": 4.8,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "ニシオホールディングス社員持株会",
+          "shares": 1200000,
+          "ratio": 4.39,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "ニシオホールディングス取引先持株会",
+          "shares": 883000,
+          "ratio": 3.23,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "㈱日本カストディ銀行（信託口）",
+          "shares": 879000,
+          "ratio": 3.22,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "一般財団法人レントオール奨学財団",
+          "shares": 840000,
+          "ratio": 3.07,
+          "category": "foundation",
+          "category_label": "財団・学校法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "STATE STREET BANK AND TRUST COMPANY 505223　（常任代理人　㈱みずほ銀行）",
+          "shares": 787000,
+          "ratio": 2.88,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "日浦　知子",
+          "shares": 705000,
+          "ratio": 2.58,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 18.58,
+          "trust": 13.49,
+          "foreign": 12.09,
+          "employee": 7.62,
+          "foundation": 3.07
+        },
+        "individual_total": 18.58,
+        "top10_total": 54.85
+      }
+    },
     {
       "submitDate": "2026-11-10",
       "docType": "130",

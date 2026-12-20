@@ -1,0 +1,218 @@
+{
+  "secCode": "3747",
+  "issuerName": "株式会社インタートレード",
+  "updated_at": "2026/12/19 16:34 JST",
+  "latestDate": "2026-12-16",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社ジャパンインベストメントアドバイザー",
+      "shares": 1432900,
+      "ratio": 19.94,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "西　本　一　也",
+      "shares": 1346400,
+      "ratio": 18.74,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "尾　﨑　孝　博",
+      "shares": 216100,
+      "ratio": 3.01,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "ＪＰモルガン証券株式会社",
+      "shares": 198300,
+      "ratio": 2.76,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "西　本　か　な",
+      "shares": 125500,
+      "ratio": 1.75,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "インタートレード従業員持株会",
+      "shares": 111500,
+      "ratio": 1.55,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "津 田 治",
+      "shares": 81800,
+      "ratio": 1.14,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "楽天証券株式会社",
+      "shares": 76000,
+      "ratio": 1.06,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "神　成　正　幸",
+      "shares": 70400,
+      "ratio": 0.98,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "藤　井　敏　章",
+      "shares": 70000,
+      "ratio": 0.97,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 19.94,
+      "individual": 26.59,
+      "securities": 3.82,
+      "employee": 1.55
+    },
+    "individual_total": 26.59,
+    "top10_total": 51.9
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-16",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第28期(2025/10/01－2026/09/30)",
+      "docID": "S100ZOI5",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社ジャパンインベストメントアドバイザー",
+          "shares": 1432900,
+          "ratio": 19.94,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "西　本　一　也",
+          "shares": 1346400,
+          "ratio": 18.74,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "尾　﨑　孝　博",
+          "shares": 216100,
+          "ratio": 3.01,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "ＪＰモルガン証券株式会社",
+          "shares": 198300,
+          "ratio": 2.76,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "西　本　か　な",
+          "shares": 125500,
+          "ratio": 1.75,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "インタートレード従業員持株会",
+          "shares": 111500,
+          "ratio": 1.55,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "津 田 治",
+          "shares": 81800,
+          "ratio": 1.14,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "楽天証券株式会社",
+          "shares": 76000,
+          "ratio": 1.06,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "神　成　正　幸",
+          "shares": 70400,
+          "ratio": 0.98,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "藤　井　敏　章",
+          "shares": 70000,
+          "ratio": 0.97,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 19.94,
+          "individual": 26.59,
+          "securities": 3.82,
+          "employee": 1.55
+        },
+        "individual_total": 26.59,
+        "top10_total": 51.9
+      }
+    }
+  ]
+}
