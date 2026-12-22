@@ -1,49 +1,49 @@
 {
- "updated_at": "2026-12-16",
+ "updated_at": "2026-12-22",
  "investors": [
   {
    "key": "野村證券",
-   "positions": 160
+   "positions": 168
   },
   {
    "key": "光通信",
-   "positions": 98
+   "positions": 106
   },
   {
    "key": "Ｆｉｄｅｌｉｔｙ Ｍａｎａｇｅｍｅｎｔ ＆ Ｒｅｓｅａｒｃｈ Ｃｏｍｐａｎｙ ＬＬＣ",
-   "positions": 74
+   "positions": 80
   },
   {
    "key": "ＦＭＲ ＬＬＣ",
-   "positions": 69
+   "positions": 74
   },
   {
    "key": "みずほ銀行",
+   "positions": 63
+  },
+  {
+   "key": "三菱ＵＦＪフィナンシャル・グループ",
    "positions": 62
   },
   {
    "key": "ブラックロック・ジャパン",
-   "positions": 59
-  },
-  {
-   "key": "三井住友トラスト・アセットマネジメント",
-   "positions": 53
-  },
-  {
-   "key": "三菱ＵＦＪフィナンシャル・グループ",
-   "positions": 53
+   "positions": 62
   },
   {
    "key": "三井住友ＤＳアセットマネジメント",
-   "positions": 53
+   "positions": 57
+  },
+  {
+   "key": "三井住友トラスト・アセットマネジメント",
+   "positions": 57
   },
   {
    "key": "野村アセットマネジメント",
-   "positions": 40
+   "positions": 47
   },
   {
    "key": "三井住友信託銀行",
-   "positions": 33
+   "positions": 38
   },
   {
    "key": "Ｏａｓｉｓ Ｍａｎａｇｅｍｅｎｔ Ｃｏｍｐａｎｙ Ｌｔｄ．",
@@ -55,62 +55,66 @@
   },
   {
    "key": "みずほ証券",
-   "positions": 24
+   "positions": 26
   },
   {
    "key": "ＳＢＩ証券",
-   "positions": 23
-  },
-  {
-   "key": "ＳＭＢＣ日興証券",
-   "positions": 20
+   "positions": 26
   },
   {
    "key": "アセットマネジメントＯｎｅ",
-   "positions": 20
+   "positions": 24
+  },
+  {
+   "key": "ＳＭＢＣ日興証券",
+   "positions": 22
+  },
+  {
+   "key": "ゴールドマン・サックス証券",
+   "positions": 13
+  },
+  {
+   "key": "Ｅｖｏ Ｆｕｎｄ",
+   "positions": 13
+  },
+  {
+   "key": "モルガン・スタンレーＭＵＦＧ証券",
+   "positions": 13
   },
   {
    "key": "シルチェスター・インターナショナル・インベスターズ・エルエルピー",
    "positions": 13
   },
   {
-   "key": "Ｅｖｏ Ｆｕｎｄ",
-   "positions": 12
-  },
-  {
-   "key": "ゴールドマン・サックス証券",
-   "positions": 12
-  },
-  {
-   "key": "モルガン・スタンレーＭＵＦＧ証券",
-   "positions": 12
-  },
-  {
    "key": "みずほ信託銀行",
-   "positions": 11
-  },
-  {
-   "key": "シティインデックスイレブンス",
-   "positions": 10
+   "positions": 12
   },
   {
    "key": "Ｌｏｎｇ Ｃｏｒｒｉｄｏｒ Ａｓｓｅｔ Ｍａｎａｇｅｍｅｎｔ Ｌｉｍｉｔｅｄ",
-   "positions": 10
+   "positions": 11
   },
   {
    "key": "ＪＰモルガン・アセット・マネジメント",
-   "positions": 10
+   "positions": 11
   },
   {
    "key": "フィデリティ投信",
    "positions": 10
   },
   {
+   "key": "シティインデックスイレブンス",
+   "positions": 10
+  },
+  {
+   "key": "大和アセットマネジメント",
+   "positions": 9
+  },
+  {
    "key": "アセット・バリュー・インベスターズ・リミテッド",
    "positions": 9
   },
   {
-   "key": "大和アセットマネジメント",
+   "key": "ストラテジックキャピタル",
    "positions": 9
   },
   {
@@ -118,8 +122,24 @@
    "positions": 9
   },
   {
-   "key": "ストラテジックキャピタル",
-   "positions": 9
+   "key": "伊藤忠商事",
+   "positions": 8
+  },
+  {
+   "key": "りそな銀行",
+   "positions": 8
+  },
+  {
+   "key": "グランサム、マヨ、ヴァン オッテルロー アンド カンパニー エルエルシー",
+   "positions": 8
+  },
+  {
+   "key": "楽天証券",
+   "positions": 8
+  },
+  {
+   "key": "スパークス・アセット・マネジメント",
+   "positions": 8
   },
   {
    "key": "ｆｕｎｄｎｏｔｅ",
@@ -130,24 +150,28 @@
    "positions": 8
   },
   {
-   "key": "伊藤忠商事",
+   "key": "アローストリート・キャピタル・リミテッド・パートナーシップ",
    "positions": 7
   },
   {
-   "key": "りそな銀行",
+   "key": "ＮＯＭＵＲＡ ＩＮＴＥＲＮＡＴＩＯＮＡＬ ＰＬＣ",
    "positions": 7
   },
   {
-   "key": "楽天証券",
+   "key": "日本生命保険相互会社",
    "positions": 7
   },
   {
-   "key": "スパークス・アセット・マネジメント",
+   "key": "ＪＰモルガン証券",
    "positions": 7
   },
   {
-   "key": "グランサム、マヨ、ヴァン オッテルロー アンド カンパニー エルエルシー",
-   "positions": 7
+   "key": "シンプレクス・アセット・マネジメント",
+   "positions": 6
+  },
+  {
+   "key": "ＳｉｌｖｅｒＣａｐｅ Ｉｎｖｅｓｔｍｅｎｔｓ Ｌｉｍｉｔｅｄ",
+   "positions": 6
   },
   {
    "key": "ＳＢＩインベストメント",
@@ -158,15 +182,15 @@
    "positions": 6
   },
   {
+   "key": "ＣＡＮＴＯＲ ＦＩＴＺＧＥＲＡＬＤ ＥＵＲＯＰＥ",
+   "positions": 6
+  },
+  {
    "key": "日本製鉄",
    "positions": 6
   },
   {
    "key": "第一生命保険",
-   "positions": 6
-  },
-  {
-   "key": "ＪＰモルガン証券",
    "positions": 6
   },
   {
@@ -186,23 +210,39 @@
    "positions": 6
   },
   {
-   "key": "日本生命保険相互会社",
+   "key": "オービス・インベストメント・マネジメント・リミテッド",
    "positions": 6
-  },
-  {
-   "key": "ＳｉｌｖｅｒＣａｐｅ Ｉｎｖｅｓｔｍｅｎｔｓ Ｌｉｍｉｔｅｄ",
-   "positions": 6
-  },
-  {
-   "key": "カナメ・キャピタル・エルピー（Ｋａｎａｍｅ Ｃａｐｉｔａｌ，Ｌ．Ｐ．）",
-   "positions": 5
   },
   {
    "key": "ゼナーアセットマネジメントエルエルピー",
    "positions": 5
   },
   {
+   "key": "マサチューセッツ・ファイナンシャル・サービセズ・カンパニー",
+   "positions": 5
+  },
+  {
+   "key": "有限会社キャピタル・マネジメント",
+   "positions": 5
+  },
+  {
+   "key": "カナメ・キャピタル・エルピー（Ｋａｎａｍｅ Ｃａｐｉｔａｌ，Ｌ．Ｐ．）",
+   "positions": 5
+  },
+  {
+   "key": "ヒューリック",
+   "positions": 5
+  },
+  {
+   "key": "いちごアセットマネジメント・インタ－ナショナル・ピ－ティ－イ－・リミテッド",
+   "positions": 5
+  },
+  {
    "key": "マラソン・アセット・マネジメント・リミテッド",
+   "positions": 5
+  },
+  {
+   "key": "ウエリントン・マネージメント・カンパニー・エルエルピー",
    "positions": 5
   },
   {
@@ -222,23 +262,7 @@
    "positions": 5
   },
   {
-   "key": "有限会社キャピタル・マネジメント",
-   "positions": 5
-  },
-  {
-   "key": "ＣＡＮＴＯＲ ＦＩＴＺＧＥＲＡＬＤ ＥＵＲＯＰＥ",
-   "positions": 5
-  },
-  {
-   "key": "アローストリート・キャピタル・リミテッド・パートナーシップ",
-   "positions": 5
-  },
-  {
    "key": "モルガン・スタンレー・アンド・カンパニー・インターナショナル・ピーエルシー",
-   "positions": 5
-  },
-  {
-   "key": "ＮＯＭＵＲＡ ＩＮＴＥＲＮＡＴＩＯＮＡＬ ＰＬＣ",
    "positions": 5
   },
   {
@@ -246,15 +270,35 @@
    "positions": 5
   },
   {
-   "key": "オービス・インベストメント・マネジメント・リミテッド",
-   "positions": 5
-  },
-  {
    "key": "Ｍ＆Ｇインベストメント・マネジメント・リミテッド",
    "positions": 5
   },
   {
-   "key": "ヒューリック",
+   "key": "ユービーエス・エイ・ジー（銀行）",
+   "positions": 4
+  },
+  {
+   "key": "重田 光時",
+   "positions": 4
+  },
+  {
+   "key": "マッコーリー バンク リミテッド",
+   "positions": 4
+  },
+  {
+   "key": "ａｂｃ",
+   "positions": 4
+  },
+  {
+   "key": "ＳＢＩホールディングス",
+   "positions": 4
+  },
+  {
+   "key": "りそなアセットマネジメント",
+   "positions": 4
+  },
+  {
+   "key": "ＡＸＩＵＭ ＣＡＰＩＴＡＬ ＰＴＥ．ＬＴＤ．",
    "positions": 4
   },
   {
@@ -266,10 +310,6 @@
    "positions": 4
   },
   {
-   "key": "りそなアセットマネジメント",
-   "positions": 4
-  },
-  {
    "key": "ＦＩＡＭ ＬＬＣ",
    "positions": 4
   },
@@ -278,11 +318,11 @@
    "positions": 4
   },
   {
-   "key": "住友化学",
+   "key": "大和証券",
    "positions": 4
   },
   {
-   "key": "シンプレクス・アセット・マネジメント",
+   "key": "住友化学",
    "positions": 4
   },
   {
@@ -291,22 +331,6 @@
   },
   {
    "key": "ＬＩＭ Ａｄｖｉｓｏｒｓ Ｌｉｍｉｔｅｄ",
-   "positions": 4
-  },
-  {
-   "key": "ＡＸＩＵＭ ＣＡＰＩＴＡＬ ＰＴＥ．ＬＴＤ．",
-   "positions": 4
-  },
-  {
-   "key": "マサチューセッツ・ファイナンシャル・サービセズ・カンパニー",
-   "positions": 4
-  },
-  {
-   "key": "ウエリントン・マネージメント・カンパニー・エルエルピー",
-   "positions": 4
-  },
-  {
-   "key": "ＳＢＩホールディングス",
    "positions": 4
   },
   {
@@ -326,10 +350,6 @@
    "positions": 4
   },
   {
-   "key": "いちごアセットマネジメント・インタ－ナショナル・ピ－ティ－イ－・リミテッド",
-   "positions": 4
-  },
-  {
    "key": "Ｕｍｉｏｓ",
    "positions": 4
   },
@@ -342,15 +362,31 @@
    "positions": 4
   },
   {
+   "key": "ＢｏｆＡ証券",
+   "positions": 3
+  },
+  {
+   "key": "ＴＩＳＩ",
+   "positions": 3
+  },
+  {
+   "key": "東海東京証券",
+   "positions": 3
+  },
+  {
+   "key": "牧 寛之",
+   "positions": 3
+  },
+  {
+   "key": "ジェー・ピー・モルガン・セキュリティーズ・ピーエルシー",
+   "positions": 3
+  },
+  {
+   "key": "三崎優太",
+   "positions": 3
+  },
+  {
    "key": "日本アジア投資",
-   "positions": 3
-  },
-  {
-   "key": "マッコーリー バンク リミテッド",
-   "positions": 3
-  },
-  {
-   "key": "ａｂｃ",
    "positions": 3
   },
   {
@@ -366,19 +402,7 @@
    "positions": 3
   },
   {
-   "key": "ＢｏｆＡ証券",
-   "positions": 3
-  },
-  {
-   "key": "牧 寛之",
-   "positions": 3
-  },
-  {
    "key": "イーストスプリング・インベストメンツ（シンガポール）リミテッド",
-   "positions": 3
-  },
-  {
-   "key": "大和証券",
    "positions": 3
   },
   {
@@ -394,11 +418,11 @@
    "positions": 3
   },
   {
-   "key": "グロース・キャピタル",
+   "key": "アーカス・インベストメント・リミテッド",
    "positions": 3
   },
   {
-   "key": "ユービーエス・エイ・ジー（銀行）",
+   "key": "グロース・キャピタル",
    "positions": 3
   },
   {
@@ -422,6 +446,10 @@
    "positions": 3
   },
   {
+   "key": "麻生",
+   "positions": 3
+  },
+  {
    "key": "ジャフコ グループ",
    "positions": 3
   },
@@ -442,6 +470,10 @@
    "positions": 3
   },
   {
+   "key": "アモーヴァ・アセットマネジメント",
+   "positions": 3
+  },
+  {
    "key": "Ｂｅ Ｂｒａｖｅ",
    "positions": 3
   },
@@ -454,19 +486,19 @@
    "positions": 3
   },
   {
-   "key": "アイキュー・イーキュー・ファンド・マネジメント（シンガポール）プライベート・リミテッド",
+   "key": "兼松エレクトロニクス",
    "positions": 2
   },
   {
-   "key": "大和ハウス工業",
+   "key": "ＫＡＮＤＢ ＩＮＶＥＳＴＭＥＮＴ ＬＬＣ",
    "positions": 2
   },
   {
-   "key": "東日本旅客鉄道",
+   "key": "イクヨ",
    "positions": 2
   },
   {
-   "key": "日本成長投資アライアンス",
+   "key": "トライアイズ",
    "positions": 2
   },
   {
@@ -474,15 +506,27 @@
    "positions": 2
   },
   {
-   "key": "三井物産",
+   "key": "サイブリッジ合同会社",
    "positions": 2
   },
   {
-   "key": "ＴＩＳＩ",
+   "key": "Ｃｈａｒｏｎ Ｆｉｎａｎｃｅ ＧｍｂＨ",
    "positions": 2
   },
   {
-   "key": "ベルインベストメンツ",
+   "key": "東日本旅客鉄道",
+   "positions": 2
+  },
+  {
+   "key": "オリックス",
+   "positions": 2
+  },
+  {
+   "key": "東宝",
+   "positions": 2
+  },
+  {
+   "key": "アイキュー・イーキュー・ファンド・マネジメント（シンガポール）プライベート・リミテッド",
    "positions": 2
   },
   {
@@ -490,7 +534,31 @@
    "positions": 2
   },
   {
+   "key": "大和ハウス工業",
+   "positions": 2
+  },
+  {
+   "key": "日本成長投資アライアンス",
+   "positions": 2
+  },
+  {
+   "key": "三井物産",
+   "positions": 2
+  },
+  {
+   "key": "ジャパンインベストメントアドバイザー",
+   "positions": 2
+  },
+  {
+   "key": "ベルインベストメンツ",
+   "positions": 2
+  },
+  {
    "key": "ソン ユウ ニン（Ｓｕｎ Ｙｏｕ Ｎｉｎｇ）",
+   "positions": 2
+  },
+  {
+   "key": "ＮＡＮＫＡＩ",
    "positions": 2
   },
   {
@@ -534,23 +602,11 @@
    "positions": 2
   },
   {
-   "key": "アーカス・インベストメント・リミテッド",
-   "positions": 2
-  },
-  {
-   "key": "イクヨ",
+   "key": "ＡＡＧＳ Ｉｎｖｅｓｔｍｅｎｔ， Ｉｎｃ．",
    "positions": 2
   },
   {
    "key": "ＵＬＴＩＭＡＴＥ ＣＬＡＳＳＩＣ ＩＮＶＥＳＴＭＥＮＴ ＬＬＣ",
-   "positions": 2
-  },
-  {
-   "key": "Ｃｈａｒｏｎ Ｆｉｎａｎｃｅ ＧｍｂＨ",
-   "positions": 2
-  },
-  {
-   "key": "東海東京証券",
    "positions": 2
   },
   {
@@ -562,7 +618,7 @@
    "positions": 2
   },
   {
-   "key": "オリックス",
+   "key": "ＳＯＭＰＯホールディングス",
    "positions": 2
   },
   {
@@ -570,11 +626,7 @@
    "positions": 2
   },
   {
-   "key": "サイブリッジ合同会社",
-   "positions": 2
-  },
-  {
-   "key": "ジェー・ピー・モルガン・セキュリティーズ・ピーエルシー",
+   "key": "日本駐車場開発",
    "positions": 2
   },
   {
@@ -634,10 +686,6 @@
    "positions": 2
   },
   {
-   "key": "三崎優太",
-   "positions": 2
-  },
-  {
    "key": "ＰＫＳＨＡ Ｔｅｃｈｎｏｌｏｇｙ",
    "positions": 2
   },
@@ -658,10 +706,6 @@
    "positions": 2
   },
   {
-   "key": "麻生",
-   "positions": 2
-  },
-  {
    "key": "本田技研工業",
    "positions": 2
   },
@@ -671,6 +715,10 @@
   },
   {
    "key": "テンポスホールディングス",
+   "positions": 2
+  },
+  {
+   "key": "サイバーエージェント",
    "positions": 2
   },
   {
@@ -706,10 +754,6 @@
    "positions": 2
   },
   {
-   "key": "アモーヴァ・アセットマネジメント",
-   "positions": 2
-  },
-  {
    "key": "ヨウザン",
    "positions": 2
   },
@@ -720,6 +764,222 @@
   {
    "key": "横浜銀行",
    "positions": 2
+  },
+  {
+   "key": "イー・メディア",
+   "positions": 1
+  },
+  {
+   "key": "西村 邦夫",
+   "positions": 1
+  },
+  {
+   "key": "マネックス証券",
+   "positions": 1
+  },
+  {
+   "key": "エムスリー",
+   "positions": 1
+  },
+  {
+   "key": "日本交通ホールディングス",
+   "positions": 1
+  },
+  {
+   "key": "小田原 洋一",
+   "positions": 1
+  },
+  {
+   "key": "大谷 寛",
+   "positions": 1
+  },
+  {
+   "key": "フィリップ・キャピタル証券",
+   "positions": 1
+  },
+  {
+   "key": "中西 一真",
+   "positions": 1
+  },
+  {
+   "key": "上原 祐司",
+   "positions": 1
+  },
+  {
+   "key": "重田康光",
+   "positions": 1
+  },
+  {
+   "key": "みみっく",
+   "positions": 1
+  },
+  {
+   "key": "ニッセイ・キャピタル",
+   "positions": 1
+  },
+  {
+   "key": "テラスカイ",
+   "positions": 1
+  },
+  {
+   "key": "フジ日本",
+   "positions": 1
+  },
+  {
+   "key": "ＨＨＨ１合同会社",
+   "positions": 1
+  },
+  {
+   "key": "林 界宏",
+   "positions": 1
+  },
+  {
+   "key": "岡村 恒一",
+   "positions": 1
+  },
+  {
+   "key": "横田 大輔",
+   "positions": 1
+  },
+  {
+   "key": "ＪＫホールディングス",
+   "positions": 1
+  },
+  {
+   "key": "有限会社ケイエヌジェイ",
+   "positions": 1
+  },
+  {
+   "key": "田坂 吉朗",
+   "positions": 1
+  },
+  {
+   "key": "丸石製薬",
+   "positions": 1
+  },
+  {
+   "key": "アクセンチュア",
+   "positions": 1
+  },
+  {
+   "key": "ＮＳＳＫ－ＥＰＳＩＬＯＮ１",
+   "positions": 1
+  },
+  {
+   "key": "ＵＨ６",
+   "positions": 1
+  },
+  {
+   "key": "Ｊトラスト",
+   "positions": 1
+  },
+  {
+   "key": "西華産業",
+   "positions": 1
+  },
+  {
+   "key": "ＴＯＰＰＡＮホールディングス",
+   "positions": 1
+  },
+  {
+   "key": "シンプレクス・キャピタル・インベストメント",
+   "positions": 1
+  },
+  {
+   "key": "ワイエムシィ",
+   "positions": 1
+  },
+  {
+   "key": "中国銀行",
+   "positions": 1
+  },
+  {
+   "key": "山本 徹",
+   "positions": 1
+  },
+  {
+   "key": "渡邉 将也",
+   "positions": 1
+  },
+  {
+   "key": "八木通商",
+   "positions": 1
+  },
+  {
+   "key": "濵口 慶太",
+   "positions": 1
+  },
+  {
+   "key": "酒本 徹",
+   "positions": 1
+  },
+  {
+   "key": "松本 繁",
+   "positions": 1
+  },
+  {
+   "key": "新海秀治",
+   "positions": 1
+  },
+  {
+   "key": "悠晴",
+   "positions": 1
+  },
+  {
+   "key": "デジタルガレージ",
+   "positions": 1
+  },
+  {
+   "key": "フレキシブル",
+   "positions": 1
+  },
+  {
+   "key": "江藤 公則",
+   "positions": 1
+  },
+  {
+   "key": "Ｓｅａｃａｓｔｌｅ Ｓｉｎｇａｐｏｒｅ Ｐｔｅ．Ｌｔｄ",
+   "positions": 1
+  },
+  {
+   "key": "アークサービス",
+   "positions": 1
+  },
+  {
+   "key": "くすりの窓口",
+   "positions": 1
+  },
+  {
+   "key": "瓜生 憲",
+   "positions": 1
+  },
+  {
+   "key": "住友林業",
+   "positions": 1
+  },
+  {
+   "key": "りそなキャピタル",
+   "positions": 1
+  },
+  {
+   "key": "イメージワン",
+   "positions": 1
+  },
+  {
+   "key": "村上浩輝",
+   "positions": 1
+  },
+  {
+   "key": "ＳＢＩＮＭ合同会社",
+   "positions": 1
+  },
+  {
+   "key": "カチタス",
+   "positions": 1
+  },
+  {
+   "key": "合同会社広大",
+   "positions": 1
   },
   {
    "key": "ケシオン",
@@ -738,7 +998,39 @@
    "positions": 1
   },
   {
+   "key": "中正 雄一",
+   "positions": 1
+  },
+  {
    "key": "東野 綾太",
+   "positions": 1
+  },
+  {
+   "key": "松岡 典之",
+   "positions": 1
+  },
+  {
+   "key": "河原 成美",
+   "positions": 1
+  },
+  {
+   "key": "福田 幸雄",
+   "positions": 1
+  },
+  {
+   "key": "オープンハウスグループ",
+   "positions": 1
+  },
+  {
+   "key": "宮崎 浩美",
+   "positions": 1
+  },
+  {
+   "key": "シグマクシス・ホールディングス",
+   "positions": 1
+  },
+  {
+   "key": "下村 隆彦",
    "positions": 1
   },
   {
@@ -754,7 +1046,7 @@
    "positions": 1
   },
   {
-   "key": "合同会社広大",
+   "key": "小嶋 成夫",
    "positions": 1
   },
   {
@@ -771,6 +1063,10 @@
   },
   {
    "key": "ＮＴＴデータグループ",
+   "positions": 1
+  },
+  {
+   "key": "エイシオン パートナーズ リミテッド（Ａｃｉｏｎ Ｐａｒｔｎｅｒｓ Ｌｉｍｉｔｅｄ）",
    "positions": 1
   },
   {
@@ -802,11 +1098,11 @@
    "positions": 1
   },
   {
-   "key": "西華産業",
+   "key": "冨田 佳和",
    "positions": 1
   },
   {
-   "key": "冨田 佳和",
+   "key": "柴原 慶一",
    "positions": 1
   },
   {
@@ -814,15 +1110,7 @@
    "positions": 1
   },
   {
-   "key": "林 界宏",
-   "positions": 1
-  },
-  {
    "key": "細金 千恵子",
-   "positions": 1
-  },
-  {
-   "key": "ワイエムシィ",
    "positions": 1
   },
   {
@@ -850,10 +1138,6 @@
    "positions": 1
   },
   {
-   "key": "デジタルガレージ",
-   "positions": 1
-  },
-  {
    "key": "諸戸グループマネジメント",
    "positions": 1
   },
@@ -874,15 +1158,15 @@
    "positions": 1
   },
   {
+   "key": "ＰＣＳ ＷＩＲＥＬＥＳＳ ＬＬＣ",
+   "positions": 1
+  },
+  {
    "key": "大和証券グループ本社",
    "positions": 1
   },
   {
    "key": "信太 万希子",
-   "positions": 1
-  },
-  {
-   "key": "トライアイズ",
    "positions": 1
   },
   {
@@ -902,6 +1186,10 @@
    "positions": 1
   },
   {
+   "key": "藤澤 信義",
+   "positions": 1
+  },
+  {
    "key": "東名商事",
    "positions": 1
   },
@@ -915,10 +1203,6 @@
   },
   {
    "key": "ＭＴインベストメント",
-   "positions": 1
-  },
-  {
-   "key": "カチタス",
    "positions": 1
   },
   {
@@ -966,10 +1250,6 @@
    "positions": 1
   },
   {
-   "key": "イー・メディア",
-   "positions": 1
-  },
-  {
    "key": "ＡＩ ｉｎｓｉｄｅ",
    "positions": 1
   },
@@ -986,15 +1266,11 @@
    "positions": 1
   },
   {
-   "key": "ＨＨＨ１合同会社",
+   "key": "ＳＯＬＴＥＣ ＩＮＶＥＳＴＭＥＮＴＳ ＰＴＥ． ＬＴＤ．",
    "positions": 1
   },
   {
    "key": "思遠",
-   "positions": 1
-  },
-  {
-   "key": "ジャパンインベストメントアドバイザー",
    "positions": 1
   },
   {
@@ -1034,6 +1310,14 @@
    "positions": 1
   },
   {
+   "key": "合同会社瀧事務所",
+   "positions": 1
+  },
+  {
+   "key": "ＫＳＧ",
+   "positions": 1
+  },
+  {
    "key": "平林 武昭",
    "positions": 1
   },
@@ -1050,7 +1334,7 @@
    "positions": 1
   },
   {
-   "key": "フィリップ・キャピタル証券",
+   "key": "竹原 大",
    "positions": 1
   },
   {
@@ -1070,7 +1354,15 @@
    "positions": 1
   },
   {
-   "key": "下村 隆彦",
+   "key": "込山 弘貴",
+   "positions": 1
+  },
+  {
+   "key": "前島 晃一",
+   "positions": 1
+  },
+  {
+   "key": "小熊 浩典",
    "positions": 1
   },
   {
@@ -1090,15 +1382,11 @@
    "positions": 1
   },
   {
-   "key": "Ｊトラスト",
-   "positions": 1
-  },
-  {
    "key": "Ａｔｏｍ",
    "positions": 1
   },
   {
-   "key": "有限会社ケイエヌジェイ",
+   "key": "東京ウエルズ",
    "positions": 1
   },
   {
@@ -1162,18 +1450,6 @@
    "positions": 1
   },
   {
-   "key": "中西 一真",
-   "positions": 1
-  },
-  {
-   "key": "ＫＡＮＤＢ ＩＮＶＥＳＴＭＥＮＴ ＬＬＣ",
-   "positions": 1
-  },
-  {
-   "key": "ＮＡＮＫＡＩ",
-   "positions": 1
-  },
-  {
    "key": "塩井賢一",
    "positions": 1
   },
@@ -1186,6 +1462,10 @@
    "positions": 1
   },
   {
+   "key": "静岡キャピタル",
+   "positions": 1
+  },
+  {
    "key": "塩田元規",
    "positions": 1
   },
@@ -1195,6 +1475,10 @@
   },
   {
    "key": "野中 雅貴",
+   "positions": 1
+  },
+  {
+   "key": "村上 三郎",
    "positions": 1
   },
   {
@@ -1322,11 +1606,11 @@
    "positions": 1
   },
   {
-   "key": "日本交通ホールディングス",
+   "key": "田 篤史",
    "positions": 1
   },
   {
-   "key": "田 篤史",
+   "key": "ＴＲＡＮ ＶＡＮ ＭＩＮＨ",
    "positions": 1
   },
   {
@@ -1418,7 +1702,15 @@
    "positions": 1
   },
   {
+   "key": "柳 均",
+   "positions": 1
+  },
+  {
    "key": "石川篤",
+   "positions": 1
+  },
+  {
+   "key": "松下 剛",
    "positions": 1
   },
   {
@@ -1454,10 +1746,6 @@
    "positions": 1
   },
   {
-   "key": "河原 成美",
-   "positions": 1
-  },
-  {
    "key": "吉川 元宏",
    "positions": 1
   },
@@ -1470,15 +1758,19 @@
    "positions": 1
   },
   {
+   "key": "河端伸一郎",
+   "positions": 1
+  },
+  {
    "key": "鈴木 勝喜",
    "positions": 1
   },
   {
-   "key": "クレディセゾン",
+   "key": "酒井 俊光",
    "positions": 1
   },
   {
-   "key": "松本 繁",
+   "key": "クレディセゾン",
    "positions": 1
   },
   {
@@ -1498,19 +1790,7 @@
    "positions": 1
   },
   {
-   "key": "ＴＯＰＰＡＮホールディングス",
-   "positions": 1
-  },
-  {
-   "key": "渡邉 将也",
-   "positions": 1
-  },
-  {
    "key": "Ｗｉｓｄｏｍ",
-   "positions": 1
-  },
-  {
-   "key": "エムスリー",
    "positions": 1
   },
   {
@@ -1562,10 +1842,6 @@
    "positions": 1
   },
   {
-   "key": "上原 祐司",
-   "positions": 1
-  },
-  {
    "key": "丸の内キャピタル",
    "positions": 1
   },
@@ -1598,10 +1874,6 @@
    "positions": 1
   },
   {
-   "key": "アークサービス",
-   "positions": 1
-  },
-  {
    "key": "黒木 哲史",
    "positions": 1
   },
@@ -1619,10 +1891,6 @@
   },
   {
    "key": "メディアシーク",
-   "positions": 1
-  },
-  {
-   "key": "くすりの窓口",
    "positions": 1
   },
   {
@@ -1667,6 +1935,10 @@
   },
   {
    "key": "田中 良和",
+   "positions": 1
+  },
+  {
+   "key": "舟橋孝之",
    "positions": 1
   },
   {
@@ -1862,6 +2134,10 @@
    "positions": 1
   },
   {
+   "key": "中村 慎吾",
+   "positions": 1
+  },
+  {
    "key": "ヨシコン",
    "positions": 1
   },
@@ -1994,6 +2270,10 @@
    "positions": 1
   },
   {
+   "key": "牧田 幸弘",
+   "positions": 1
+  },
+  {
    "key": "石田 宏樹",
    "positions": 1
   },
@@ -2042,18 +2322,6 @@
    "positions": 1
   },
   {
-   "key": "みみっく",
-   "positions": 1
-  },
-  {
-   "key": "ＳＯＭＰＯホールディングス",
-   "positions": 1
-  },
-  {
-   "key": "酒本 徹",
-   "positions": 1
-  },
-  {
    "key": "合同会社みやしろ",
    "positions": 1
   },
@@ -2078,15 +2346,15 @@
    "positions": 1
   },
   {
-   "key": "瓜生 憲",
-   "positions": 1
-  },
-  {
    "key": "正垣 泰彦",
    "positions": 1
   },
   {
    "key": "日比野 晃久",
+   "positions": 1
+  },
+  {
+   "key": "黒田 武志",
    "positions": 1
   },
   {
@@ -2130,11 +2398,11 @@
    "positions": 1
   },
   {
-   "key": "レオス・キャピタルワークス",
+   "key": "長谷川 智一",
    "positions": 1
   },
   {
-   "key": "ニッセイ・キャピタル",
+   "key": "レオス・キャピタルワークス",
    "positions": 1
   },
   {
@@ -2167,10 +2435,6 @@
   },
   {
    "key": "木谷 高明",
-   "positions": 1
-  },
-  {
-   "key": "日本駐車場開発",
    "positions": 1
   },
   {
@@ -2215,10 +2479,6 @@
   },
   {
    "key": "Ａｓｉａｎ Ａｓｓｅｔ Ａｃｑｕｉｓｉｔｉｏｎ Ｐｔｅ． Ｌｔｄ．",
-   "positions": 1
-  },
-  {
-   "key": "フレキシブル",
    "positions": 1
   },
   {
@@ -2334,10 +2594,6 @@
    "positions": 1
   },
   {
-   "key": "松岡 典之",
-   "positions": 1
-  },
-  {
    "key": "中野 光二",
    "positions": 1
   },
@@ -2351,6 +2607,10 @@
   },
   {
    "key": "鈴木崇英",
+   "positions": 1
+  },
+  {
+   "key": "コチカグレイス",
    "positions": 1
   },
   {
@@ -2406,6 +2666,10 @@
    "positions": 1
   },
   {
+   "key": "Ｈｏｎｇｏ ｈｏｌｄｉｎｇｓ",
+   "positions": 1
+  },
+  {
    "key": "ＧＭＯインターネット",
    "positions": 1
   },
@@ -2426,10 +2690,6 @@
    "positions": 1
   },
   {
-   "key": "兼松エレクトロニクス",
-   "positions": 1
-  },
-  {
    "key": "合同会社ルビィ",
    "positions": 1
   },
@@ -2447,6 +2707,10 @@
   },
   {
    "key": "篠﨑 明",
+   "positions": 1
+  },
+  {
+   "key": "馬場 功淳",
    "positions": 1
   },
   {
@@ -2546,10 +2810,6 @@
    "positions": 1
   },
   {
-   "key": "宮崎 浩美",
-   "positions": 1
-  },
-  {
    "key": "ＴＴＹ Ｍａｎａｇｅｍｅｎｔ Ｂ．Ｖ．",
    "positions": 1
   },
@@ -2575,6 +2835,10 @@
   },
   {
    "key": "ＮＴＴデータ",
+   "positions": 1
+  },
+  {
+   "key": "田谷野 貴正",
    "positions": 1
   },
   {
@@ -2662,6 +2926,10 @@
    "positions": 1
   },
   {
+   "key": "Ｍａｘｉｍｕｓ合同会社",
+   "positions": 1
+  },
+  {
    "key": "加福 秀亙",
    "positions": 1
   },
@@ -2695,14 +2963,6 @@
   },
   {
    "key": "日東",
-   "positions": 1
-  },
-  {
-   "key": "東宝",
-   "positions": 1
-  },
-  {
-   "key": "シグマクシス・ホールディングス",
    "positions": 1
   },
   {
@@ -2898,10 +3158,6 @@
    "positions": 1
   },
   {
-   "key": "小田原 洋一",
-   "positions": 1
-  },
-  {
    "key": "谷口 辰成",
    "positions": 1
   },
@@ -3058,6 +3314,14 @@
    "positions": 1
   },
   {
+   "key": "細沼 順人",
+   "positions": 1
+  },
+  {
+   "key": "ラプリス",
+   "positions": 1
+  },
+  {
    "key": "シトラスインベストメント合同会社",
    "positions": 1
   },
@@ -3102,10 +3366,6 @@
    "positions": 1
   },
   {
-   "key": "岡村 恒一",
-   "positions": 1
-  },
-  {
    "key": "Ｍｏｂｉｌｉｔｙ＆Ｍａｉｎｔｅｎａｎｃｅ Ｊａｐａｎ",
    "positions": 1
   },
@@ -3119,6 +3379,10 @@
   },
   {
    "key": "有限会社コム",
+   "positions": 1
+  },
+  {
+   "key": "アーク・クエスト",
    "positions": 1
   },
   {
@@ -3155,6 +3419,10 @@
   },
   {
    "key": "ＢＲＯＯＫＬＡＮＤＳ ＦＵＮＤ ＭＡＮＡＧＥＭＥＮＴ ＬＩＭＩＴＥＤ",
+   "positions": 1
+  },
+  {
+   "key": "インベスコ・アセット・マネジメント",
    "positions": 1
   },
   {
@@ -3234,6 +3502,10 @@
    "positions": 1
   },
   {
+   "key": "伊藤 一彦",
+   "positions": 1
+  },
+  {
    "key": "黒澤 弘",
    "positions": 1
   },
@@ -3291,6 +3563,10 @@
   },
   {
    "key": "加藤産業",
+   "positions": 1
+  },
+  {
+   "key": "アリーナ・ホールディングス・マネジメント・エルエルシー",
    "positions": 1
   },
   {
@@ -3510,6 +3786,10 @@
    "positions": 1
   },
   {
+   "key": "アクシスパートナーズ",
+   "positions": 1
+  },
+  {
    "key": "クレディ アンドスリエル エ コメルシアル",
    "positions": 1
   },
@@ -3543,6 +3823,10 @@
   },
   {
    "key": "アセンダー・キャピタル・リミテッド",
+   "positions": 1
+  },
+  {
+   "key": "加藤 真平",
    "positions": 1
   },
   {
@@ -3582,10 +3866,6 @@
    "positions": 1
   },
   {
-   "key": "サイバーエージェント",
-   "positions": 1
-  },
-  {
    "key": "入澤 拓也",
    "positions": 1
   },
@@ -3607,10 +3887,6 @@
   },
   {
    "key": "有限会社リトルポンド",
-   "positions": 1
-  },
-  {
-   "key": "田坂 吉朗",
    "positions": 1
   },
   {
@@ -3707,10 +3983,6 @@
   },
   {
    "key": "作村 衛士",
-   "positions": 1
-  },
-  {
-   "key": "重田 光時",
    "positions": 1
   },
   {
@@ -3922,6 +4194,10 @@
    "positions": 1
   },
   {
+   "key": "米田 光宏",
+   "positions": 1
+  },
+  {
    "key": "日新",
    "positions": 1
   },
@@ -4070,6 +4346,10 @@
    "positions": 1
   },
   {
+   "key": "Ｈｉｇｈ Ｖｏｌｔａｇｅ Ｃａｐｉｔａｌ",
+   "positions": 1
+  },
+  {
    "key": "西尾 義隆",
    "positions": 1
   },
@@ -4079,6 +4359,10 @@
   },
   {
    "key": "西武信用金庫",
+   "positions": 1
+  },
+  {
+   "key": "佐藤 康廣",
    "positions": 1
   },
   {
@@ -4126,6 +4410,10 @@
    "positions": 1
   },
   {
+   "key": "公益財団法人アミファ・デザイン・アート振興財団",
+   "positions": 1
+  },
+  {
    "key": "ＡＩストーム",
    "positions": 1
   },
@@ -4167,6 +4455,10 @@
   },
   {
    "key": "浅山 忠彦",
+   "positions": 1
+  },
+  {
+   "key": "秋山 広宣",
    "positions": 1
   },
   {
@@ -4270,6 +4562,10 @@
    "positions": 1
   },
   {
+   "key": "鎌田 和彦",
+   "positions": 1
+  },
+  {
    "key": "山田 のどか",
    "positions": 1
   },
@@ -4310,11 +4606,19 @@
    "positions": 1
   },
   {
+   "key": "若山 幸司",
+   "positions": 1
+  },
+  {
    "key": "廣政 愁一",
    "positions": 1
   },
   {
    "key": "インフォマート",
+   "positions": 1
+  },
+  {
+   "key": "市原ホールディングス",
    "positions": 1
   },
   {
@@ -4354,11 +4658,23 @@
    "positions": 1
   },
   {
+   "key": "西尾 知宏",
+   "positions": 1
+  },
+  {
    "key": "小津商店",
    "positions": 1
   },
   {
+   "key": "岩本 裕",
+   "positions": 1
+  },
+  {
    "key": "金子 好宏",
+   "positions": 1
+  },
+  {
+   "key": "Ａ＆Ｍ",
    "positions": 1
   },
   {
@@ -4414,6 +4730,10 @@
    "positions": 1
   },
   {
+   "key": "帝塚山",
+   "positions": 1
+  },
+  {
    "key": "椿台",
    "positions": 1
   },
@@ -4434,6 +4754,10 @@
    "positions": 1
   },
   {
+   "key": "伊藤忠丸紅住商テクノスチール",
+   "positions": 1
+  },
+  {
    "key": "ＳＯＭＰＯアセットマネジメント",
    "positions": 1
   },
@@ -4443,6 +4767,10 @@
   },
   {
    "key": "伊藤忠エネクス",
+   "positions": 1
+  },
+  {
+   "key": "シュローダー・インベストメント・マネージメント・リミテッド",
    "positions": 1
   },
   {
@@ -4538,15 +4866,15 @@
    "positions": 1
   },
   {
-   "key": "ＡＡＧＳ Ｉｎｖｅｓｔｍｅｎｔ， Ｉｎｃ．",
-   "positions": 1
-  },
-  {
    "key": "英進館",
    "positions": 1
   },
   {
    "key": "土師",
+   "positions": 1
+  },
+  {
+   "key": "寺田 正秀",
    "positions": 1
   },
   {
@@ -4578,11 +4906,11 @@
    "positions": 1
   },
   {
-   "key": "りそなキャピタル",
+   "key": "合同会社ＴＯＳ",
    "positions": 1
   },
   {
-   "key": "合同会社ＴＯＳ",
+   "key": "岩田 匡平",
    "positions": 1
   },
   {
@@ -4738,11 +5066,11 @@
    "positions": 1
   },
   {
-   "key": "村上浩輝",
+   "key": "前澤ファンド",
    "positions": 1
   },
   {
-   "key": "前澤ファンド",
+   "key": "新居 佳英",
    "positions": 1
   },
   {
@@ -4794,10 +5122,6 @@
    "positions": 1
   },
   {
-   "key": "福田 幸雄",
-   "positions": 1
-  },
-  {
    "key": "佐藤 淳",
    "positions": 1
   },
@@ -4834,6 +5158,10 @@
    "positions": 1
   },
   {
+   "key": "時 慧",
+   "positions": 1
+  },
+  {
    "key": "テイツー",
    "positions": 1
   },
@@ -4855,6 +5183,10 @@
   },
   {
    "key": "渡邉 哲男",
+   "positions": 1
+  },
+  {
+   "key": "ＥＬ ＣＡＭＩＮＯ ＲＥＡＬ",
    "positions": 1
   },
   {
@@ -4930,6 +5262,10 @@
    "positions": 1
   },
   {
+   "key": "佐上 峻作",
+   "positions": 1
+  },
+  {
    "key": "佐々木 満秀",
    "positions": 1
   },
@@ -4944,6 +5280,851 @@
  ],
  "issuers": [
   {
+   "secCode": "3350",
+   "name": "株式会社メタプラネット",
+   "holders": 7
+  },
+  {
+   "secCode": "4933",
+   "name": "株式会社Ｉ－ｎｅ",
+   "holders": 5
+  },
+  {
+   "secCode": "4078",
+   "name": "堺化学工業株式会社",
+   "holders": 5
+  },
+  {
+   "secCode": "3970",
+   "name": "ブルーイノベーション株式会社",
+   "holders": 3
+  },
+  {
+   "secCode": "8783",
+   "name": "ａｂｃ株式会社",
+   "holders": 5
+  },
+  {
+   "secCode": "4417",
+   "name": "グローバルセキュリティエキスパート株式会社",
+   "holders": 3
+  },
+  {
+   "secCode": "6147",
+   "name": "株式会社ヤマザキ",
+   "holders": 2
+  },
+  {
+   "secCode": "9069",
+   "name": "センコーグループホールディングス株式会社",
+   "holders": 2
+  },
+  {
+   "secCode": "4124",
+   "name": "大阪油化工業株式会社",
+   "holders": 2
+  },
+  {
+   "secCode": "9202",
+   "name": "ＡＮＡホールディングス株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "9065",
+   "name": "山九株式会社",
+   "holders": 3
+  },
+  {
+   "secCode": "7133",
+   "name": "ＨＹＵＧＡ　ＰＲＩＭＡＲＹ　ＣＡＲＥ株式会社",
+   "holders": 4
+  },
+  {
+   "secCode": "581A",
+   "name": "ＧＯ株式会社",
+   "holders": 3
+  },
+  {
+   "secCode": "9404",
+   "name": "日本テレビホールディングス株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "6590",
+   "name": "芝浦メカトロニクス株式会社",
+   "holders": 4
+  },
+  {
+   "secCode": "7013",
+   "name": "株式会社ＩＨＩ",
+   "holders": 3
+  },
+  {
+   "secCode": "4347",
+   "name": "ブロードメディア株式会社",
+   "holders": 4
+  },
+  {
+   "secCode": "8093",
+   "name": "極東貿易株式会社",
+   "holders": 2
+  },
+  {
+   "secCode": "441A",
+   "name": "ＮＩＰＰＯＮ　ＥＸＰＲＥＳＳホールディングス株式会社",
+   "holders": 26
+  },
+  {
+   "secCode": "7743",
+   "name": "株式会社セルシード",
+   "holders": 9
+  },
+  {
+   "secCode": "7805",
+   "name": "プリントネット株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "3661",
+   "name": "株式会社エムアップホールディングス",
+   "holders": 8
+  },
+  {
+   "secCode": "6227",
+   "name": "ＡＩメカテック株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "4042",
+   "name": "東ソー株式会社",
+   "holders": 2
+  },
+  {
+   "secCode": "7932",
+   "name": "株式会社ニッピ",
+   "holders": 3
+  },
+  {
+   "secCode": "6070",
+   "name": "株式会社キャリア",
+   "holders": 2
+  },
+  {
+   "secCode": "6203",
+   "name": "豊和工業株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "7004",
+   "name": "カナデビア株式会社",
+   "holders": 6
+  },
+  {
+   "secCode": "6062",
+   "name": "株式会社チャーム・ケア・コーポレーション",
+   "holders": 2
+  },
+  {
+   "secCode": "3539",
+   "name": "株式会社スーパーバリュー",
+   "holders": 3
+  },
+  {
+   "secCode": "3640",
+   "name": "株式会社東計電算",
+   "holders": 3
+  },
+  {
+   "secCode": "7735",
+   "name": "株式会社ＳＣＲＥＥＮホールディングス",
+   "holders": 2
+  },
+  {
+   "secCode": "7745",
+   "name": "株式会社Ａ＆Ｄホロンホールディングス",
+   "holders": 3
+  },
+  {
+   "secCode": "7762",
+   "name": "シチズン時計（株）",
+   "holders": 2
+  },
+  {
+   "secCode": "6989",
+   "name": "北陸電気工業株式会社",
+   "holders": 3
+  },
+  {
+   "secCode": "6551",
+   "name": "株式会社ツナググループ・ホールディングス",
+   "holders": 2
+  },
+  {
+   "secCode": "6668",
+   "name": "（株）アドテック  プラズマ  テクノロジー",
+   "holders": 3
+  },
+  {
+   "secCode": "6728",
+   "name": "株式会社　アルバック",
+   "holders": 7
+  },
+  {
+   "secCode": "7717",
+   "name": "株式会社ブイ・テクノロジー",
+   "holders": 2
+  },
+  {
+   "secCode": "6961",
+   "name": "株式会社エンプラス",
+   "holders": 4
+  },
+  {
+   "secCode": "7603",
+   "name": "ジーイエット株式会社",
+   "holders": 2
+  },
+  {
+   "secCode": "4594",
+   "name": "ブライトパス・バイオ",
+   "holders": 1
+  },
+  {
+   "secCode": "5941",
+   "name": "株式会社中西製作所",
+   "holders": 3
+  },
+  {
+   "secCode": "6810",
+   "name": "マクセル株式会社",
+   "holders": 3
+  },
+  {
+   "secCode": "6380",
+   "name": "オリエンタルチエン工業株式会社",
+   "holders": 4
+  },
+  {
+   "secCode": "3133",
+   "name": "株式会社海帆",
+   "holders": 10
+  },
+  {
+   "secCode": "7273",
+   "name": "株式会社イクヨ",
+   "holders": 3
+  },
+  {
+   "secCode": "6407",
+   "name": "ＣＫＤ株式会社",
+   "holders": 3
+  },
+  {
+   "secCode": "5962",
+   "name": "浅香工業株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "9610",
+   "name": "株式会社ワールド",
+   "holders": 2
+  },
+  {
+   "secCode": "324A",
+   "name": "株式会社ブッキングリゾート",
+   "holders": 2
+  },
+  {
+   "secCode": "3501",
+   "name": "ＳＵＭＩＮＯＥ株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "4686",
+   "name": "株式会社ジャストシステム",
+   "holders": 3
+  },
+  {
+   "secCode": "5905",
+   "name": "日本製罐株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "6088",
+   "name": "株式会社コアコンセプト・テクノロジー",
+   "holders": 3
+  },
+  {
+   "secCode": "618A",
+   "name": "株式会社ＫＯＭＰＥＩＴＯ",
+   "holders": 2
+  },
+  {
+   "secCode": "4882",
+   "name": "株式会社ペルセウスプロテオミクス",
+   "holders": 2
+  },
+  {
+   "secCode": "3915",
+   "name": "株式会社ＩＧホールディングス",
+   "holders": 1
+  },
+  {
+   "secCode": "4884",
+   "name": "クリングルファーマ株式会社",
+   "holders": 3
+  },
+  {
+   "secCode": "416A",
+   "name": "富士ユナイトホールディングス株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "8058",
+   "name": "明和産業株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "3986",
+   "name": "株式会社ビーブレイクシステムズ",
+   "holders": 2
+  },
+  {
+   "secCode": "4496",
+   "name": "株式会社コマースＯｎｅホールディングス",
+   "holders": 2
+  },
+  {
+   "secCode": "6800",
+   "name": "（株）ヨコオ",
+   "holders": 2
+  },
+  {
+   "secCode": "2114",
+   "name": "ユニテックフーズ株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "5029",
+   "name": "サークレイス株式会社",
+   "holders": 4
+  },
+  {
+   "secCode": "3639",
+   "name": "株式会社ボルテージ",
+   "holders": 1
+  },
+  {
+   "secCode": "198A",
+   "name": "ＰｏｓｔＰｒｉｍｅ株式会社",
+   "holders": 2
+  },
+  {
+   "secCode": "7777",
+   "name": "株式会社スリー・ディー・マトリックス",
+   "holders": 2
+  },
+  {
+   "secCode": "4847",
+   "name": "株式会社インテリジェント　ウェイブ",
+   "holders": 3
+  },
+  {
+   "secCode": "7217",
+   "name": "株式会社テイン",
+   "holders": 2
+  },
+  {
+   "secCode": "4436",
+   "name": "株式会社ミンカブ・ジ・インフォノイド",
+   "holders": 3
+  },
+  {
+   "secCode": "436A",
+   "name": "サイバーソリューションズ株式会社",
+   "holders": 4
+  },
+  {
+   "secCode": "2938",
+   "name": "株式会社オカムラ食品工業",
+   "holders": 2
+  },
+  {
+   "secCode": "4958",
+   "name": "長谷川香料株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "7815",
+   "name": "東京ボード工業株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "3697",
+   "name": "株式会社ＳＨＩＦＴ",
+   "holders": 3
+  },
+  {
+   "secCode": "9552",
+   "name": "株式会社クオンツ総研ホールディングス",
+   "holders": 3
+  },
+  {
+   "secCode": "4183",
+   "name": "三井化学（株）",
+   "holders": 3
+  },
+  {
+   "secCode": "2585",
+   "name": "株式会社ライフドリンクカンパニー",
+   "holders": 5
+  },
+  {
+   "secCode": "7482",
+   "name": "株式会社シモジマ",
+   "holders": 1
+  },
+  {
+   "secCode": "8306",
+   "name": "セントラル・リート投資法人",
+   "holders": 1
+  },
+  {
+   "secCode": "4549",
+   "name": "栄研化学株式会社",
+   "holders": 2
+  },
+  {
+   "secCode": "6238",
+   "name": "フリュー株式会社",
+   "holders": 2
+  },
+  {
+   "secCode": "2805",
+   "name": "ヱスビー食品株式会社",
+   "holders": 2
+  },
+  {
+   "secCode": "4620",
+   "name": "藤倉化成株式会社",
+   "holders": 2
+  },
+  {
+   "secCode": "6479",
+   "name": "ミネベアミツミ株式会社",
+   "holders": 4
+  },
+  {
+   "secCode": "9048",
+   "name": "名古屋鉄道株式会社",
+   "holders": 3
+  },
+  {
+   "secCode": "6507",
+   "name": "シンフォニアテクノロジー株式会社",
+   "holders": 2
+  },
+  {
+   "secCode": "6277",
+   "name": "ホソカワミクロン(株)",
+   "holders": 5
+  },
+  {
+   "secCode": "3402",
+   "name": "東レ株式会社",
+   "holders": 3
+  },
+  {
+   "secCode": "9008",
+   "name": "京王電鉄株式会社",
+   "holders": 3
+  },
+  {
+   "secCode": "6525",
+   "name": "株式会社ＫＯＫＵＳＡＩ　ＥＬＥＣＴＲＩＣ",
+   "holders": 5
+  },
+  {
+   "secCode": "6703",
+   "name": "沖電気工業株式会社",
+   "holders": 5
+  },
+  {
+   "secCode": "6526",
+   "name": "株式会社ソシオネクスト",
+   "holders": 4
+  },
+  {
+   "secCode": "9201",
+   "name": "ライフネット生命保険株式会社",
+   "holders": 5
+  },
+  {
+   "secCode": "6331",
+   "name": "三菱化工機株式会社",
+   "holders": 2
+  },
+  {
+   "secCode": "6387",
+   "name": "サムコ　株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "3097",
+   "name": "株式会社物語コーポレーション",
+   "holders": 1
+  },
+  {
+   "secCode": "5985",
+   "name": "サンコール株式会社",
+   "holders": 3
+  },
+  {
+   "secCode": "6674",
+   "name": "株式会社ジーエス・ユアサ　コーポレーション",
+   "holders": 4
+  },
+  {
+   "secCode": "3107",
+   "name": "ダイワボウホールディングス株式会社",
+   "holders": 5
+  },
+  {
+   "secCode": "4728",
+   "name": "トーセイ・リート投資法人　投資証券",
+   "holders": 3
+  },
+  {
+   "secCode": "5480",
+   "name": "日本冶金工業株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "4887",
+   "name": "サワイグループホールディングス株式会社",
+   "holders": 4
+  },
+  {
+   "secCode": "5380",
+   "name": "新東工業株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "7974",
+   "name": "任天堂株式会社",
+   "holders": 3
+  },
+  {
+   "secCode": "3034",
+   "name": "クオールホールディングス株式会社",
+   "holders": 3
+  },
+  {
+   "secCode": "8802",
+   "name": "三菱地所物流リート投資法人",
+   "holders": 3
+  },
+  {
+   "secCode": "3297",
+   "name": "株式会社東武住販",
+   "holders": 3
+  },
+  {
+   "secCode": "6925",
+   "name": "ウシオ電機株式会社",
+   "holders": 4
+  },
+  {
+   "secCode": "6145",
+   "name": "ＮＩＴＴＯＫＵ株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "6379",
+   "name": "レイズネクスト株式会社",
+   "holders": 3
+  },
+  {
+   "secCode": "6599",
+   "name": "エブレン株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "4651",
+   "name": "株式会社サニックスホールディングス",
+   "holders": 1
+  },
+  {
+   "secCode": "6392",
+   "name": "株式会社　ヤマダコーポレーション",
+   "holders": 3
+  },
+  {
+   "secCode": "4027",
+   "name": "テイカ株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "9882",
+   "name": "株式会社イエローハット",
+   "holders": 1
+  },
+  {
+   "secCode": "6676",
+   "name": "株式会社バッファロー",
+   "holders": 2
+  },
+  {
+   "secCode": "4918",
+   "name": "株式会社アイビー化粧品",
+   "holders": 1
+  },
+  {
+   "secCode": "4769",
+   "name": "株式会社ＩＮＦＯＲＩＣＨ",
+   "holders": 18
+  },
+  {
+   "secCode": "8508",
+   "name": "株式会社ＫｅｙＨｏｌｄｅｒ",
+   "holders": 1
+  },
+  {
+   "secCode": "8070",
+   "name": "東京産業株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "7911",
+   "name": "ａｒｔｉｅｎｃｅ株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "4849",
+   "name": "カルナバイオサイエンス株式会社",
+   "holders": 19
+  },
+  {
+   "secCode": "9159",
+   "name": "株式会社Ｗ　ＴＯＫＹＯ",
+   "holders": 1
+  },
+  {
+   "secCode": "4406",
+   "name": "新日本理化株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "8542",
+   "name": "株式会社トマト銀行",
+   "holders": 1
+  },
+  {
+   "secCode": "7114",
+   "name": "株式会社フーディソン",
+   "holders": 1
+  },
+  {
+   "secCode": "7522",
+   "name": "ワタミ株式会社",
+   "holders": 3
+  },
+  {
+   "secCode": "8115",
+   "name": "ムーンバット株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "9158",
+   "name": "株式会社シーユーシー",
+   "holders": 2
+  },
+  {
+   "secCode": "5444",
+   "name": "大和工業株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "1944",
+   "name": "株式会社きんでん",
+   "holders": 2
+  },
+  {
+   "secCode": "6016",
+   "name": "株式会社ジャパンエンジンコーポレーション",
+   "holders": 1
+  },
+  {
+   "secCode": "4047",
+   "name": "関東電化工業株式会社",
+   "holders": 3
+  },
+  {
+   "secCode": "5279",
+   "name": "日本興業株式会社",
+   "holders": 2
+  },
+  {
+   "secCode": "2980",
+   "name": "ＳＲＥホールディングス株式会社",
+   "holders": 3
+  },
+  {
+   "secCode": "6085",
+   "name": "アーキテクツ・スタジオ・ジャパン株式会社",
+   "holders": 3
+  },
+  {
+   "secCode": "7722",
+   "name": "国際計測器株式会社",
+   "holders": 2
+  },
+  {
+   "secCode": "3647",
+   "name": "株式会社アスリナ",
+   "holders": 2
+  },
+  {
+   "secCode": "5958",
+   "name": "三洋工業株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "6625",
+   "name": "ＪＡＬＣＯホールディングス株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "7813",
+   "name": "ビープラッツ株式会社",
+   "holders": 4
+  },
+  {
+   "secCode": "4819",
+   "name": "株式会社デジタルガレージ",
+   "holders": 2
+  },
+  {
+   "secCode": "9020",
+   "name": "株式会社千趣会",
+   "holders": 1
+  },
+  {
+   "secCode": "5821",
+   "name": "平河ヒューテック株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "4182",
+   "name": "三菱瓦斯化学株式会社",
+   "holders": 4
+  },
+  {
+   "secCode": "2503",
+   "name": "キリンホールディングス株式会社",
+   "holders": 3
+  },
+  {
+   "secCode": "8772",
+   "name": "株式会社アサックス",
+   "holders": 3
+  },
+  {
+   "secCode": "8771",
+   "name": "イー・ギャランティ株式会社",
+   "holders": 4
+  },
+  {
+   "secCode": "5721",
+   "name": "エスクリプトエナジー",
+   "holders": 4
+  },
+  {
+   "secCode": "1420",
+   "name": "サンヨーホームズ株式会社",
+   "holders": 2
+  },
+  {
+   "secCode": "7063",
+   "name": "株式会社Ｂｉｒｄｍａｎ",
+   "holders": 5
+  },
+  {
+   "secCode": "7615",
+   "name": "株式会社京都きもの友禅ホールディングス",
+   "holders": 1
+  },
+  {
+   "secCode": "6522",
+   "name": "株式会社アスタリスク",
+   "holders": 1
+  },
+  {
+   "secCode": "550A",
+   "name": "株式会社ソフトテックス",
+   "holders": 1
+  },
+  {
+   "secCode": "1911",
+   "name": "株式会社レノバ",
+   "holders": 1
+  },
+  {
+   "secCode": "9602",
+   "name": "スバル興業株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "8001",
+   "name": "文化シヤッター株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "6932",
+   "name": "株式会社遠藤照明",
+   "holders": 2
+  },
+  {
+   "secCode": "4088",
+   "name": "エア・ウォーター株式会社",
+   "holders": 4
+  },
+  {
+   "secCode": "3175",
+   "name": "株式会社エー・ピーホールディングス",
+   "holders": 2
+  },
+  {
+   "secCode": "5033",
+   "name": "株式会社ヌーラボ",
+   "holders": 2
+  },
+  {
+   "secCode": "9790",
+   "name": "福井コンピュータホールディングス株式会社",
+   "holders": 3
+  },
+  {
+   "secCode": "2978",
+   "name": "株式会社ツクルバ",
+   "holders": 3
+  },
+  {
+   "secCode": "6176",
+   "name": "株式会社ブランジスタ",
+   "holders": 1
+  },
+  {
+   "secCode": "6993",
+   "name": "大黒屋ホールディングス株式会社",
+   "holders": 2
+  },
+  {
+   "secCode": "3182",
+   "name": "オイシックス株式会社",
+   "holders": 3
+  },
+  {
    "secCode": "7368",
    "name": "表示灯株式会社",
    "holders": 1
@@ -4954,24 +6135,99 @@
    "holders": 2
   },
   {
-   "secCode": "4847",
-   "name": "株式会社インテリジェント　ウェイブ",
-   "holders": 2
-  },
-  {
-   "secCode": "441A",
-   "name": "ＮＩＰＰＯＮ　ＥＸＰＲＥＳＳホールディングス株式会社",
-   "holders": 26
-  },
-  {
    "secCode": "7097",
    "name": "株式会社さくらさくプラス",
    "holders": 3
   },
   {
+   "secCode": "6189",
+   "name": "株式会社グローバルキッズＣＯＭＰＡＮＹ",
+   "holders": 1
+  },
+  {
    "secCode": "2164",
    "name": "株式会社地域新聞社",
    "holders": 6
+  },
+  {
+   "secCode": "1810",
+   "name": "松井建設（株）",
+   "holders": 2
+  },
+  {
+   "secCode": "1878",
+   "name": "株式会社THEグローバル社",
+   "holders": 3
+  },
+  {
+   "secCode": "6877",
+   "name": "ＯＢＡＲＡ　ＧＲＯＵＰ株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "1968",
+   "name": "太平電業株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "2814",
+   "name": "佐藤食品工業株式会社",
+   "holders": 3
+  },
+  {
+   "secCode": "3611",
+   "name": "株式会社マツオカコーポレーション",
+   "holders": 1
+  },
+  {
+   "secCode": "5461",
+   "name": "中部鋼鈑株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "6820",
+   "name": "アイコム株式会社",
+   "holders": 2
+  },
+  {
+   "secCode": "3561",
+   "name": "株式会社　力の源ホールディングス",
+   "holders": 1
+  },
+  {
+   "secCode": "2438",
+   "name": "アスカ株式会社",
+   "holders": 2
+  },
+  {
+   "secCode": "3288",
+   "name": "株式会社オープンハウスグループ",
+   "holders": 2
+  },
+  {
+   "secCode": "6199",
+   "name": "株式会社セラク",
+   "holders": 4
+  },
+  {
+   "secCode": "9687",
+   "name": "株式会社ＫＳＫ",
+   "holders": 3
+  },
+  {
+   "secCode": "6822",
+   "name": "大井電気株式会社",
+   "holders": 2
+  },
+  {
+   "secCode": "6616",
+   "name": "トレックス・セミコンダクター株式会社",
+   "holders": 2
+  },
+  {
+   "secCode": "9449",
+   "name": "GMOプロダクトプラットフォーム株式会社",
+   "holders": 1
   },
   {
    "secCode": "7409",
@@ -4984,8 +6240,8 @@
    "holders": 4
   },
   {
-   "secCode": "6993",
-   "name": "大黒屋ホールディングス株式会社",
+   "secCode": "7760",
+   "name": "ＩＭＶ株式会社",
    "holders": 2
   },
   {
@@ -5029,18 +6285,8 @@
    "holders": 2
   },
   {
-   "secCode": "8771",
-   "name": "イー・ギャランティ株式会社",
-   "holders": 2
-  },
-  {
    "secCode": "7809",
    "name": "株式会社壽屋",
-   "holders": 2
-  },
-  {
-   "secCode": "7603",
-   "name": "ジーイエット株式会社",
    "holders": 2
   },
   {
@@ -5054,38 +6300,13 @@
    "holders": 1
   },
   {
-   "secCode": "3133",
-   "name": "株式会社海帆",
-   "holders": 6
-  },
-  {
    "secCode": "2334",
    "name": "株式会社イオレ",
    "holders": 4
   },
   {
-   "secCode": "5029",
-   "name": "サークレイス株式会社",
-   "holders": 4
-  },
-  {
    "secCode": "3791",
    "name": "株式会社ＩＧポート",
-   "holders": 1
-  },
-  {
-   "secCode": "4183",
-   "name": "三井化学株式会社",
-   "holders": 3
-  },
-  {
-   "secCode": "4882",
-   "name": "株式会社ペルセウスプロテオミクス",
-   "holders": 2
-  },
-  {
-   "secCode": "8070",
-   "name": "東京産業株式会社",
    "holders": 1
   },
   {
@@ -5104,24 +6325,19 @@
    "holders": 2
   },
   {
+   "secCode": "7071",
+   "name": "株式会社アンビスホールディングス",
+   "holders": 1
+  },
+  {
    "secCode": "9327",
    "name": "株式会社イー・ロジット",
    "holders": 2
   },
   {
-   "secCode": "436A",
-   "name": "サイバーソリューションズ株式会社",
-   "holders": 4
-  },
-  {
    "secCode": "8742",
    "name": "株式会社小林洋行",
    "holders": 2
-  },
-  {
-   "secCode": "4406",
-   "name": "新日本理化株式会社",
-   "holders": 1
   },
   {
    "secCode": "2924",
@@ -5149,11 +6365,6 @@
    "holders": 1
   },
   {
-   "secCode": "4088",
-   "name": "エア・ウォーター株式会社",
-   "holders": 4
-  },
-  {
    "secCode": "4777",
    "name": "株式会社ガーラ",
    "holders": 2
@@ -5164,19 +6375,9 @@
    "holders": 4
   },
   {
-   "secCode": "9020",
-   "name": "千趣会",
-   "holders": 1
-  },
-  {
    "secCode": "141A",
    "name": "株式会社トライアルホールディングス",
    "holders": 1
-  },
-  {
-   "secCode": "4819",
-   "name": "株式会社デジタルガレージ",
-   "holders": 2
   },
   {
    "secCode": "7318",
@@ -5204,14 +6405,14 @@
    "holders": 5
   },
   {
+   "secCode": "3556",
+   "name": "リネットジャパングループ株式会社",
+   "holders": 3
+  },
+  {
    "secCode": "8601",
    "name": "株式会社クレディセゾン",
    "holders": 1
-  },
-  {
-   "secCode": "6526",
-   "name": "株式会社ソシオネクスト",
-   "holders": 4
   },
   {
    "secCode": "5984",
@@ -5222,11 +6423,6 @@
    "secCode": "559A",
    "name": "梅乃宿酒造株式会社",
    "holders": 2
-  },
-  {
-   "secCode": "8783",
-   "name": "ａｂｃ株式会社",
-   "holders": 5
   },
   {
    "secCode": "4840",
@@ -5249,13 +6445,8 @@
    "holders": 1
   },
   {
-   "secCode": "5721",
-   "name": "エスクリプトエナジー",
-   "holders": 3
-  },
-  {
-   "secCode": "8058",
-   "name": "かどや製油株式会社",
+   "secCode": "7069",
+   "name": "株式会社サイバー・バズ",
    "holders": 1
   },
   {
@@ -5289,11 +6480,6 @@
    "holders": 3
   },
   {
-   "secCode": "3297",
-   "name": "株式会社東武住販",
-   "holders": 3
-  },
-  {
    "secCode": "9235",
    "name": "売れるネット広告社グループ株式会社",
    "holders": 4
@@ -5314,6 +6500,11 @@
    "holders": 1
   },
   {
+   "secCode": "6466",
+   "name": "株式会社ＴＶＥ",
+   "holders": 1
+  },
+  {
    "secCode": "8132",
    "name": "シナネンホールディングス株式会社",
    "holders": 1
@@ -5329,11 +6520,6 @@
    "holders": 1
   },
   {
-   "secCode": "4849",
-   "name": "カルナバイオサイエンス株式会社",
-   "holders": 21
-  },
-  {
    "secCode": "7952",
    "name": "株式会社河合楽器製作所",
    "holders": 1
@@ -5347,16 +6533,6 @@
    "secCode": "5580",
    "name": "株式会社プロディライト",
    "holders": 3
-  },
-  {
-   "secCode": "4027",
-   "name": "テイカ株式会社",
-   "holders": 1
-  },
-  {
-   "secCode": "7813",
-   "name": "ビープラッツ株式会社",
-   "holders": 4
   },
   {
    "secCode": "9468",
@@ -5379,11 +6555,6 @@
    "holders": 1
   },
   {
-   "secCode": "7217",
-   "name": "株式会社テイン",
-   "holders": 1
-  },
-  {
    "secCode": "3069",
    "name": "株式会社ＪＦＬＡホールディングス",
    "holders": 3
@@ -5392,6 +6563,11 @@
    "secCode": "4980",
    "name": "デクセリアルズ株式会社",
    "holders": 6
+  },
+  {
+   "secCode": "4260",
+   "name": "株式会社ハイブリッドテクノロジーズ",
+   "holders": 2
   },
   {
    "secCode": "402A",
@@ -5412,11 +6588,6 @@
    "secCode": "7284",
    "name": "盟和産業株式会社",
    "holders": 1
-  },
-  {
-   "secCode": "6616",
-   "name": "トレックス・セミコンダクター株式会社",
-   "holders": 2
   },
   {
    "secCode": "6675",
@@ -5464,11 +6635,6 @@
    "holders": 1
   },
   {
-   "secCode": "4918",
-   "name": "株式会社アイビー化粧品",
-   "holders": 1
-  },
-  {
    "secCode": "7134",
    "name": "株式会社アップガレージグループ",
    "holders": 1
@@ -5484,18 +6650,8 @@
    "holders": 3
   },
   {
-   "secCode": "9202",
-   "name": "ＡＮＡホールディングス株式会社",
-   "holders": 1
-  },
-  {
    "secCode": "6508",
    "name": "株式会社明電舎",
-   "holders": 1
-  },
-  {
-   "secCode": "8306",
-   "name": "阪急阪神リート投資法人",
    "holders": 1
   },
   {
@@ -5524,11 +6680,6 @@
    "holders": 6
   },
   {
-   "secCode": "2980",
-   "name": "ＳＲＥホールディングス株式会社",
-   "holders": 3
-  },
-  {
    "secCode": "5471",
    "name": "大同特殊鋼株式会社",
    "holders": 3
@@ -5542,11 +6693,6 @@
    "secCode": "3538",
    "name": "株式会社ウイルプラスホールディングス",
    "holders": 1
-  },
-  {
-   "secCode": "6062",
-   "name": "株式会社チャーム・ケア・コーポレーション",
-   "holders": 2
   },
   {
    "secCode": "7012",
@@ -5569,11 +6715,6 @@
    "holders": 3
   },
   {
-   "secCode": "6703",
-   "name": "沖電気工業株式会社",
-   "holders": 4
-  },
-  {
    "secCode": "6678",
    "name": "株式会社テクノメディカ",
    "holders": 2
@@ -5587,11 +6728,6 @@
    "secCode": "7447",
    "name": "ナガイレーベン株式会社",
    "holders": 3
-  },
-  {
-   "secCode": "3350",
-   "name": "株式会社メタプラネット",
-   "holders": 7
   },
   {
    "secCode": "9507",
@@ -5629,19 +6765,9 @@
    "holders": 1
   },
   {
-   "secCode": "9065",
-   "name": "山九株式会社",
-   "holders": 2
-  },
-  {
    "secCode": "4323",
    "name": "日本システム技術株式会社",
    "holders": 1
-  },
-  {
-   "secCode": "6989",
-   "name": "北陸電気工業株式会社",
-   "holders": 2
   },
   {
    "secCode": "6855",
@@ -5664,14 +6790,14 @@
    "holders": 4
   },
   {
+   "secCode": "3496",
+   "name": "株式会社アズーム",
+   "holders": 3
+  },
+  {
    "secCode": "6803",
    "name": "ティアック株式会社",
    "holders": 1
-  },
-  {
-   "secCode": "4347",
-   "name": "ブロードメディア株式会社",
-   "holders": 3
   },
   {
    "secCode": "6779",
@@ -5684,11 +6810,6 @@
    "holders": 4
   },
   {
-   "secCode": "6674",
-   "name": "株式会社ジーエス・ユアサ　コーポレーション",
-   "holders": 3
-  },
-  {
    "secCode": "6869",
    "name": "シスメックス株式会社",
    "holders": 4
@@ -5699,11 +6820,6 @@
    "holders": 5
   },
   {
-   "secCode": "6676",
-   "name": "株式会社バッファロー",
-   "holders": 2
-  },
-  {
    "secCode": "325A",
    "name": "株式会社ＴＥＮＴＩＡＬ",
    "holders": 3
@@ -5711,11 +6827,6 @@
   {
    "secCode": "3816",
    "name": "株式会社大和コンピューター",
-   "holders": 2
-  },
-  {
-   "secCode": "5033",
-   "name": "株式会社ヌーラボ",
    "holders": 2
   },
   {
@@ -5734,8 +6845,8 @@
    "holders": 1
   },
   {
-   "secCode": "4594",
-   "name": "ブライトパス・バイオ",
+   "secCode": "206A",
+   "name": "株式会社ＰＲＩＳＭ　ＢｉｏＬａｂ",
    "holders": 1
   },
   {
@@ -5746,11 +6857,6 @@
   {
    "secCode": "7373",
    "name": "（株）アイドマ・ホールディングス",
-   "holders": 3
-  },
-  {
-   "secCode": "7932",
-   "name": "（株）ニッピ",
    "holders": 3
   },
   {
@@ -5774,9 +6880,9 @@
    "holders": 1
   },
   {
-   "secCode": "4620",
-   "name": "藤倉化成株式会社",
-   "holders": 2
+   "secCode": "3176",
+   "name": "三洋貿易株式会社",
+   "holders": 4
   },
   {
    "secCode": "9517",
@@ -5794,24 +6900,9 @@
    "holders": 1
   },
   {
-   "secCode": "3402",
-   "name": "東レ株式会社",
-   "holders": 2
-  },
-  {
    "secCode": "4613",
    "name": "関西ペイント（株）",
    "holders": 4
-  },
-  {
-   "secCode": "2585",
-   "name": "株式会社ライフドリンクカンパニー",
-   "holders": 4
-  },
-  {
-   "secCode": "5985",
-   "name": "サンコール株式会社",
-   "holders": 2
   },
   {
    "secCode": "3916",
@@ -5854,11 +6945,6 @@
    "holders": 3
   },
   {
-   "secCode": "9449",
-   "name": "ＧＭＯプロダクトプラットフォーム株式会社",
-   "holders": 1
-  },
-  {
    "secCode": "387A",
    "name": "フラー株式会社",
    "holders": 1
@@ -5869,19 +6955,9 @@
    "holders": 14
   },
   {
-   "secCode": "8508",
-   "name": "株式会社ＫｅｙＨｏｌｄｅｒ",
-   "holders": 1
-  },
-  {
    "secCode": "6568",
    "name": "神戸天然物化学株式会社",
    "holders": 1
-  },
-  {
-   "secCode": "7777",
-   "name": "株式会社スリー・ディー・マトリックス",
-   "holders": 2
   },
   {
    "secCode": "5331",
@@ -5894,14 +6970,19 @@
    "holders": 1
   },
   {
+   "secCode": "7361",
+   "name": "株式会社ヒューマンクリエイションホールディングス",
+   "holders": 2
+  },
+  {
    "secCode": "5966",
    "name": "京都機械工具株式会社",
    "holders": 1
   },
   {
-   "secCode": "7482",
-   "name": "株式会社シモジマ",
-   "holders": 1
+   "secCode": "166A",
+   "name": "株式会社タスキホールディングス",
+   "holders": 3
   },
   {
    "secCode": "1905",
@@ -5919,11 +7000,6 @@
    "holders": 1
   },
   {
-   "secCode": "6016",
-   "name": "株式会社ジャパンエンジンコーポレーション",
-   "holders": 1
-  },
-  {
    "secCode": "8050",
    "name": "セイコーグループ株式会社",
    "holders": 2
@@ -5932,11 +7008,6 @@
    "secCode": "3628",
    "name": "株式会社データホライゾン",
    "holders": 2
-  },
-  {
-   "secCode": "7013",
-   "name": "株式会社ＩＨＩ",
-   "holders": 3
   },
   {
    "secCode": "8798",
@@ -5979,9 +7050,9 @@
    "holders": 1
   },
   {
-   "secCode": "3647",
-   "name": "株式会社アスリナ",
-   "holders": 2
+   "secCode": "3769",
+   "name": "ＧＭＯペイメントゲートウェイ株式会社",
+   "holders": 1
   },
   {
    "secCode": "2810",
@@ -6004,11 +7075,6 @@
    "holders": 2
   },
   {
-   "secCode": "1878",
-   "name": "株式会社THEグローバル社",
-   "holders": 3
-  },
-  {
    "secCode": "9502",
    "name": "中部電力株式会社",
    "holders": 2
@@ -6026,21 +7092,6 @@
   {
    "secCode": "5915",
    "name": "株式会社駒井ハルテック",
-   "holders": 1
-  },
-  {
-   "secCode": "5941",
-   "name": "株式会社中西製作所",
-   "holders": 3
-  },
-  {
-   "secCode": "7063",
-   "name": "株式会社Ｂｉｒｄｍａｎ",
-   "holders": 5
-  },
-  {
-   "secCode": "9044",
-   "name": "株式会社タスキホールディングス",
    "holders": 1
   },
   {
@@ -6094,16 +7145,6 @@
    "holders": 1
   },
   {
-   "secCode": "618A",
-   "name": "株式会社ＫＯＭＰＥＩＴＯ",
-   "holders": 2
-  },
-  {
-   "secCode": "7745",
-   "name": "株式会社Ａ＆Ｄホロンホールディングス",
-   "holders": 2
-  },
-  {
    "secCode": "7199",
    "name": "プレミアグループ株式会社",
    "holders": 2
@@ -6144,16 +7185,6 @@
    "holders": 1
   },
   {
-   "secCode": "9201",
-   "name": "ライフネット生命保険株式会社",
-   "holders": 4
-  },
-  {
-   "secCode": "6810",
-   "name": "マクセル株式会社",
-   "holders": 2
-  },
-  {
    "secCode": "6036",
    "name": "ＫｅｅＰｅｒ技研株式会社",
    "holders": 3
@@ -6184,11 +7215,6 @@
    "holders": 4
   },
   {
-   "secCode": "4933",
-   "name": "株式会社Ｉ－ｎｅ",
-   "holders": 3
-  },
-  {
    "secCode": "4628",
    "name": "エスケー化研株式会社",
    "holders": 4
@@ -6212,11 +7238,6 @@
    "secCode": "4577",
    "name": "ダイト株式会社",
    "holders": 1
-  },
-  {
-   "secCode": "6820",
-   "name": "アイコム株式会社",
-   "holders": 2
   },
   {
    "secCode": "7725",
@@ -6254,11 +7275,6 @@
    "holders": 1
   },
   {
-   "secCode": "4182",
-   "name": "三菱瓦斯化学株式会社",
-   "holders": 3
-  },
-  {
    "secCode": "5288",
    "name": "アジアパイルホールディングス株式会社",
    "holders": 3
@@ -6282,11 +7298,6 @@
    "secCode": "6857",
    "name": "株式会社アドバンテスト",
    "holders": 4
-  },
-  {
-   "secCode": "2805",
-   "name": "ヱスビー食品株式会社",
-   "holders": 2
   },
   {
    "secCode": "3286",
@@ -6314,19 +7325,9 @@
    "holders": 2
   },
   {
-   "secCode": "8001",
-   "name": "株式会社アドウェイズ",
-   "holders": 1
-  },
-  {
    "secCode": "4222",
    "name": "児玉化学工業株式会社",
    "holders": 1
-  },
-  {
-   "secCode": "6822",
-   "name": "大井電気株式会社",
-   "holders": 2
   },
   {
    "secCode": "6727",
@@ -6361,16 +7362,6 @@
   {
    "secCode": "3840",
    "name": "パス株式会社",
-   "holders": 4
-  },
-  {
-   "secCode": "581A",
-   "name": "ＧＯ株式会社",
-   "holders": 3
-  },
-  {
-   "secCode": "6380",
-   "name": "オリエンタルチエン工業株式会社",
    "holders": 4
   },
   {
@@ -6496,7 +7487,7 @@
   {
    "secCode": "7272",
    "name": "ヤマハ発動機株式会社",
-   "holders": 4
+   "holders": 3
   },
   {
    "secCode": "6083",
@@ -6519,9 +7510,9 @@
    "holders": 4
   },
   {
-   "secCode": "6932",
-   "name": "株式会社遠藤照明",
-   "holders": 2
+   "secCode": "4125",
+   "name": "三和油化工業株式会社",
+   "holders": 1
   },
   {
    "secCode": "4199",
@@ -6537,6 +7528,11 @@
    "secCode": "4972",
    "name": "綜研化学株式会社",
    "holders": 2
+  },
+  {
+   "secCode": "7806",
+   "name": "株式会社ＭＴＧ",
+   "holders": 1
   },
   {
    "secCode": "5530",
@@ -6574,11 +7570,6 @@
    "holders": 2
   },
   {
-   "secCode": "3561",
-   "name": "株式会社　力の源ホールディングス",
-   "holders": 1
-  },
-  {
    "secCode": "7991",
    "name": "株式会社ゲームカードホールディングス",
    "holders": 1
@@ -6589,9 +7580,9 @@
    "holders": 5
   },
   {
-   "secCode": "6525",
-   "name": "株式会社ＫＯＫＵＳＡＩ　ＥＬＥＣＴＲＩＣ",
-   "holders": 5
+   "secCode": "2122",
+   "name": "株式会社インタースペース",
+   "holders": 1
   },
   {
    "secCode": "2531",
@@ -6609,11 +7600,6 @@
    "holders": 2
   },
   {
-   "secCode": "8093",
-   "name": "極東貿易（株）",
-   "holders": 1
-  },
-  {
    "secCode": "3763",
    "name": "ファーストアカウンティング株式会社",
    "holders": 5
@@ -6624,19 +7610,14 @@
    "holders": 1
   },
   {
-   "secCode": "3836",
-   "name": "株式会社アバントグループ",
+   "secCode": "9446",
+   "name": "株式会社サカイホールディングス",
    "holders": 1
   },
   {
-   "secCode": "3107",
-   "name": "ダイワボウホールディングス株式会社",
-   "holders": 4
-  },
-  {
-   "secCode": "6590",
-   "name": "芝浦メカトロニクス株式会社",
-   "holders": 4
+   "secCode": "3836",
+   "name": "株式会社アバントグループ",
+   "holders": 1
   },
   {
    "secCode": "8066",
@@ -6664,18 +7645,8 @@
    "holders": 6
   },
   {
-   "secCode": "6085",
-   "name": "アーキテクツ・スタジオ・ジャパン株式会社",
-   "holders": 3
-  },
-  {
    "secCode": "7988",
    "name": "株式会社ニフコ",
-   "holders": 2
-  },
-  {
-   "secCode": "7722",
-   "name": "国際計測器株式会社",
    "holders": 2
   },
   {
@@ -6709,11 +7680,6 @@
    "holders": 2
   },
   {
-   "secCode": "9158",
-   "name": "株式会社シーユーシー",
-   "holders": 1
-  },
-  {
    "secCode": "4977",
    "name": "新田ゼラチン株式会社",
    "holders": 1
@@ -6722,11 +7688,6 @@
    "secCode": "2157",
    "name": "株式会社コシダカホールディングス",
    "holders": 8
-  },
-  {
-   "secCode": "7717",
-   "name": "株式会社ブイ・テクノロジー",
-   "holders": 2
   },
   {
    "secCode": "8282",
@@ -6752,11 +7713,6 @@
    "secCode": "7089",
    "name": "フォースタートアップス株式会社",
    "holders": 3
-  },
-  {
-   "secCode": "7911",
-   "name": "ａｒｔｉｅｎｃｅ株式会社",
-   "holders": 1
   },
   {
    "secCode": "9867",
@@ -6789,19 +7745,9 @@
    "holders": 3
   },
   {
-   "secCode": "7522",
-   "name": "ワタミ株式会社",
-   "holders": 3
-  },
-  {
    "secCode": "7287",
    "name": "日本精機株式会社",
    "holders": 2
-  },
-  {
-   "secCode": "7133",
-   "name": "ＨＹＵＧＡ　ＰＲＩＭＡＲＹ　ＣＡＲＥ株式会社",
-   "holders": 4
   },
   {
    "secCode": "186A",
@@ -6816,11 +7762,6 @@
   {
    "secCode": "2154",
    "name": "株式会社オープンアップグループ",
-   "holders": 2
-  },
-  {
-   "secCode": "6331",
-   "name": "三菱化工機株式会社",
    "holders": 2
   },
   {
@@ -6859,11 +7800,6 @@
    "holders": 2
   },
   {
-   "secCode": "3661",
-   "name": "株式会社エムアップホールディングス",
-   "holders": 8
-  },
-  {
    "secCode": "6104",
    "name": "芝浦機械株式会社",
    "holders": 4
@@ -6872,11 +7808,6 @@
    "secCode": "4495",
    "name": "株式会社アイキューブドシステムズ",
    "holders": 1
-  },
-  {
-   "secCode": "4078",
-   "name": "堺化学工業株式会社",
-   "holders": 5
   },
   {
    "secCode": "3498",
@@ -6949,16 +7880,6 @@
    "holders": 1
   },
   {
-   "secCode": "5279",
-   "name": "日本興業株式会社",
-   "holders": 2
-  },
-  {
-   "secCode": "8772",
-   "name": "株式会社アサックス",
-   "holders": 3
-  },
-  {
    "secCode": "4694",
    "name": "株式会社ビー・エム・エル",
    "holders": 1
@@ -6999,11 +7920,6 @@
    "holders": 5
   },
   {
-   "secCode": "550A",
-   "name": "株式会社ソフトテックス",
-   "holders": 1
-  },
-  {
    "secCode": "6923",
    "name": "スタンレー電気株式会社",
    "holders": 1
@@ -7017,11 +7933,6 @@
    "secCode": "5986",
    "name": "モリテックスチール株式会社",
    "holders": 1
-  },
-  {
-   "secCode": "4887",
-   "name": "サワイグループホールディングス株式会社",
-   "holders": 4
   },
   {
    "secCode": "6513",
@@ -7079,9 +7990,9 @@
    "holders": 1
   },
   {
-   "secCode": "3697",
-   "name": "株式会社ＳＨＩＦＴ",
-   "holders": 3
+   "secCode": "6200",
+   "name": "株式会社インソース",
+   "holders": 1
   },
   {
    "secCode": "8252",
@@ -7099,24 +8010,19 @@
    "holders": 1
   },
   {
-   "secCode": "6088",
-   "name": "株式会社コアコンセプト・テクノロジー",
-   "holders": 3
-  },
-  {
    "secCode": "9633",
    "name": "東京テアトル株式会社",
-   "holders": 1
-  },
-  {
-   "secCode": "5821",
-   "name": "平河ヒューテック株式会社",
    "holders": 1
   },
   {
    "secCode": "4414",
    "name": "株式会社フレクト",
    "holders": 1
+  },
+  {
+   "secCode": "2498",
+   "name": "株式会社オリエンタルコンサルタンツホールディングス",
+   "holders": 2
   },
   {
    "secCode": "9816",
@@ -7157,6 +8063,11 @@
    "secCode": "9832",
    "name": "株式会社オートバックスセブン",
    "holders": 1
+  },
+  {
+   "secCode": "6143",
+   "name": "株式会社ソディック",
+   "holders": 4
   },
   {
    "secCode": "4224",
@@ -7289,11 +8200,6 @@
    "holders": 1
   },
   {
-   "secCode": "1810",
-   "name": "松井建設株式会社",
-   "holders": 2
-  },
-  {
    "secCode": "6996",
    "name": "ニチコン株式会社",
    "holders": 2
@@ -7334,19 +8240,9 @@
    "holders": 4
   },
   {
-   "secCode": "6070",
-   "name": "株式会社キャリア",
-   "holders": 1
-  },
-  {
    "secCode": "9799",
    "name": "旭情報サービス株式会社",
    "holders": 1
-  },
-  {
-   "secCode": "3640",
-   "name": "株式会社東計電算",
-   "holders": 3
   },
   {
    "secCode": "9934",
@@ -7359,29 +8255,9 @@
    "holders": 2
   },
   {
-   "secCode": "6392",
-   "name": "株式会社　ヤマダコーポレーション",
-   "holders": 3
-  },
-  {
    "secCode": "6157",
    "name": "日進工具株式会社",
    "holders": 3
-  },
-  {
-   "secCode": "9048",
-   "name": "名古屋鉄道株式会社",
-   "holders": 3
-  },
-  {
-   "secCode": "6728",
-   "name": "株式会社　アルバック",
-   "holders": 7
-  },
-  {
-   "secCode": "7004",
-   "name": "カナデビア株式会社",
-   "holders": 6
   },
   {
    "secCode": "4771",
@@ -7394,11 +8270,6 @@
    "holders": 3
   },
   {
-   "secCode": "6387",
-   "name": "サムコ　株式会社",
-   "holders": 1
-  },
-  {
    "secCode": "7256",
    "name": "河西工業株式会社",
    "holders": 1
@@ -7409,19 +8280,9 @@
    "holders": 1
   },
   {
-   "secCode": "6407",
-   "name": "ＣＫＤ株式会社",
-   "holders": 3
-  },
-  {
    "secCode": "2437",
    "name": "Ｓｈｉｎｗａ　Ｗｉｓｅ　Ｈｏｌｄｉｎｇｓ株式会社",
    "holders": 1
-  },
-  {
-   "secCode": "9610",
-   "name": "株式会社ワールド",
-   "holders": 2
   },
   {
    "secCode": "2469",
@@ -7434,6 +8295,11 @@
    "holders": 2
   },
   {
+   "secCode": "476A",
+   "name": "辻・本郷ＩＴコンサルティング株式会社",
+   "holders": 2
+  },
+  {
    "secCode": "3143",
    "name": "オーウイル株式会社",
    "holders": 3
@@ -7442,26 +8308,6 @@
    "secCode": "5013",
    "name": "株式会社ユシロ",
    "holders": 2
-  },
-  {
-   "secCode": "3539",
-   "name": "株式会社ＪＭホールディングス",
-   "holders": 3
-  },
-  {
-   "secCode": "6203",
-   "name": "豊和工業株式会社",
-   "holders": 1
-  },
-  {
-   "secCode": "3639",
-   "name": "株式会社ボルテージ",
-   "holders": 1
-  },
-  {
-   "secCode": "6199",
-   "name": "株式会社セラク",
-   "holders": 4
   },
   {
    "secCode": "4676",
@@ -7494,6 +8340,11 @@
    "holders": 2
   },
   {
+   "secCode": "7839",
+   "name": "株式会社ＳＨＯＥＩ",
+   "holders": 2
+  },
+  {
    "secCode": "5333",
    "name": "ＮＧＫ株式会社",
    "holders": 3
@@ -7501,11 +8352,6 @@
   {
    "secCode": "1786",
    "name": "オリエンタル白石株式会社",
-   "holders": 2
-  },
-  {
-   "secCode": "2503",
-   "name": "キリンホールディングス株式会社",
    "holders": 2
   },
   {
@@ -7529,11 +8375,6 @@
    "holders": 7
   },
   {
-   "secCode": "7743",
-   "name": "株式会社セルシード",
-   "holders": 7
-  },
-  {
    "secCode": "6859",
    "name": "エスペック株式会社",
    "holders": 4
@@ -7549,11 +8390,6 @@
    "holders": 3
   },
   {
-   "secCode": "4549",
-   "name": "栄研化学株式会社",
-   "holders": 2
-  },
-  {
    "secCode": "604A",
    "name": "株式会社ビーエイブル",
    "holders": 2
@@ -7561,11 +8397,6 @@
   {
    "secCode": "6103",
    "name": "オークマ株式会社",
-   "holders": 3
-  },
-  {
-   "secCode": "3034",
-   "name": "クオールホールディングス株式会社",
    "holders": 3
   },
   {
@@ -7579,6 +8410,11 @@
    "holders": 2
   },
   {
+   "secCode": "4809",
+   "name": "パラカ株式会社",
+   "holders": 1
+  },
+  {
    "secCode": "6497",
    "name": "株式会社ハマイ",
    "holders": 2
@@ -7587,11 +8423,6 @@
    "secCode": "9270",
    "name": "バリュエンスホールディングス株式会社",
    "holders": 1
-  },
-  {
-   "secCode": "9790",
-   "name": "福井コンピュータホールディングス株式会社",
-   "holders": 3
   },
   {
    "secCode": "5820",
@@ -7607,16 +8438,6 @@
    "secCode": "3042",
    "name": "株式会社セキュア",
    "holders": 3
-  },
-  {
-   "secCode": "1944",
-   "name": "株式会社きんでん",
-   "holders": 2
-  },
-  {
-   "secCode": "5444",
-   "name": "大和工業株式会社",
-   "holders": 1
   },
   {
    "secCode": "4547",
@@ -7709,6 +8530,11 @@
    "holders": 3
   },
   {
+   "secCode": "5036",
+   "name": "日本ビジネスシステムズ株式会社",
+   "holders": 2
+  },
+  {
    "secCode": "3843",
    "name": "フリービット株式会社",
    "holders": 2
@@ -7744,18 +8570,8 @@
    "holders": 1
   },
   {
-   "secCode": "9882",
-   "name": "株式会社イエローハット",
-   "holders": 1
-  },
-  {
    "secCode": "4240",
    "name": "クラスターテクノロジー株式会社",
-   "holders": 1
-  },
-  {
-   "secCode": "4417",
-   "name": "グローバルセキュリティエキスパート株式会社",
    "holders": 1
   },
   {
@@ -7784,14 +8600,9 @@
    "holders": 1
   },
   {
-   "secCode": "5905",
-   "name": "日本製罐株式会社",
-   "holders": 1
-  },
-  {
-   "secCode": "8630",
+   "secCode": "593A",
    "name": "株式会社ティアフォー",
-   "holders": 1
+   "holders": 3
   },
   {
    "secCode": "6882",
@@ -7802,11 +8613,6 @@
    "secCode": "4990",
    "name": "昭和化学工業株式会社",
    "holders": 1
-  },
-  {
-   "secCode": "4728",
-   "name": "トーセイ・リート投資法人　投資証券",
-   "holders": 2
   },
   {
    "secCode": "1802",
@@ -7831,11 +8637,6 @@
   {
    "secCode": "7578",
    "name": "株式会社ニチリョク",
-   "holders": 3
-  },
-  {
-   "secCode": "4436",
-   "name": "株式会社ミンカブ・ジ・インフォノイド",
    "holders": 3
   },
   {
@@ -7874,6 +8675,11 @@
    "holders": 7
   },
   {
+   "secCode": "8630",
+   "name": "ａｋｉｐｐａ株式会社",
+   "holders": 1
+  },
+  {
    "secCode": "2055",
    "name": "日和産業株式会社",
    "holders": 3
@@ -7894,19 +8700,9 @@
    "holders": 1
   },
   {
-   "secCode": "4047",
-   "name": "関東電化工業株式会社",
-   "holders": 2
-  },
-  {
    "secCode": "2432",
    "name": "株式会社ディー・エヌ・エー",
    "holders": 4
-  },
-  {
-   "secCode": "9404",
-   "name": "日本テレビホールディングス株式会社",
-   "holders": 1
   },
   {
    "secCode": "4617",
@@ -7964,13 +8760,13 @@
    "holders": 2
   },
   {
-   "secCode": "3134",
-   "name": "Ｈａｍｅｅ株式会社",
+   "secCode": "625A",
+   "name": "株式会社Ｓｋｙｆａｌｌ",
    "holders": 2
   },
   {
-   "secCode": "6379",
-   "name": "レイズネクスト株式会社",
+   "secCode": "3134",
+   "name": "Ｈａｍｅｅ株式会社",
    "holders": 2
   },
   {
@@ -8034,8 +8830,8 @@
    "holders": 1
   },
   {
-   "secCode": "4042",
-   "name": "東ソー株式会社",
+   "secCode": "2410",
+   "name": "株式会社キャリアデザインセンター",
    "holders": 1
   },
   {
@@ -8114,11 +8910,6 @@
    "holders": 1
   },
   {
-   "secCode": "6479",
-   "name": "ミネベアミツミ株式会社",
-   "holders": 3
-  },
-  {
    "secCode": "4568",
    "name": "第一三共株式会社",
    "holders": 1
@@ -8151,6 +8942,11 @@
   {
    "secCode": "2353",
    "name": "akippa株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "9476",
+   "name": "株式会社中央経済社ホールディングス",
    "holders": 1
   },
   {
@@ -8194,11 +8990,6 @@
    "holders": 6
   },
   {
-   "secCode": "6800",
-   "name": "（株）ヨコオ",
-   "holders": 2
-  },
-  {
    "secCode": "4491",
    "name": "コンピューターマネージメント株式会社",
    "holders": 2
@@ -8207,11 +8998,6 @@
    "secCode": "5987",
    "name": "株式会社オーネックス",
    "holders": 1
-  },
-  {
-   "secCode": "4496",
-   "name": "株式会社コマースＯｎｅホールディングス",
-   "holders": 2
   },
   {
    "secCode": "4564",
@@ -8279,8 +9065,8 @@
    "holders": 2
   },
   {
-   "secCode": "6599",
-   "name": "エブレン株式会社",
+   "secCode": "9679",
+   "name": "ホウライ株式会社",
    "holders": 1
   },
   {
@@ -8329,19 +9115,9 @@
    "holders": 4
   },
   {
-   "secCode": "9687",
-   "name": "株式会社ＫＳＫ",
-   "holders": 3
-  },
-  {
    "secCode": "7476",
    "name": "アズワン株式会社",
    "holders": 3
-  },
-  {
-   "secCode": "3611",
-   "name": "株式会社マツオカコーポレーション",
-   "holders": 1
   },
   {
    "secCode": "5936",
@@ -8362,6 +9138,11 @@
    "secCode": "254A",
    "name": "ＡＩフュージョンキャピタルグループ株式会社",
    "holders": 1
+  },
+  {
+   "secCode": "1783",
+   "name": "株式会社ｆａｎｔａｓｉｓｔａ",
+   "holders": 2
   },
   {
    "secCode": "5842",
@@ -8424,6 +9205,11 @@
    "holders": 1
   },
   {
+   "secCode": "4475",
+   "name": "ＨＥＮＮＧＥ（株）",
+   "holders": 1
+  },
+  {
    "secCode": "2395",
    "name": "株式会社新日本科学",
    "holders": 2
@@ -8454,11 +9240,6 @@
    "holders": 2
   },
   {
-   "secCode": "7762",
-   "name": "シチズン時計（株）",
-   "holders": 2
-  },
-  {
    "secCode": "1950",
    "name": "日本電設工業株式会社",
    "holders": 1
@@ -8469,9 +9250,19 @@
    "holders": 3
   },
   {
+   "secCode": "8151",
+   "name": "東陽テクニカ株式会社",
+   "holders": 3
+  },
+  {
    "secCode": "6257",
    "name": "佐藤商事",
    "holders": 2
+  },
+  {
+   "secCode": "4751",
+   "name": "株式会社サイバーエージェント",
+   "holders": 3
   },
   {
    "secCode": "7383",
@@ -8489,19 +9280,9 @@
    "holders": 1
   },
   {
-   "secCode": "3175",
-   "name": "株式会社エー・ピーホールディングス",
-   "holders": 2
-  },
-  {
    "secCode": "247A",
    "name": "Ａｉロボティクス株式会社",
    "holders": 1
-  },
-  {
-   "secCode": "6668",
-   "name": "（株）アドテック  プラズマ  テクノロジー",
-   "holders": 2
   },
   {
    "secCode": "3600",
@@ -8544,6 +9325,11 @@
    "holders": 1
   },
   {
+   "secCode": "3668",
+   "name": "アディッシュ株式会社",
+   "holders": 2
+  },
+  {
    "secCode": "554A",
    "name": "株式会社バトンズ",
    "holders": 6
@@ -8552,11 +9338,6 @@
    "secCode": "5482",
    "name": "愛知製鋼株式会社",
    "holders": 3
-  },
-  {
-   "secCode": "5380",
-   "name": "新東工業株式会社",
-   "holders": 1
   },
   {
    "secCode": "4307",
@@ -8579,18 +9360,8 @@
    "holders": 1
   },
   {
-   "secCode": "7273",
-   "name": "株式会社イクヨ",
-   "holders": 3
-  },
-  {
    "secCode": "407A",
    "name": "株式会社ＵＮＩＣＯＮホールディングス",
-   "holders": 2
-  },
-  {
-   "secCode": "9008",
-   "name": "京王電鉄株式会社",
    "holders": 2
   },
   {
@@ -8714,14 +9485,19 @@
    "holders": 1
   },
   {
-   "secCode": "1968",
-   "name": "太平電業株式会社",
-   "holders": 1
-  },
-  {
    "secCode": "4093",
    "name": "東邦アセチレン株式会社",
    "holders": 1
+  },
+  {
+   "secCode": "4754",
+   "name": "株式会社トスネット",
+   "holders": 3
+  },
+  {
+   "secCode": "7681",
+   "name": "株式会社レオクラン",
+   "holders": 2
   },
   {
    "secCode": "8006",
@@ -8739,14 +9515,14 @@
    "holders": 1
   },
   {
+   "secCode": "9438",
+   "name": "株式会社エムティーアイ",
+   "holders": 1
+  },
+  {
    "secCode": "485A",
    "name": "株式会社パワーエックス",
    "holders": 3
-  },
-  {
-   "secCode": "324A",
-   "name": "株式会社ブッキングリゾート",
-   "holders": 1
   },
   {
    "secCode": "8053",
@@ -8834,17 +9610,12 @@
    "holders": 1
   },
   {
-   "secCode": "6227",
-   "name": "ＡＩメカテック株式会社",
-   "holders": 1
-  },
-  {
    "secCode": "9990",
    "name": "株式会社サックスバー　ホールディングス",
    "holders": 2
   },
   {
-   "secCode": "2462",
+   "secCode": "6196",
    "name": "株式会社ストライクグループ",
    "holders": 1
   },
@@ -8864,16 +9635,6 @@
    "holders": 2
   },
   {
-   "secCode": "6961",
-   "name": "株式会社エンプラス",
-   "holders": 3
-  },
-  {
-   "secCode": "2978",
-   "name": "株式会社ツクルバ",
-   "holders": 3
-  },
-  {
    "secCode": "1860",
    "name": "戸田建設株式会社",
    "holders": 2
@@ -8887,6 +9648,11 @@
    "secCode": "8708",
    "name": "アイザワ証券グループ株式会社",
    "holders": 1
+  },
+  {
+   "secCode": "1771",
+   "name": "日本乾溜工業株式会社",
+   "holders": 2
   },
   {
    "secCode": "3771",
@@ -8969,11 +9735,6 @@
    "holders": 2
   },
   {
-   "secCode": "6147",
-   "name": "株式会社ヤマザキ",
-   "holders": 1
-  },
-  {
    "secCode": "3823",
    "name": "ＴＨＥ　ＷＨＹ　ＨＯＷ　ＤＯ　ＣＯＭＰＡＮＹ株式会社",
    "holders": 2
@@ -9014,14 +9775,9 @@
    "holders": 1
   },
   {
-   "secCode": "2814",
-   "name": "佐藤食品工業株式会社",
+   "secCode": "3712",
+   "name": "株式会社情報企画",
    "holders": 3
-  },
-  {
-   "secCode": "5461",
-   "name": "中部鋼鈑株式会社",
-   "holders": 1
   },
   {
    "secCode": "7634",
@@ -9057,11 +9813,6 @@
    "secCode": "2001",
    "name": "株式会社ニップン",
    "holders": 1
-  },
-  {
-   "secCode": "3986",
-   "name": "株式会社ビーブレイクシステムズ",
-   "holders": 2
   },
   {
    "secCode": "2146",
@@ -9159,11 +9910,6 @@
    "holders": 1
   },
   {
-   "secCode": "4686",
-   "name": "株式会社ジャストシステム",
-   "holders": 1
-  },
-  {
    "secCode": "8037",
    "name": "カメイ株式会社",
    "holders": 1
@@ -9211,11 +9957,6 @@
   {
    "secCode": "9322",
    "name": "川西倉庫株式会社",
-   "holders": 2
-  },
-  {
-   "secCode": "7974",
-   "name": "任天堂株式会社",
    "holders": 2
   },
   {
@@ -9284,11 +10025,6 @@
    "holders": 2
   },
   {
-   "secCode": "7805",
-   "name": "プリントネット株式会社",
-   "holders": 1
-  },
-  {
    "secCode": "4316",
    "name": "株式会社ビーマップ",
    "holders": 1
@@ -9302,11 +10038,6 @@
    "secCode": "5971",
    "name": "株式会社共和工業所",
    "holders": 1
-  },
-  {
-   "secCode": "3182",
-   "name": "オイシックス株式会社",
-   "holders": 2
   },
   {
    "secCode": "9739",
@@ -9336,11 +10067,6 @@
   {
    "secCode": "5982",
    "name": "日本調理機株式会社",
-   "holders": 1
-  },
-  {
-   "secCode": "6522",
-   "name": "株式会社アスタリスク",
    "holders": 1
   },
   {
@@ -9399,6 +10125,16 @@
    "holders": 1
   },
   {
+   "secCode": "9170",
+   "name": "成友興業株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "4931",
+   "name": "新日本製薬株式会社",
+   "holders": 1
+  },
+  {
    "secCode": "3070",
    "name": "株式会社ジェリービーンズグループ",
    "holders": 1
@@ -9425,17 +10161,12 @@
   },
   {
    "secCode": "3993",
-   "name": "株式会社Sapeet",
-   "holders": 1
+   "name": "株式会社ＰＫＳＨＡ　Ｔｅｃｈｎｏｌｏｇｙ",
+   "holders": 2
   },
   {
    "secCode": "3861",
    "name": "王子ホールディングス株式会社",
-   "holders": 2
-  },
-  {
-   "secCode": "2938",
-   "name": "株式会社オカムラ食品工業",
    "holders": 2
   },
   {
@@ -9452,6 +10183,11 @@
    "secCode": "7444",
    "name": "ハリマ共和物産株式会社",
    "holders": 3
+  },
+  {
+   "secCode": "7792",
+   "name": "株式会社コラントッテ",
+   "holders": 2
   },
   {
    "secCode": "6656",
@@ -9559,8 +10295,8 @@
    "holders": 1
   },
   {
-   "secCode": "8802",
-   "name": "三菱地所物流リート投資法人",
+   "secCode": "5137",
+   "name": "（株）スマートドライブ",
    "holders": 2
   },
   {
@@ -9639,6 +10375,11 @@
    "holders": 4
   },
   {
+   "secCode": "7376",
+   "name": "ＪＢＣＣホールディングス株式会社",
+   "holders": 2
+  },
+  {
    "secCode": "7140",
    "name": "ペットゴー株式会社",
    "holders": 3
@@ -9704,6 +10445,11 @@
    "holders": 3
   },
   {
+   "secCode": "9553",
+   "name": "株式会社マイクロアド",
+   "holders": 2
+  },
+  {
    "secCode": "1807",
    "name": "株式会社佐藤渡辺",
    "holders": 1
@@ -9757,11 +10503,6 @@
    "secCode": "9005",
    "name": "東急（株）",
    "holders": 4
-  },
-  {
-   "secCode": "7735",
-   "name": "株式会社ＳＣＲＥＥＮホールディングス",
-   "holders": 1
   },
   {
    "secCode": "6659",
@@ -9819,6 +10560,11 @@
    "holders": 2
   },
   {
+   "secCode": "3563",
+   "name": "株式会社ＦＯＯＤ　＆　ＬＩＦＥ　ＣＯＭＰＡＮＩＥＳ",
+   "holders": 1
+  },
+  {
    "secCode": "549A",
    "name": "ヒトトヒトホールディングス株式会社",
    "holders": 2
@@ -9851,6 +10597,11 @@
   {
    "secCode": "3231",
    "name": "野村不動産ホールディングス株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "6965",
+   "name": "浜松ホトニクス株式会社",
    "holders": 1
   },
   {
@@ -9924,11 +10675,6 @@
    "holders": 1
   },
   {
-   "secCode": "9069",
-   "name": "センコーグループホールディングス株式会社",
-   "holders": 1
-  },
-  {
    "secCode": "4326",
    "name": "株式会社インテージホールディングス",
    "holders": 1
@@ -9956,6 +10702,11 @@
   {
    "secCode": "150A",
    "name": "株式会社ＪＳＨ",
+   "holders": 1
+  },
+  {
+   "secCode": "2926",
+   "name": "株式会社　篠崎屋",
    "holders": 1
   },
   {
@@ -10064,11 +10815,6 @@
    "holders": 1
   },
   {
-   "secCode": "4751",
-   "name": "株式会社マイクロアド",
-   "holders": 1
-  },
-  {
    "secCode": "6264",
    "name": "株式会社マルマエ",
    "holders": 2
@@ -10099,16 +10845,6 @@
    "holders": 1
   },
   {
-   "secCode": "6238",
-   "name": "フリュー株式会社",
-   "holders": 2
-  },
-  {
-   "secCode": "2438",
-   "name": "株式会社アスカネット",
-   "holders": 2
-  },
-  {
    "secCode": "8226",
    "name": "株式会社　理経",
    "holders": 2
@@ -10132,11 +10868,6 @@
    "secCode": "6140",
    "name": "旭ダイヤモンド工業株式会社",
    "holders": 1
-  },
-  {
-   "secCode": "1420",
-   "name": "サンヨーホームズ株式会社",
-   "holders": 2
   },
   {
    "secCode": "4684",
@@ -10292,11 +11023,6 @@
    "secCode": "9980",
    "name": "ＭＲＫホールディングス株式会社",
    "holders": 1
-  },
-  {
-   "secCode": "6925",
-   "name": "ウシオ電機株式会社",
-   "holders": 3
   },
   {
    "secCode": "8725",
@@ -10704,11 +11430,6 @@
    "holders": 1
   },
   {
-   "secCode": "198A",
-   "name": "ＰｏｓｔＰｒｉｍｅ株式会社",
-   "holders": 2
-  },
-  {
    "secCode": "2791",
    "name": "大黒天物産株式会社",
    "holders": 1
@@ -10749,6 +11470,11 @@
    "holders": 1
   },
   {
+   "secCode": "7800",
+   "name": "株式会社アミファ",
+   "holders": 1
+  },
+  {
    "secCode": "4116",
    "name": "大日精化工業株式会社",
    "holders": 1
@@ -10776,6 +11502,11 @@
   {
    "secCode": "4388",
    "name": "株式会社エーアイテイー",
+   "holders": 2
+  },
+  {
+   "secCode": "7643",
+   "name": "株式会社ダイイチ",
    "holders": 2
   },
   {
@@ -10819,6 +11550,11 @@
    "holders": 2
   },
   {
+   "secCode": "9869",
+   "name": "加藤産業株式会社",
+   "holders": 2
+  },
+  {
    "secCode": "6485",
    "name": "前澤ホールディングス株式会社",
    "holders": 2
@@ -10857,11 +11593,6 @@
    "secCode": "6197",
    "name": "株式会社ソラスト",
    "holders": 5
-  },
-  {
-   "secCode": "4754",
-   "name": "株式会社トスネット",
-   "holders": 1
   },
   {
    "secCode": "8135",
@@ -10909,11 +11640,6 @@
    "holders": 1
   },
   {
-   "secCode": "9159",
-   "name": "株式会社Ｗ　ＴＯＫＹＯ",
-   "holders": 1
-  },
-  {
    "secCode": "3773",
    "name": "株式会社アドバンスト・メディア",
    "holders": 1
@@ -10936,11 +11662,6 @@
   {
    "secCode": "3762",
    "name": "テクマトリックス株式会社",
-   "holders": 1
-  },
-  {
-   "secCode": "5480",
-   "name": "日本冶金工業株式会社",
    "holders": 1
   },
   {
@@ -11004,9 +11725,19 @@
    "holders": 1
   },
   {
+   "secCode": "9554",
+   "name": "株式会社ＡＶｉＣ",
+   "holders": 2
+  },
+  {
    "secCode": "3936",
    "name": "株式会社グローバルウェイ",
    "holders": 1
+  },
+  {
+   "secCode": "5532",
+   "name": "株式会社リアルゲイト",
+   "holders": 3
   },
   {
    "secCode": "3504",
@@ -11139,11 +11870,6 @@
    "holders": 1
   },
   {
-   "secCode": "3636",
-   "name": "日本ビジネスシステムズ株式会社",
-   "holders": 1
-  },
-  {
    "secCode": "6096",
    "name": "株式会社レアジョブ",
    "holders": 1
@@ -11186,6 +11912,11 @@
   {
    "secCode": "9273",
    "name": "コーア商事ホールディングス株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "7819",
+   "name": "粧美堂株式会社",
    "holders": 1
   },
   {
@@ -11264,11 +11995,6 @@
    "holders": 2
   },
   {
-   "secCode": "3668",
-   "name": "アディッシュ株式会社",
-   "holders": 1
-  },
-  {
    "secCode": "9713",
    "name": "株式会社ロイヤルホテル",
    "holders": 1
@@ -11326,6 +12052,11 @@
   {
    "secCode": "7990",
    "name": "グローブライド株式会社",
+   "holders": 1
+  },
+  {
+   "secCode": "4051",
+   "name": "ＧＭＯフィナンシャルゲート（株）",
    "holders": 1
   },
   {
@@ -11394,6 +12125,11 @@
    "holders": 2
   },
   {
+   "secCode": "6194",
+   "name": "株式会社アトラエ",
+   "holders": 1
+  },
+  {
    "secCode": "7456",
    "name": "松田産業株式会社",
    "holders": 1
@@ -11449,19 +12185,24 @@
    "holders": 1
   },
   {
-   "secCode": "7615",
-   "name": "株式会社京都きもの友禅ホールディングス",
+   "secCode": "5287",
+   "name": "株式会社イトーヨーギョー",
    "holders": 1
   },
   {
-   "secCode": "5287",
-   "name": "株式会社イトーヨーギョー",
+   "secCode": "3747",
+   "name": "株式会社インタートレード",
    "holders": 1
   },
   {
    "secCode": "1999",
    "name": "サイタホールディングス株式会社",
    "holders": 1
+  },
+  {
+   "secCode": "7527",
+   "name": "株式会社システムソフト",
+   "holders": 2
   },
   {
    "secCode": "7138",
@@ -11487,11 +12228,6 @@
    "secCode": "6059",
    "name": "株式会社ウチヤマホールディングス",
    "holders": 2
-  },
-  {
-   "secCode": "6507",
-   "name": "シンフォニアテクノロジー株式会社",
-   "holders": 1
   },
   {
    "secCode": "7119",
@@ -11551,6 +12287,11 @@
   {
    "secCode": "142A",
    "name": "株式会社ジンジブ",
+   "holders": 1
+  },
+  {
+   "secCode": "9044",
+   "name": "南海辰村建設株式会社",
    "holders": 1
   }
  ]
