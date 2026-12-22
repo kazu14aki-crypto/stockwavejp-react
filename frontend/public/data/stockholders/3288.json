@@ -1,0 +1,222 @@
+{
+  "secCode": "3288",
+  "issuerName": "株式会社オープンハウスグループ",
+  "updated_at": "2026/12/22 02:38 JST",
+  "latestDate": "2026-12-21",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "荒井 正昭",
+      "shares": 38237200,
+      "ratio": 34.81,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "いちごトラスト・ピーティーイー・リミテッド(常任代理人香港上海銀行東京支店)",
+      "shares": 15826800,
+      "ratio": 14.4,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "日本マスタートラスト信託銀行株式会社(信託口)",
+      "shares": 9261200,
+      "ratio": 8.43,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "株式会社日本カストディ銀行(信託口)",
+      "shares": 2452497,
+      "ratio": 2.23,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "モルガン・スタンレーMUFG証券株式会社",
+      "shares": 1686037,
+      "ratio": 1.53,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "今村仁司",
+      "shares": 1404700,
+      "ratio": 1.27,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "STATE STREET BANK AND TRUST COMPANY 505001(常任代理人株式会社みずほ銀行決済営業部）",
+      "shares": 1373090,
+      "ratio": 1.25,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "JP MORGAN CHASE BANK 385864(常任代理人株式会社みずほ銀行決済営業部）",
+      "shares": 1301700,
+      "ratio": 1.18,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "THE CHASE MANHATTAN BANK, N. A. LONDONSECS LENDING OMNIBUS ACCOUNT(常任代理人株式会社みずほ銀行決済営業部)",
+      "shares": 1243807,
+      "ratio": 1.13,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "CEP LUX-ORBIS SICAV(常任代理人シティバンク、エヌ・エイ東京支店)",
+      "shares": 1205400,
+      "ratio": 1.09,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 36.08,
+      "financial": 14.4,
+      "trust": 10.66,
+      "securities": 1.53,
+      "foreign": 3.56,
+      "other": 1.09
+    },
+    "individual_total": 36.08,
+    "top10_total": 67.32
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-21",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第30期(2025/10/01－2026/09/30)",
+      "docID": "S100ZP04",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "荒井 正昭",
+          "shares": 38237200,
+          "ratio": 34.81,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "いちごトラスト・ピーティーイー・リミテッド(常任代理人香港上海銀行東京支店)",
+          "shares": 15826800,
+          "ratio": 14.4,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "日本マスタートラスト信託銀行株式会社(信託口)",
+          "shares": 9261200,
+          "ratio": 8.43,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "株式会社日本カストディ銀行(信託口)",
+          "shares": 2452497,
+          "ratio": 2.23,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "モルガン・スタンレーMUFG証券株式会社",
+          "shares": 1686037,
+          "ratio": 1.53,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "今村仁司",
+          "shares": 1404700,
+          "ratio": 1.27,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "STATE STREET BANK AND TRUST COMPANY 505001(常任代理人株式会社みずほ銀行決済営業部）",
+          "shares": 1373090,
+          "ratio": 1.25,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "JP MORGAN CHASE BANK 385864(常任代理人株式会社みずほ銀行決済営業部）",
+          "shares": 1301700,
+          "ratio": 1.18,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "THE CHASE MANHATTAN BANK, N. A. LONDONSECS LENDING OMNIBUS ACCOUNT(常任代理人株式会社みずほ銀行決済営業部)",
+          "shares": 1243807,
+          "ratio": 1.13,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "CEP LUX-ORBIS SICAV(常任代理人シティバンク、エヌ・エイ東京支店)",
+          "shares": 1205400,
+          "ratio": 1.09,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 36.08,
+          "financial": 14.4,
+          "trust": 10.66,
+          "securities": 1.53,
+          "foreign": 3.56,
+          "other": 1.09
+        },
+        "individual_total": 36.08,
+        "top10_total": 67.32
+      }
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "secCode": "4809",
+  "issuerName": "パラカ株式会社",
+  "updated_at": "2026/12/22 02:37 JST",
+  "latestDate": "2026-12-21",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "伊藤忠商事株式会社",
+      "shares": 2287100,
+      "ratio": 21.96,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "光通信KK投資事業有限責任組合",
+      "shares": 779200,
+      "ratio": 7.48,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+      "shares": 711500,
+      "ratio": 6.83,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "有限会社リョウコーポレーション",
+      "shares": 670000,
+      "ratio": 6.43,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "株式会社日本カストディ銀行（信託口）",
+      "shares": 417931,
+      "ratio": 4.01,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "ＳＢＩホールディングス株式会社",
+      "shares": 399900,
+      "ratio": 3.84,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "内藤　宗",
+      "shares": 317500,
+      "ratio": 3.05,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "内藤　主",
+      "shares": 301900,
+      "ratio": 2.9,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "内藤　亨",
+      "shares": 240700,
+      "ratio": 2.31,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "株式会社三井住友銀行",
+      "shares": 240000,
+      "ratio": 2.3,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 32.23,
+      "other": 7.48,
+      "trust": 10.84,
+      "individual": 8.26,
+      "financial": 2.3
+    },
+    "individual_total": 8.26,
+    "top10_total": 61.11
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-21",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第30期(2025/10/01－2026/09/30)",
+      "docID": "S100ZPC2",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "伊藤忠商事株式会社",
+          "shares": 2287100,
+          "ratio": 21.96,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "光通信KK投資事業有限責任組合",
+          "shares": 779200,
+          "ratio": 7.48,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+          "shares": 711500,
+          "ratio": 6.83,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "有限会社リョウコーポレーション",
+          "shares": 670000,
+          "ratio": 6.43,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "株式会社日本カストディ銀行（信託口）",
+          "shares": 417931,
+          "ratio": 4.01,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "ＳＢＩホールディングス株式会社",
+          "shares": 399900,
+          "ratio": 3.84,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "内藤　宗",
+          "shares": 317500,
+          "ratio": 3.05,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "内藤　主",
+          "shares": 301900,
+          "ratio": 2.9,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "内藤　亨",
+          "shares": 240700,
+          "ratio": 2.31,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "株式会社三井住友銀行",
+          "shares": 240000,
+          "ratio": 2.3,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 32.23,
+          "other": 7.48,
+          "trust": 10.84,
+          "individual": 8.26,
+          "financial": 2.3
+        },
+        "individual_total": 8.26,
+        "top10_total": 61.11
+      }
+    }
+  ]
+}

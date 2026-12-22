@@ -1,0 +1,216 @@
+{
+  "secCode": "6554",
+  "issuerName": "株式会社エスユーエス",
+  "updated_at": "2026/12/22 02:36 JST",
+  "latestDate": "2026-12-22",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "齋藤　公男",
+      "shares": 4530600,
+      "ratio": 50.47,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "セファテクノロジー株式会社",
+      "shares": 440000,
+      "ratio": 4.9,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "大槻　哲也",
+      "shares": 119600,
+      "ratio": 1.33,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "奥　直彦",
+      "shares": 109000,
+      "ratio": 1.21,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "小林　孝史",
+      "shares": 97600,
+      "ratio": 1.09,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "中島　彰彦",
+      "shares": 84000,
+      "ratio": 0.94,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "株式会社インテリジェンスオフィス",
+      "shares": 80000,
+      "ratio": 0.89,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "植村　誠",
+      "shares": 78000,
+      "ratio": 0.87,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "STATE STREET BANK AND TRUST　COMPANY 505103（常任代理人　株式会社みずほ銀行決済営業部）",
+      "shares": 72000,
+      "ratio": 0.8,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "岸本　義友",
+      "shares": 71800,
+      "ratio": 0.8,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 56.71,
+      "corporate": 5.79,
+      "foreign": 0.8
+    },
+    "individual_total": 56.71,
+    "top10_total": 63.3
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-22",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第28期(2025/10/01－2026/09/30)",
+      "docID": "S100ZPLP",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "齋藤　公男",
+          "shares": 4530600,
+          "ratio": 50.47,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "セファテクノロジー株式会社",
+          "shares": 440000,
+          "ratio": 4.9,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "大槻　哲也",
+          "shares": 119600,
+          "ratio": 1.33,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "奥　直彦",
+          "shares": 109000,
+          "ratio": 1.21,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "小林　孝史",
+          "shares": 97600,
+          "ratio": 1.09,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "中島　彰彦",
+          "shares": 84000,
+          "ratio": 0.94,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "株式会社インテリジェンスオフィス",
+          "shares": 80000,
+          "ratio": 0.89,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "植村　誠",
+          "shares": 78000,
+          "ratio": 0.87,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "STATE STREET BANK AND TRUST　COMPANY 505103（常任代理人　株式会社みずほ銀行決済営業部）",
+          "shares": 72000,
+          "ratio": 0.8,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "岸本　義友",
+          "shares": 71800,
+          "ratio": 0.8,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 56.71,
+          "corporate": 5.79,
+          "foreign": 0.8
+        },
+        "individual_total": 56.71,
+        "top10_total": 63.3
+      }
+    }
+  ]
+}

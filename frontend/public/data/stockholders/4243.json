@@ -1,0 +1,216 @@
+{
+  "secCode": "4243",
+  "issuerName": "株式会社ニックス",
+  "updated_at": "2026/12/22 02:37 JST",
+  "latestDate": "2026-12-21",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社SKコーポレーション",
+      "shares": 210000,
+      "ratio": 9.04,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "NIX従業員持株会",
+      "shares": 157000,
+      "ratio": 6.75,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "中島幹夫",
+      "shares": 138520,
+      "ratio": 5.96,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "青木一英",
+      "shares": 124500,
+      "ratio": 5.36,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "青木洋明",
+      "shares": 100000,
+      "ratio": 4.3,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "青木達也",
+      "shares": 90000,
+      "ratio": 3.87,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "中島とし子",
+      "shares": 73800,
+      "ratio": 3.17,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "青木伸一",
+      "shares": 68920,
+      "ratio": 2.96,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "中島忠政",
+      "shares": 65800,
+      "ratio": 2.83,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "中島和紀",
+      "shares": 65800,
+      "ratio": 2.83,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 9.04,
+      "employee": 6.75,
+      "individual": 31.28
+    },
+    "individual_total": 31.28,
+    "top10_total": 47.07
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-21",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第96期(2025/10/01－2026/09/30)",
+      "docID": "S100ZPF1",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社SKコーポレーション",
+          "shares": 210000,
+          "ratio": 9.04,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "NIX従業員持株会",
+          "shares": 157000,
+          "ratio": 6.75,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "中島幹夫",
+          "shares": 138520,
+          "ratio": 5.96,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "青木一英",
+          "shares": 124500,
+          "ratio": 5.36,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "青木洋明",
+          "shares": 100000,
+          "ratio": 4.3,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "青木達也",
+          "shares": 90000,
+          "ratio": 3.87,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "中島とし子",
+          "shares": 73800,
+          "ratio": 3.17,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "青木伸一",
+          "shares": 68920,
+          "ratio": 2.96,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "中島忠政",
+          "shares": 65800,
+          "ratio": 2.83,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "中島和紀",
+          "shares": 65800,
+          "ratio": 2.83,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 9.04,
+          "employee": 6.75,
+          "individual": 31.28
+        },
+        "individual_total": 31.28,
+        "top10_total": 47.07
+      }
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "secCode": "9869",
+  "issuerName": "加藤産業株式会社",
+  "updated_at": "2026/12/22 02:37 JST",
+  "latestDate": "2026-12-21",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "日本マスタートラスト信託銀行\n株式会社（信託口）",
+      "shares": 3227000,
+      "ratio": 10.69,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "三井物産株式会社\n（常任代理人株式会社日本カストディ銀行）",
+      "shares": 1500000,
+      "ratio": 4.96,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "株式会社プラスダブル",
+      "shares": 1280000,
+      "ratio": 4.24,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "三菱商事株式会社",
+      "shares": 893000,
+      "ratio": 2.96,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "株式会社加藤興産",
+      "shares": 850000,
+      "ratio": 2.81,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "キユーピー株式会社",
+      "shares": 841000,
+      "ratio": 2.78,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "ハウス食品グループ本社株式会社",
+      "shares": 838000,
+      "ratio": 2.77,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "BBH FOR FIDELITY LOW-PRICED STOCK FUND\n（常任代理人株式会社三菱UFJ銀行）",
+      "shares": 736000,
+      "ratio": 2.43,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "カゴメ株式会社",
+      "shares": 731000,
+      "ratio": 2.42,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "株式会社日本カストディ銀行（信託口）",
+      "shares": 656000,
+      "ratio": 2.17,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "trust": 17.82,
+      "corporate": 17.98,
+      "foreign": 2.43
+    },
+    "individual_total": 0,
+    "top10_total": 38.23
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-21",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第80期(2025/10/01－2026/09/30)",
+      "docID": "S100ZNK3",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "日本マスタートラスト信託銀行\n株式会社（信託口）",
+          "shares": 3227000,
+          "ratio": 10.69,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "三井物産株式会社\n（常任代理人株式会社日本カストディ銀行）",
+          "shares": 1500000,
+          "ratio": 4.96,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "株式会社プラスダブル",
+          "shares": 1280000,
+          "ratio": 4.24,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "三菱商事株式会社",
+          "shares": 893000,
+          "ratio": 2.96,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "株式会社加藤興産",
+          "shares": 850000,
+          "ratio": 2.81,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "キユーピー株式会社",
+          "shares": 841000,
+          "ratio": 2.78,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "ハウス食品グループ本社株式会社",
+          "shares": 838000,
+          "ratio": 2.77,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "BBH FOR FIDELITY LOW-PRICED STOCK FUND\n（常任代理人株式会社三菱UFJ銀行）",
+          "shares": 736000,
+          "ratio": 2.43,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "カゴメ株式会社",
+          "shares": 731000,
+          "ratio": 2.42,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "株式会社日本カストディ銀行（信託口）",
+          "shares": 656000,
+          "ratio": 2.17,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "trust": 17.82,
+          "corporate": 17.98,
+          "foreign": 2.43
+        },
+        "individual_total": 0,
+        "top10_total": 38.23
+      }
+    }
+  ]
+}

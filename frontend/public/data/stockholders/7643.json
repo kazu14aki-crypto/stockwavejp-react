@@ -1,0 +1,222 @@
+{
+  "secCode": "7643",
+  "issuerName": "株式会社ダイイチ",
+  "updated_at": "2026/12/22 02:36 JST",
+  "latestDate": "2026-12-22",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社イトーヨーカ堂",
+      "shares": 3432000,
+      "ratio": 30.54,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "ダイイチ取引先持株会",
+      "shares": 491000,
+      "ratio": 4.38,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "野村信託銀行株式会社（投信口）",
+      "shares": 366000,
+      "ratio": 3.26,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "若園　清",
+      "shares": 277000,
+      "ratio": 2.47,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "横山　清",
+      "shares": 200000,
+      "ratio": 1.78,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "STATE STREET BANK AND TRUST CLIENT OMNIBUS ACCOUNT OM02 505002\n（常任代理人　株式会社みずほ銀行決済営業部）",
+      "shares": 193000,
+      "ratio": 1.72,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "株式会社北陸銀行",
+      "shares": 193000,
+      "ratio": 1.72,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "株式会社北洋銀行",
+      "shares": 186000,
+      "ratio": 1.66,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "国分北海道株式会社",
+      "shares": 164000,
+      "ratio": 1.46,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "小西　典子",
+      "shares": 156000,
+      "ratio": 1.39,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 32.0,
+      "employee": 4.38,
+      "trust": 3.26,
+      "individual": 5.64,
+      "foreign": 1.72,
+      "financial": 3.38
+    },
+    "individual_total": 5.64,
+    "top10_total": 50.38
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-22",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第72期(2025/10/01－2026/09/30)",
+      "docID": "S100ZPK7",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社イトーヨーカ堂",
+          "shares": 3432000,
+          "ratio": 30.54,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "ダイイチ取引先持株会",
+          "shares": 491000,
+          "ratio": 4.38,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "野村信託銀行株式会社（投信口）",
+          "shares": 366000,
+          "ratio": 3.26,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "若園　清",
+          "shares": 277000,
+          "ratio": 2.47,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "横山　清",
+          "shares": 200000,
+          "ratio": 1.78,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "STATE STREET BANK AND TRUST CLIENT OMNIBUS ACCOUNT OM02 505002\n（常任代理人　株式会社みずほ銀行決済営業部）",
+          "shares": 193000,
+          "ratio": 1.72,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "株式会社北陸銀行",
+          "shares": 193000,
+          "ratio": 1.72,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "株式会社北洋銀行",
+          "shares": 186000,
+          "ratio": 1.66,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "国分北海道株式会社",
+          "shares": 164000,
+          "ratio": 1.46,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "小西　典子",
+          "shares": 156000,
+          "ratio": 1.39,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 32.0,
+          "employee": 4.38,
+          "trust": 3.26,
+          "individual": 5.64,
+          "foreign": 1.72,
+          "financial": 3.38
+        },
+        "individual_total": 5.64,
+        "top10_total": 50.38
+      }
+    }
+  ]
+}
