@@ -1,7 +1,394 @@
 {
-  "updated_at": "2026/12/19",
-  "count": 2213,
+  "updated_at": "2026/12/22",
+  "count": 2255,
   "items": [
+    {
+      "secCode": "7643",
+      "issuerName": "株式会社ダイイチ",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "株式会社イトーヨーカ堂",
+      "topHolderCategory": "corporate",
+      "individualTotal": 5.64
+    },
+    {
+      "secCode": "7376",
+      "issuerName": "ＢＣＣ株式会社",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "ダイワボウホールディングス株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 30.64
+    },
+    {
+      "secCode": "5137",
+      "issuerName": "株式会社スマートドライブ",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "株式会社OMU",
+      "topHolderCategory": "corporate",
+      "individualTotal": 3.95
+    },
+    {
+      "secCode": "7072",
+      "issuerName": "株式会社インティメート・マージャー",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "株式会社フリークアウト・ホールディングス",
+      "topHolderCategory": "corporate",
+      "individualTotal": 14.75
+    },
+    {
+      "secCode": "231A",
+      "issuerName": "Ｃｒｏｓｓ　Ｅホールディングス株式会社",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "株式会社エイチ・アイ・エス",
+      "topHolderCategory": "corporate",
+      "individualTotal": 7.17
+    },
+    {
+      "secCode": "220A",
+      "issuerName": "株式会社Ｆａｂｅｒ　Ｃｏｍｐａｎｙ",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "株式会社さくらキャピタル",
+      "topHolderCategory": "corporate",
+      "individualTotal": 15.67
+    },
+    {
+      "secCode": "6554",
+      "issuerName": "株式会社エスユーエス",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "齋藤　公男",
+      "topHolderCategory": "individual",
+      "individualTotal": 56.71
+    },
+    {
+      "secCode": "9554",
+      "issuerName": "株式会社ＡＶｉＣ",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "市原創吾・ミダス投資事業有限責任組合",
+      "topHolderCategory": "other",
+      "individualTotal": 4.14
+    },
+    {
+      "secCode": "3993",
+      "issuerName": "株式会社ＰＫＳＨＡ　Ｔｅｃｈｎｏｌｏｇｙ",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "上野山 勝也",
+      "topHolderCategory": "individual",
+      "individualTotal": 38.99
+    },
+    {
+      "secCode": "6466",
+      "issuerName": "株式会社ＴＶＥ",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "西華産業株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 0
+    },
+    {
+      "secCode": "6143",
+      "issuerName": "株式会社ソディック",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "日本マスタートラスト信託銀行株式会社（信託口）",
+      "topHolderCategory": "trust",
+      "individualTotal": 4.02
+    },
+    {
+      "secCode": "7494",
+      "issuerName": "株式会社コナカ",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "湖中　謙介",
+      "topHolderCategory": "individual",
+      "individualTotal": 24.32
+    },
+    {
+      "secCode": "4125",
+      "issuerName": "三和油化工業株式会社",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "有限会社エムエムエス",
+      "topHolderCategory": "corporate",
+      "individualTotal": 12.83
+    },
+    {
+      "secCode": "269A",
+      "issuerName": "株式会社Ｓａｐｅｅｔ",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "株式会社PKSHA Technology",
+      "topHolderCategory": "corporate",
+      "individualTotal": 24.09
+    },
+    {
+      "secCode": "2498",
+      "issuerName": "株式会社オリエンタルコンサルタンツホールディングス",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "オリエンタルコンサルタンツ\nホールディングス社員持株会",
+      "topHolderCategory": "employee",
+      "individualTotal": 2.9
+    },
+    {
+      "secCode": "4931",
+      "issuerName": "新日本製薬株式会社",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "山田　英二郎",
+      "topHolderCategory": "individual",
+      "individualTotal": 37.25
+    },
+    {
+      "secCode": "6551",
+      "issuerName": "株式会社ツナググループ・ホールディングス",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "NISSOホールディングス株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 12.09
+    },
+    {
+      "secCode": "9258",
+      "issuerName": "株式会社ＣＳ－Ｃ",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "株式会社スマイルプラス",
+      "topHolderCategory": "corporate",
+      "individualTotal": 20.31
+    },
+    {
+      "secCode": "4499",
+      "issuerName": "株式会社Ｓｐｅｅｅ",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "大塚　英樹",
+      "topHolderCategory": "individual",
+      "individualTotal": 49.04
+    },
+    {
+      "secCode": "7806",
+      "issuerName": "株式会社ＭＴＧ",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "松下　剛",
+      "topHolderCategory": "individual",
+      "individualTotal": 26.49
+    },
+    {
+      "secCode": "7839",
+      "issuerName": "株式会社ＳＨＯＥＩ",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "株式会社日本カストディ銀行(信託口)",
+      "topHolderCategory": "trust",
+      "individualTotal": 0
+    },
+    {
+      "secCode": "2974",
+      "issuerName": "大英産業株式会社",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "つむぐ株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 40.43
+    },
+    {
+      "secCode": "2874",
+      "issuerName": "横浜冷凍株式会社",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "株式会社松岡",
+      "topHolderCategory": "corporate",
+      "individualTotal": 0
+    },
+    {
+      "secCode": "6492",
+      "issuerName": "岡野バルブ製造株式会社",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "岡野商事株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 13.99
+    },
+    {
+      "secCode": "6877",
+      "issuerName": "ＯＢＡＲＡ　ＧＲＯＵＰ株式会社",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "有限会社馬込興産",
+      "topHolderCategory": "corporate",
+      "individualTotal": 3.62
+    },
+    {
+      "secCode": "6316",
+      "issuerName": "株式会社丸山製作所",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "丸山製作所取引先持株会",
+      "topHolderCategory": "employee",
+      "individualTotal": 0
+    },
+    {
+      "secCode": "3985",
+      "issuerName": "テモナ株式会社",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "株式会社gatz",
+      "topHolderCategory": "corporate",
+      "individualTotal": 24.85
+    },
+    {
+      "secCode": "3176",
+      "issuerName": "三洋貿易株式会社",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "日本マスタートラスト信託銀行㈱（信託口）",
+      "topHolderCategory": "trust",
+      "individualTotal": 8.42
+    },
+    {
+      "secCode": "1783",
+      "issuerName": "株式会社ｆａｎｔａｓｉｓｔａ",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "アクセスアジア株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 10.68
+    },
+    {
+      "secCode": "2926",
+      "issuerName": "株式会社　篠崎屋",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "樽見　茂",
+      "topHolderCategory": "individual",
+      "individualTotal": 29.49
+    },
+    {
+      "secCode": "4243",
+      "issuerName": "株式会社ニックス",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "株式会社SKコーポレーション",
+      "topHolderCategory": "corporate",
+      "individualTotal": 31.28
+    },
+    {
+      "secCode": "423A",
+      "issuerName": "株式会社ライオン事務器",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "株式会社大塚商会",
+      "topHolderCategory": "corporate",
+      "individualTotal": 14.28
+    },
+    {
+      "secCode": "7819",
+      "issuerName": "粧美堂株式会社",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "ＴＣＳ株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 30.74
+    },
+    {
+      "secCode": "4447",
+      "issuerName": "株式会社ピー・ビーシステムズ",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "冨田　和久",
+      "topHolderCategory": "individual",
+      "individualTotal": 28.59
+    },
+    {
+      "secCode": "3288",
+      "issuerName": "株式会社オープンハウスグループ",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "荒井 正昭",
+      "topHolderCategory": "individual",
+      "individualTotal": 36.08
+    },
+    {
+      "secCode": "4124",
+      "issuerName": "大阪油化工業株式会社",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "エルアール株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 13.52
+    },
+    {
+      "secCode": "9170",
+      "issuerName": "成友興業株式会社",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "株式会社細沼",
+      "topHolderCategory": "corporate",
+      "individualTotal": 33.83
+    },
+    {
+      "secCode": "4809",
+      "issuerName": "パラカ株式会社",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "伊藤忠商事株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 8.26
+    },
+    {
+      "secCode": "9869",
+      "issuerName": "加藤産業株式会社",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "日本マスタートラスト信託銀行\n株式会社（信託口）",
+      "topHolderCategory": "trust",
+      "individualTotal": 0
+    },
+    {
+      "secCode": "1795",
+      "issuerName": "株式会社マサル",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "株式会社操上",
+      "topHolderCategory": "corporate",
+      "individualTotal": 5.4
+    },
+    {
+      "secCode": "4260",
+      "issuerName": "株式会社ハイブリッドテクノロジーズ",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "Soltec Investments Pte. Ltd.\n（常任代理人 平川　和真）\n（常任代理人 みずほ証券株式会社）",
+      "topHolderCategory": "securities",
+      "individualTotal": 8.53
+    },
+    {
+      "secCode": "3563",
+      "issuerName": "株式会社ＦＯＯＤ　＆　ＬＩＦＥ　ＣＯＭＰＡＮＩＥＳ",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "日本マスタートラスト信託銀行株式会社(信託口)",
+      "topHolderCategory": "trust",
+      "individualTotal": 3.29
+    },
+    {
+      "secCode": "4376",
+      "issuerName": "株式会社くふうカンパニーホールディングス",
+      "latestDate": "2026-12-21",
+      "holderCount": 10,
+      "topHolder": "穐田 誉輝",
+      "topHolderCategory": "individual",
+      "individualTotal": 68.03
+    },
     {
       "secCode": "3556",
       "issuerName": "リネットジャパングループ株式会社",
@@ -352,15 +739,6 @@
       "topHolder": "株式会社IDEA Capital",
       "topHolderCategory": "corporate",
       "individualTotal": 8.69
-    },
-    {
-      "secCode": "4124",
-      "issuerName": "大阪油化工業株式会社",
-      "latestDate": "2026-12-17",
-      "holderCount": 10,
-      "topHolder": "エルアール株式会社",
-      "topHolderCategory": "corporate",
-      "individualTotal": 13.52
     },
     {
       "secCode": "3939",

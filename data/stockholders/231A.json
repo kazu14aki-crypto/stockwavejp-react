@@ -1,0 +1,216 @@
+{
+  "secCode": "231A",
+  "issuerName": "Ｃｒｏｓｓ　Ｅホールディングス株式会社",
+  "updated_at": "2026/12/22 02:36 JST",
+  "latestDate": "2026-12-22",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社エイチ・アイ・エス",
+      "shares": 1750000,
+      "ratio": 69.42,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "横江　直人",
+      "shares": 41000,
+      "ratio": 1.63,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "乾　　峻輔",
+      "shares": 40000,
+      "ratio": 1.59,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "中西　英俊",
+      "shares": 27500,
+      "ratio": 1.09,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "松尾　貴",
+      "shares": 22000,
+      "ratio": 0.87,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "Ｃｒｏｓｓ　Ｅホールディングス従業員持株会",
+      "shares": 20900,
+      "ratio": 0.83,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "吉田　昭彦",
+      "shares": 20000,
+      "ratio": 0.79,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "鶴田　修一",
+      "shares": 10200,
+      "ratio": 0.4,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "花井　栄治",
+      "shares": 10200,
+      "ratio": 0.4,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "山口　勝美",
+      "shares": 10000,
+      "ratio": 0.4,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 69.42,
+      "individual": 7.17,
+      "employee": 0.83
+    },
+    "individual_total": 7.17,
+    "top10_total": 77.42
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-22",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第4期(2025/10/01－2026/09/30)",
+      "docID": "S100ZPRE",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社エイチ・アイ・エス",
+          "shares": 1750000,
+          "ratio": 69.42,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "横江　直人",
+          "shares": 41000,
+          "ratio": 1.63,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "乾　　峻輔",
+          "shares": 40000,
+          "ratio": 1.59,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "中西　英俊",
+          "shares": 27500,
+          "ratio": 1.09,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "松尾　貴",
+          "shares": 22000,
+          "ratio": 0.87,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "Ｃｒｏｓｓ　Ｅホールディングス従業員持株会",
+          "shares": 20900,
+          "ratio": 0.83,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "吉田　昭彦",
+          "shares": 20000,
+          "ratio": 0.79,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "鶴田　修一",
+          "shares": 10200,
+          "ratio": 0.4,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "花井　栄治",
+          "shares": 10200,
+          "ratio": 0.4,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "山口　勝美",
+          "shares": 10000,
+          "ratio": 0.4,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 69.42,
+          "individual": 7.17,
+          "employee": 0.83
+        },
+        "individual_total": 7.17,
+        "top10_total": 77.42
+      }
+    }
+  ]
+}

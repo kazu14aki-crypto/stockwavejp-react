@@ -1,0 +1,218 @@
+{
+  "secCode": "7376",
+  "issuerName": "ＢＣＣ株式会社",
+  "updated_at": "2026/12/22 02:36 JST",
+  "latestDate": "2026-12-22",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "ダイワボウホールディングス株式会社",
+      "shares": 900000,
+      "ratio": 20.68,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "伊藤一彦",
+      "shares": 812400,
+      "ratio": 18.66,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "楽天証券株式会社",
+      "shares": 246600,
+      "ratio": 5.66,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "日本証券金融株式会社",
+      "shares": 184400,
+      "ratio": 4.23,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "プラス株式会社",
+      "shares": 180000,
+      "ratio": 4.13,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "ＢＣＣ社員持株会",
+      "shares": 177000,
+      "ratio": 4.06,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "伊藤貴子",
+      "shares": 162000,
+      "ratio": 3.72,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "山上　豊",
+      "shares": 130100,
+      "ratio": 2.98,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "岡林靖朗",
+      "shares": 118200,
+      "ratio": 2.71,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "安原弘之",
+      "shares": 112200,
+      "ratio": 2.57,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 24.81,
+      "individual": 30.64,
+      "securities": 9.89,
+      "employee": 4.06
+    },
+    "individual_total": 30.64,
+    "top10_total": 69.4
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-22",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第13期(2025/10/01－2026/09/30)",
+      "docID": "S100ZPJ9",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "ダイワボウホールディングス株式会社",
+          "shares": 900000,
+          "ratio": 20.68,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "伊藤一彦",
+          "shares": 812400,
+          "ratio": 18.66,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "楽天証券株式会社",
+          "shares": 246600,
+          "ratio": 5.66,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "日本証券金融株式会社",
+          "shares": 184400,
+          "ratio": 4.23,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "プラス株式会社",
+          "shares": 180000,
+          "ratio": 4.13,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "ＢＣＣ社員持株会",
+          "shares": 177000,
+          "ratio": 4.06,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "伊藤貴子",
+          "shares": 162000,
+          "ratio": 3.72,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "山上　豊",
+          "shares": 130100,
+          "ratio": 2.98,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "岡林靖朗",
+          "shares": 118200,
+          "ratio": 2.71,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "安原弘之",
+          "shares": 112200,
+          "ratio": 2.57,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 24.81,
+          "individual": 30.64,
+          "securities": 9.89,
+          "employee": 4.06
+        },
+        "individual_total": 30.64,
+        "top10_total": 69.4
+      }
+    }
+  ]
+}

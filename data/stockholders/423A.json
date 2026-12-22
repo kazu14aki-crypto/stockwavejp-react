@@ -1,0 +1,218 @@
+{
+  "secCode": "423A",
+  "issuerName": "株式会社ライオン事務器",
+  "updated_at": "2026/12/22 02:37 JST",
+  "latestDate": "2026-12-21",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社大塚商会",
+      "shares": 12000000,
+      "ratio": 35.48,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "福　井　　　資",
+      "shares": 1362525,
+      "ratio": 4.03,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "福　井　　　靖",
+      "shares": 1192825,
+      "ratio": 3.53,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "福　井　　　務",
+      "shares": 1060050,
+      "ratio": 3.13,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "ライオン事務器社員持株会",
+      "shares": 684200,
+      "ratio": 2.02,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "勝　又　　　祐　一　郎",
+      "shares": 400500,
+      "ratio": 1.18,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "寺　西　　　八",
+      "shares": 364150,
+      "ratio": 1.08,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "日本生命保険相互会社",
+      "shares": 332500,
+      "ratio": 0.98,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "清　野　　　宏",
+      "shares": 230800,
+      "ratio": 0.68,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "鎌　田　　　龍　雄",
+      "shares": 220000,
+      "ratio": 0.65,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 35.48,
+      "individual": 14.28,
+      "employee": 2.02,
+      "financial": 0.98
+    },
+    "individual_total": 14.28,
+    "top10_total": 52.76
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-21",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第126期(2025/10/01－2026/09/30)",
+      "docID": "S100ZP6G",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社大塚商会",
+          "shares": 12000000,
+          "ratio": 35.48,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "福　井　　　資",
+          "shares": 1362525,
+          "ratio": 4.03,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "福　井　　　靖",
+          "shares": 1192825,
+          "ratio": 3.53,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "福　井　　　務",
+          "shares": 1060050,
+          "ratio": 3.13,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "ライオン事務器社員持株会",
+          "shares": 684200,
+          "ratio": 2.02,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "勝　又　　　祐　一　郎",
+          "shares": 400500,
+          "ratio": 1.18,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "寺　西　　　八",
+          "shares": 364150,
+          "ratio": 1.08,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "日本生命保険相互会社",
+          "shares": 332500,
+          "ratio": 0.98,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "清　野　　　宏",
+          "shares": 230800,
+          "ratio": 0.68,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "鎌　田　　　龍　雄",
+          "shares": 220000,
+          "ratio": 0.65,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 35.48,
+          "individual": 14.28,
+          "employee": 2.02,
+          "financial": 0.98
+        },
+        "individual_total": 14.28,
+        "top10_total": 52.76
+      }
+    }
+  ]
+}

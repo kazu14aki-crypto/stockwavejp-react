@@ -1,0 +1,220 @@
+{
+  "secCode": "3563",
+  "issuerName": "株式会社ＦＯＯＤ　＆　ＬＩＦＥ　ＣＯＭＰＡＮＩＥＳ",
+  "updated_at": "2026/12/22 02:38 JST",
+  "latestDate": "2026-12-21",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "日本マスタートラスト信託銀行株式会社(信託口)",
+      "shares": 35347500,
+      "ratio": 15.55,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "株式会社日本カストディ銀行(信託口)",
+      "shares": 16383600,
+      "ratio": 7.21,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "全国農業協同組合連合会",
+      "shares": 7488800,
+      "ratio": 3.29,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "STATE STREET BANK AND TRUST COMPANY 505001(常任代理人　株式会社みずほ銀行)",
+      "shares": 4568362,
+      "ratio": 2.01,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "GIC PRIVATE LIMITED - C (常任代理人　株式会社三菱ＵＦＪ銀行)",
+      "shares": 3929808,
+      "ratio": 1.73,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "HSBC HONG KONG-TREASURY SERVICES A/C ASIAN EQUITIES DERIVATIVES(常任代理人　香港上海銀行東京支店)",
+      "shares": 3347585,
+      "ratio": 1.47,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "サントリー株式会社",
+      "shares": 3332800,
+      "ratio": 1.47,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "GOVERNMENT OF NORWAY(常任代理人 シティバンク、エヌ・エイ東京支店)",
+      "shares": 3239399,
+      "ratio": 1.43,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "JP MORGAN CHASE BANK 385781(常任代理人　株式会社みずほ銀行)",
+      "shares": 3169928,
+      "ratio": 1.39,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "STATE STREET BANK AND TRUST COMPANY 505025(常任代理人　株式会社みずほ銀行)",
+      "shares": 3097700,
+      "ratio": 1.36,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "trust": 22.76,
+      "individual": 3.29,
+      "foreign": 7.96,
+      "corporate": 1.47,
+      "other": 1.43
+    },
+    "individual_total": 3.29,
+    "top10_total": 36.91
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-21",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第12期(2025/10/01－2026/09/30)",
+      "docID": "S100ZP7S",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "日本マスタートラスト信託銀行株式会社(信託口)",
+          "shares": 35347500,
+          "ratio": 15.55,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "株式会社日本カストディ銀行(信託口)",
+          "shares": 16383600,
+          "ratio": 7.21,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "全国農業協同組合連合会",
+          "shares": 7488800,
+          "ratio": 3.29,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "STATE STREET BANK AND TRUST COMPANY 505001(常任代理人　株式会社みずほ銀行)",
+          "shares": 4568362,
+          "ratio": 2.01,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "GIC PRIVATE LIMITED - C (常任代理人　株式会社三菱ＵＦＪ銀行)",
+          "shares": 3929808,
+          "ratio": 1.73,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "HSBC HONG KONG-TREASURY SERVICES A/C ASIAN EQUITIES DERIVATIVES(常任代理人　香港上海銀行東京支店)",
+          "shares": 3347585,
+          "ratio": 1.47,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "サントリー株式会社",
+          "shares": 3332800,
+          "ratio": 1.47,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "GOVERNMENT OF NORWAY(常任代理人 シティバンク、エヌ・エイ東京支店)",
+          "shares": 3239399,
+          "ratio": 1.43,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "JP MORGAN CHASE BANK 385781(常任代理人　株式会社みずほ銀行)",
+          "shares": 3169928,
+          "ratio": 1.39,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "STATE STREET BANK AND TRUST COMPANY 505025(常任代理人　株式会社みずほ銀行)",
+          "shares": 3097700,
+          "ratio": 1.36,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "trust": 22.76,
+          "individual": 3.29,
+          "foreign": 7.96,
+          "corporate": 1.47,
+          "other": 1.43
+        },
+        "individual_total": 3.29,
+        "top10_total": 36.91
+      }
+    }
+  ]
+}

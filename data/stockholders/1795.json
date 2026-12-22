@@ -1,0 +1,220 @@
+{
+  "secCode": "1795",
+  "issuerName": "株式会社マサル",
+  "updated_at": "2026/12/22 02:37 JST",
+  "latestDate": "2026-12-21",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社操上",
+      "shares": 140000,
+      "ratio": 15.95,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "マサル協力企業持株会",
+      "shares": 43000,
+      "ratio": 4.99,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "化研マテリアル株式会社",
+      "shares": 43000,
+      "ratio": 4.91,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "マサル従業員持株会",
+      "shares": 28000,
+      "ratio": 3.24,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "苅谷　純",
+      "shares": 26000,
+      "ratio": 3.02,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "野口興産株式会社",
+      "shares": 26000,
+      "ratio": 3.01,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "日本生命保険相互会社",
+      "shares": 25000,
+      "ratio": 2.94,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "オクテット３投資事業有限責任組合",
+      "shares": 23000,
+      "ratio": 2.64,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "勝又　健",
+      "shares": 20000,
+      "ratio": 2.38,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "株式会社苅谷",
+      "shares": 19000,
+      "ratio": 2.27,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 26.14,
+      "employee": 8.23,
+      "individual": 5.4,
+      "financial": 2.94,
+      "other": 2.64
+    },
+    "individual_total": 5.4,
+    "top10_total": 45.35
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-21",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第71期(2025/10/01－2026/09/30)",
+      "docID": "S100ZP6J",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社操上",
+          "shares": 140000,
+          "ratio": 15.95,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "マサル協力企業持株会",
+          "shares": 43000,
+          "ratio": 4.99,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "化研マテリアル株式会社",
+          "shares": 43000,
+          "ratio": 4.91,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "マサル従業員持株会",
+          "shares": 28000,
+          "ratio": 3.24,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "苅谷　純",
+          "shares": 26000,
+          "ratio": 3.02,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "野口興産株式会社",
+          "shares": 26000,
+          "ratio": 3.01,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "日本生命保険相互会社",
+          "shares": 25000,
+          "ratio": 2.94,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "オクテット３投資事業有限責任組合",
+          "shares": 23000,
+          "ratio": 2.64,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "勝又　健",
+          "shares": 20000,
+          "ratio": 2.38,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "株式会社苅谷",
+          "shares": 19000,
+          "ratio": 2.27,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 26.14,
+          "employee": 8.23,
+          "individual": 5.4,
+          "financial": 2.94,
+          "other": 2.64
+        },
+        "individual_total": 5.4,
+        "top10_total": 45.35
+      }
+    }
+  ]
+}

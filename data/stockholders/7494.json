@@ -1,0 +1,218 @@
+{
+  "secCode": "7494",
+  "issuerName": "株式会社コナカ",
+  "updated_at": "2026/12/22 02:37 JST",
+  "latestDate": "2026-12-21",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "湖中　謙介",
+      "shares": 2219000,
+      "ratio": 6.57,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "コナカ従業員持株会",
+      "shares": 1888000,
+      "ratio": 5.59,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "寺田　和正",
+      "shares": 1712000,
+      "ratio": 5.07,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "湖中　博達",
+      "shares": 1542000,
+      "ratio": 4.57,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "甲陽ハウジング㈲",
+      "shares": 798000,
+      "ratio": 2.36,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "SHOWA GROUP㈱",
+      "shares": 783000,
+      "ratio": 2.32,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "㈱三井住友銀行",
+      "shares": 754000,
+      "ratio": 2.23,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "湖中　雄介",
+      "shares": 695000,
+      "ratio": 2.06,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "湖中　龍介",
+      "shares": 685000,
+      "ratio": 2.03,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "㈱オービック",
+      "shares": 561000,
+      "ratio": 1.66,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 24.32,
+      "employee": 5.59,
+      "other": 2.32,
+      "financial": 2.23
+    },
+    "individual_total": 24.32,
+    "top10_total": 34.46
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-21",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第53期(2025/10/01－2026/09/30)",
+      "docID": "S100ZP9B",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "湖中　謙介",
+          "shares": 2219000,
+          "ratio": 6.57,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "コナカ従業員持株会",
+          "shares": 1888000,
+          "ratio": 5.59,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "寺田　和正",
+          "shares": 1712000,
+          "ratio": 5.07,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "湖中　博達",
+          "shares": 1542000,
+          "ratio": 4.57,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "甲陽ハウジング㈲",
+          "shares": 798000,
+          "ratio": 2.36,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "SHOWA GROUP㈱",
+          "shares": 783000,
+          "ratio": 2.32,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "㈱三井住友銀行",
+          "shares": 754000,
+          "ratio": 2.23,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "湖中　雄介",
+          "shares": 695000,
+          "ratio": 2.06,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "湖中　龍介",
+          "shares": 685000,
+          "ratio": 2.03,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "㈱オービック",
+          "shares": 561000,
+          "ratio": 1.66,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 24.32,
+          "employee": 5.59,
+          "other": 2.32,
+          "financial": 2.23
+        },
+        "individual_total": 24.32,
+        "top10_total": 34.46
+      }
+    }
+  ]
+}
