@@ -1,0 +1,218 @@
+{
+  "secCode": "4196",
+  "issuerName": "株式会社ネオマーケティング",
+  "updated_at": "2026/12/26 17:21 JST",
+  "latestDate": "2026-12-23",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社エムスリードリームインベスター",
+      "shares": 658000,
+      "ratio": 26.5,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "橋本光伸",
+      "shares": 490930,
+      "ratio": 19.8,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "株式会社TRMブラザーズ",
+      "shares": 251800,
+      "ratio": 10.1,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "村上直",
+      "shares": 82100,
+      "ratio": 3.3,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "株式会社エイジェック",
+      "shares": 77400,
+      "ratio": 3.1,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "荒池和史",
+      "shares": 42770,
+      "ratio": 1.7,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "株式会社SBI証券",
+      "shares": 41454,
+      "ratio": 1.6,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "塚本勲",
+      "shares": 41000,
+      "ratio": 1.6,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "原島茂雄",
+      "shares": 30900,
+      "ratio": 1.2,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "ネオマーケティング従業員持株会",
+      "shares": 22300,
+      "ratio": 0.9,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 39.7,
+      "individual": 27.6,
+      "securities": 1.6,
+      "employee": 0.9
+    },
+    "individual_total": 27.6,
+    "top10_total": 69.8
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-23",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第27期(2025/10/01－2026/09/30)",
+      "docID": "S100ZQ13",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社エムスリードリームインベスター",
+          "shares": 658000,
+          "ratio": 26.5,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "橋本光伸",
+          "shares": 490930,
+          "ratio": 19.8,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "株式会社TRMブラザーズ",
+          "shares": 251800,
+          "ratio": 10.1,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "村上直",
+          "shares": 82100,
+          "ratio": 3.3,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "株式会社エイジェック",
+          "shares": 77400,
+          "ratio": 3.1,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "荒池和史",
+          "shares": 42770,
+          "ratio": 1.7,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "株式会社SBI証券",
+          "shares": 41454,
+          "ratio": 1.6,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "塚本勲",
+          "shares": 41000,
+          "ratio": 1.6,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "原島茂雄",
+          "shares": 30900,
+          "ratio": 1.2,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "ネオマーケティング従業員持株会",
+          "shares": 22300,
+          "ratio": 0.9,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 39.7,
+          "individual": 27.6,
+          "securities": 1.6,
+          "employee": 0.9
+        },
+        "individual_total": 27.6,
+        "top10_total": 69.8
+      }
+    }
+  ]
+}

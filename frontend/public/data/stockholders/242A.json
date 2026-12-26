@@ -1,0 +1,214 @@
+{
+  "secCode": "242A",
+  "issuerName": "株式会社リプライオリティ",
+  "updated_at": "2026/12/26 17:19 JST",
+  "latestDate": "2026-12-25",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社Ｌｉｂｅｒｔｙｈｉｌｌ",
+      "shares": 1160000,
+      "ratio": 52.05,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "中山　伸之",
+      "shares": 506000,
+      "ratio": 22.7,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "藤田　晋",
+      "shares": 58000,
+      "ratio": 2.6,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "乾　峻輔",
+      "shares": 37600,
+      "ratio": 1.68,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "牧野　史朗",
+      "shares": 24200,
+      "ratio": 1.08,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "颯波　隆友",
+      "shares": 16800,
+      "ratio": 0.75,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "佐々木　健次",
+      "shares": 13100,
+      "ratio": 0.58,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "春日井　修",
+      "shares": 10800,
+      "ratio": 0.48,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "田中　幸夫",
+      "shares": 10000,
+      "ratio": 0.44,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "宇都木　信行",
+      "shares": 9900,
+      "ratio": 0.44,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 52.05,
+      "individual": 30.75
+    },
+    "individual_total": 30.75,
+    "top10_total": 82.8
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-25",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第29期(2025/10/01－2026/09/30)",
+      "docID": "S100ZPZI",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社Ｌｉｂｅｒｔｙｈｉｌｌ",
+          "shares": 1160000,
+          "ratio": 52.05,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "中山　伸之",
+          "shares": 506000,
+          "ratio": 22.7,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "藤田　晋",
+          "shares": 58000,
+          "ratio": 2.6,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "乾　峻輔",
+          "shares": 37600,
+          "ratio": 1.68,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "牧野　史朗",
+          "shares": 24200,
+          "ratio": 1.08,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "颯波　隆友",
+          "shares": 16800,
+          "ratio": 0.75,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "佐々木　健次",
+          "shares": 13100,
+          "ratio": 0.58,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "春日井　修",
+          "shares": 10800,
+          "ratio": 0.48,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "田中　幸夫",
+          "shares": 10000,
+          "ratio": 0.44,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "宇都木　信行",
+          "shares": 9900,
+          "ratio": 0.44,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 52.05,
+          "individual": 30.75
+        },
+        "individual_total": 30.75,
+        "top10_total": 82.8
+      }
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "secCode": "5921",
+  "issuerName": "川岸工業株式会社",
+  "updated_at": "2026/12/26 17:22 JST",
+  "latestDate": "2026-12-22",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "伊藤忠丸紅住商テクノスチール株式会社",
+      "shares": 500000,
+      "ratio": 18.17,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "エムエム建材株式会社",
+      "shares": 500000,
+      "ratio": 18.17,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "川岸興産株式会社",
+      "shares": 155000,
+      "ratio": 5.63,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "神鋼商事株式会社",
+      "shares": 141000,
+      "ratio": 5.15,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "内藤　征吾",
+      "shares": 89000,
+      "ratio": 3.27,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "川岸　隆一",
+      "shares": 82000,
+      "ratio": 2.99,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": true
+    },
+    {
+      "rank": 7,
+      "name": "株式会社飯田運送",
+      "shares": 70000,
+      "ratio": 2.54,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "株式会社りそな銀行",
+      "shares": 62000,
+      "ratio": 2.25,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "INTERACTIVE BROKERS LLC　　（常任代理人　インタラクティブ・ブローカーズ証券株式会社）",
+      "shares": 58000,
+      "ratio": 2.13,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "上田八木短資株式会社",
+      "shares": 58000,
+      "ratio": 2.11,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 51.77,
+      "individual": 6.26,
+      "financial": 2.25,
+      "securities": 2.13
+    },
+    "individual_total": 6.26,
+    "top10_total": 62.41
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-22",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第80期(2025/10/01－2026/09/30)",
+      "docID": "S100ZOX8",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "伊藤忠丸紅住商テクノスチール株式会社",
+          "shares": 500000,
+          "ratio": 18.17,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "エムエム建材株式会社",
+          "shares": 500000,
+          "ratio": 18.17,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "川岸興産株式会社",
+          "shares": 155000,
+          "ratio": 5.63,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "神鋼商事株式会社",
+          "shares": 141000,
+          "ratio": 5.15,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "内藤　征吾",
+          "shares": 89000,
+          "ratio": 3.27,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "川岸　隆一",
+          "shares": 82000,
+          "ratio": 2.99,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": true
+        },
+        {
+          "rank": 7,
+          "name": "株式会社飯田運送",
+          "shares": 70000,
+          "ratio": 2.54,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "株式会社りそな銀行",
+          "shares": 62000,
+          "ratio": 2.25,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "INTERACTIVE BROKERS LLC　　（常任代理人　インタラクティブ・ブローカーズ証券株式会社）",
+          "shares": 58000,
+          "ratio": 2.13,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "上田八木短資株式会社",
+          "shares": 58000,
+          "ratio": 2.11,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 51.77,
+          "individual": 6.26,
+          "financial": 2.25,
+          "securities": 2.13
+        },
+        "individual_total": 6.26,
+        "top10_total": 62.41
+      }
+    }
+  ]
+}

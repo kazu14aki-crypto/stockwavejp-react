@@ -1,0 +1,224 @@
+{
+  "secCode": "2120",
+  "issuerName": "株式会社ＬＩＦＵＬＬ",
+  "updated_at": "2026/12/26 17:22 JST",
+  "latestDate": "2026-12-22",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "井上 高志",
+      "shares": 42576682,
+      "ratio": 33.17,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "楽天グループ株式会社",
+      "shares": 23797100,
+      "ratio": 18.54,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "INTERACTIVE BROKERS LLC（常任代理人 インタラクティブ・ブローカーズ証券株式会社)",
+      "shares": 8669220,
+      "ratio": 6.75,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+      "shares": 3917200,
+      "ratio": 3.05,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "CACEIS BK ES DCV CLIENTS（常任代理人 香港上海銀行）",
+      "shares": 2049940,
+      "ratio": 1.6,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "株式会社日本カストディ銀行（信託口）",
+      "shares": 1857400,
+      "ratio": 1.45,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "THE BANK OF NEW YORK MELLON 140044（常任代理人 株式会社みずほ銀行）",
+      "shares": 1652403,
+      "ratio": 1.29,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "伊東 祐司",
+      "shares": 1602563,
+      "ratio": 1.25,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "LIFULL従業員持株会",
+      "shares": 1401359,
+      "ratio": 1.09,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "JPモルガン証券株式会社",
+      "shares": 946093,
+      "ratio": 0.74,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 34.42,
+      "corporate": 18.54,
+      "securities": 7.49,
+      "trust": 4.5,
+      "financial": 1.6,
+      "foreign": 1.29,
+      "employee": 1.09
+    },
+    "individual_total": 34.42,
+    "top10_total": 68.93
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-22",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第32期(2025/10/01－2026/09/30)",
+      "docID": "S100ZPUB",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "井上 高志",
+          "shares": 42576682,
+          "ratio": 33.17,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "楽天グループ株式会社",
+          "shares": 23797100,
+          "ratio": 18.54,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "INTERACTIVE BROKERS LLC（常任代理人 インタラクティブ・ブローカーズ証券株式会社)",
+          "shares": 8669220,
+          "ratio": 6.75,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+          "shares": 3917200,
+          "ratio": 3.05,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "CACEIS BK ES DCV CLIENTS（常任代理人 香港上海銀行）",
+          "shares": 2049940,
+          "ratio": 1.6,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "株式会社日本カストディ銀行（信託口）",
+          "shares": 1857400,
+          "ratio": 1.45,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "THE BANK OF NEW YORK MELLON 140044（常任代理人 株式会社みずほ銀行）",
+          "shares": 1652403,
+          "ratio": 1.29,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "伊東 祐司",
+          "shares": 1602563,
+          "ratio": 1.25,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "LIFULL従業員持株会",
+          "shares": 1401359,
+          "ratio": 1.09,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "JPモルガン証券株式会社",
+          "shares": 946093,
+          "ratio": 0.74,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 34.42,
+          "corporate": 18.54,
+          "securities": 7.49,
+          "trust": 4.5,
+          "financial": 1.6,
+          "foreign": 1.29,
+          "employee": 1.09
+        },
+        "individual_total": 34.42,
+        "top10_total": 68.93
+      }
+    }
+  ]
+}

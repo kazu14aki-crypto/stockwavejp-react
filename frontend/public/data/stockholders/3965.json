@@ -1,0 +1,216 @@
+{
+  "secCode": "3965",
+  "issuerName": "株式会社キャピタル・アセット・プランニング",
+  "updated_at": "2026/12/26 17:22 JST",
+  "latestDate": "2026-12-22",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "合同会社フィンテックマネジメント",
+      "shares": 880600,
+      "ratio": 15.29,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "特定有価証券信託受託者株式会社ＳＭＢＣ信託銀行 (注）１",
+      "shares": 681600,
+      "ratio": 11.84,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "北山　雅一",
+      "shares": 531180,
+      "ratio": 9.23,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "ソニー生命保険株式会社",
+      "shares": 172000,
+      "ratio": 2.99,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "キヤノンマーケティングジャパン株式会社",
+      "shares": 170000,
+      "ratio": 2.95,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "里見　努",
+      "shares": 105961,
+      "ratio": 1.84,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "馬野　功二",
+      "shares": 93200,
+      "ratio": 1.62,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "上田八木短資株式会社",
+      "shares": 88700,
+      "ratio": 1.54,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "洪　　竣",
+      "shares": 82100,
+      "ratio": 1.43,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "北山　智子",
+      "shares": 80000,
+      "ratio": 1.39,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 19.78,
+      "financial": 14.83,
+      "individual": 15.51
+    },
+    "individual_total": 15.51,
+    "top10_total": 50.12
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-22",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第38期(2025/10/01－2026/09/30)",
+      "docID": "S100ZPSY",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "合同会社フィンテックマネジメント",
+          "shares": 880600,
+          "ratio": 15.29,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "特定有価証券信託受託者株式会社ＳＭＢＣ信託銀行 (注）１",
+          "shares": 681600,
+          "ratio": 11.84,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "北山　雅一",
+          "shares": 531180,
+          "ratio": 9.23,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "ソニー生命保険株式会社",
+          "shares": 172000,
+          "ratio": 2.99,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "キヤノンマーケティングジャパン株式会社",
+          "shares": 170000,
+          "ratio": 2.95,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "里見　努",
+          "shares": 105961,
+          "ratio": 1.84,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "馬野　功二",
+          "shares": 93200,
+          "ratio": 1.62,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "上田八木短資株式会社",
+          "shares": 88700,
+          "ratio": 1.54,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "洪　　竣",
+          "shares": 82100,
+          "ratio": 1.43,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "北山　智子",
+          "shares": 80000,
+          "ratio": 1.39,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 19.78,
+          "financial": 14.83,
+          "individual": 15.51
+        },
+        "individual_total": 15.51,
+        "top10_total": 50.12
+      }
+    }
+  ]
+}

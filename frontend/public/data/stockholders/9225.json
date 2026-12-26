@@ -1,0 +1,218 @@
+{
+  "secCode": "9225",
+  "issuerName": "ブリッジコンサルティンググループ株式会社",
+  "updated_at": "2026/12/26 17:21 JST",
+  "latestDate": "2026-12-23",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "宮崎　良一",
+      "shares": 524000,
+      "ratio": 25.21,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "GOOD ONE PARTNERS合同会社",
+      "shares": 399600,
+      "ratio": 19.23,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "ＷＭグロース４号投資事業有限責任組合",
+      "shares": 192700,
+      "ratio": 9.27,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "株式会社プロネクサス",
+      "shares": 172500,
+      "ratio": 8.3,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "辻・本郷ビジネスコンサルティング１号有限責任事業組合",
+      "shares": 100000,
+      "ratio": 4.81,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "光通信KK投資事業有限責任組合",
+      "shares": 74600,
+      "ratio": 3.59,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "パーソルテンプスタッフ株式会社",
+      "shares": 69600,
+      "ratio": 3.35,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "株式会社SBI証券",
+      "shares": 39000,
+      "ratio": 1.88,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "森川　和宏",
+      "shares": 35860,
+      "ratio": 1.73,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "田中　智行",
+      "shares": 34200,
+      "ratio": 1.65,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 28.59,
+      "corporate": 30.88,
+      "other": 17.67,
+      "securities": 1.88
+    },
+    "individual_total": 28.59,
+    "top10_total": 79.02
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-23",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第15期(2025/10/01－2026/09/30)",
+      "docID": "S100ZQ48",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "宮崎　良一",
+          "shares": 524000,
+          "ratio": 25.21,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "GOOD ONE PARTNERS合同会社",
+          "shares": 399600,
+          "ratio": 19.23,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "ＷＭグロース４号投資事業有限責任組合",
+          "shares": 192700,
+          "ratio": 9.27,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "株式会社プロネクサス",
+          "shares": 172500,
+          "ratio": 8.3,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "辻・本郷ビジネスコンサルティング１号有限責任事業組合",
+          "shares": 100000,
+          "ratio": 4.81,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "光通信KK投資事業有限責任組合",
+          "shares": 74600,
+          "ratio": 3.59,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "パーソルテンプスタッフ株式会社",
+          "shares": 69600,
+          "ratio": 3.35,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "株式会社SBI証券",
+          "shares": 39000,
+          "ratio": 1.88,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "森川　和宏",
+          "shares": 35860,
+          "ratio": 1.73,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "田中　智行",
+          "shares": 34200,
+          "ratio": 1.65,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 28.59,
+          "corporate": 30.88,
+          "other": 17.67,
+          "securities": 1.88
+        },
+        "individual_total": 28.59,
+        "top10_total": 79.02
+      }
+    }
+  ]
+}

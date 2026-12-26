@@ -1,0 +1,216 @@
+{
+  "secCode": "7356",
+  "issuerName": "Ｒｅｔｔｙ株式会社",
+  "updated_at": "2026/12/26 17:22 JST",
+  "latestDate": "2026-12-22",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "武田 和也",
+      "shares": 3360000,
+      "ratio": 22.48,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "平尾 丈",
+      "shares": 2839000,
+      "ratio": 18.99,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "YJ２号投資事業組合",
+      "shares": 1588000,
+      "ratio": 10.62,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "山田 典明",
+      "shares": 621000,
+      "ratio": 4.16,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "LINEヤフー株式会社",
+      "shares": 402000,
+      "ratio": 2.69,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "長束 鉄也",
+      "shares": 360000,
+      "ratio": 2.41,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "楽天証券株式会社",
+      "shares": 302000,
+      "ratio": 2.02,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "林 正栄",
+      "shares": 231000,
+      "ratio": 1.55,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "JPモルガン証券株式会社",
+      "shares": 223000,
+      "ratio": 1.49,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "株式会社じげん",
+      "shares": 222000,
+      "ratio": 1.49,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 60.21,
+      "corporate": 4.18,
+      "securities": 3.51
+    },
+    "individual_total": 60.21,
+    "top10_total": 67.9
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-22",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第16期(2025/10/01－2026/09/30)",
+      "docID": "S100ZPW9",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "武田 和也",
+          "shares": 3360000,
+          "ratio": 22.48,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "平尾 丈",
+          "shares": 2839000,
+          "ratio": 18.99,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "YJ２号投資事業組合",
+          "shares": 1588000,
+          "ratio": 10.62,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "山田 典明",
+          "shares": 621000,
+          "ratio": 4.16,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "LINEヤフー株式会社",
+          "shares": 402000,
+          "ratio": 2.69,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "長束 鉄也",
+          "shares": 360000,
+          "ratio": 2.41,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "楽天証券株式会社",
+          "shares": 302000,
+          "ratio": 2.02,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "林 正栄",
+          "shares": 231000,
+          "ratio": 1.55,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "JPモルガン証券株式会社",
+          "shares": 223000,
+          "ratio": 1.49,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "株式会社じげん",
+          "shares": 222000,
+          "ratio": 1.49,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 60.21,
+          "corporate": 4.18,
+          "securities": 3.51
+        },
+        "individual_total": 60.21,
+        "top10_total": 67.9
+      }
+    }
+  ]
+}

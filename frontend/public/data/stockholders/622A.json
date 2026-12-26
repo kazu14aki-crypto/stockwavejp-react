@@ -1,0 +1,218 @@
+{
+  "secCode": "622A",
+  "issuerName": "株式会社テクノクラフト",
+  "updated_at": "2026/12/26 17:20 JST",
+  "latestDate": "2026-12-24",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "Ｐ＆Ｃ株式会社",
+      "shares": 1402700,
+      "ratio": 29.93,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "ヤマモトアセット株式会社",
+      "shares": 213000,
+      "ratio": 4.54,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "ＳＭＢＣ日興証券株式会社",
+      "shares": 189800,
+      "ratio": 4.05,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "ナミックス株式会社",
+      "shares": 170500,
+      "ratio": 3.63,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "ＣＲＮ ＰＴＥ． ＬＴＤ．",
+      "shares": 127800,
+      "ratio": 2.72,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "株式会社遠藤製作所",
+      "shares": 85500,
+      "ratio": 1.82,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "ウェルネット株式会社",
+      "shares": 85200,
+      "ratio": 1.81,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "地方創生新潟２号投資事業有限責任組合",
+      "shares": 85200,
+      "ratio": 1.81,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "株式会社ＢＳＮメディアホールディングス",
+      "shares": 85200,
+      "ratio": 1.81,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "ＴＨＥ ＢＡＮＫ ＯＦ ＮＥＷ ＹＯＲＫ ＭＥＬＬＯＮ １４００４１（常任代理人 株式会社みずほ銀行決済営業部）",
+      "shares": 85100,
+      "ratio": 1.81,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 43.54,
+      "securities": 4.05,
+      "other": 4.53,
+      "financial": 1.81
+    },
+    "individual_total": 0,
+    "top10_total": 53.93
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-24",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第33期(2025/10/01－2026/09/30)",
+      "docID": "S100ZQHS",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "Ｐ＆Ｃ株式会社",
+          "shares": 1402700,
+          "ratio": 29.93,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "ヤマモトアセット株式会社",
+          "shares": 213000,
+          "ratio": 4.54,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "ＳＭＢＣ日興証券株式会社",
+          "shares": 189800,
+          "ratio": 4.05,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "ナミックス株式会社",
+          "shares": 170500,
+          "ratio": 3.63,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "ＣＲＮ ＰＴＥ． ＬＴＤ．",
+          "shares": 127800,
+          "ratio": 2.72,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "株式会社遠藤製作所",
+          "shares": 85500,
+          "ratio": 1.82,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "ウェルネット株式会社",
+          "shares": 85200,
+          "ratio": 1.81,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "地方創生新潟２号投資事業有限責任組合",
+          "shares": 85200,
+          "ratio": 1.81,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "株式会社ＢＳＮメディアホールディングス",
+          "shares": 85200,
+          "ratio": 1.81,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "ＴＨＥ ＢＡＮＫ ＯＦ ＮＥＷ ＹＯＲＫ ＭＥＬＬＯＮ １４００４１（常任代理人 株式会社みずほ銀行決済営業部）",
+          "shares": 85100,
+          "ratio": 1.81,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 43.54,
+          "securities": 4.05,
+          "other": 4.53,
+          "financial": 1.81
+        },
+        "individual_total": 0,
+        "top10_total": 53.93
+      }
+    }
+  ]
+}

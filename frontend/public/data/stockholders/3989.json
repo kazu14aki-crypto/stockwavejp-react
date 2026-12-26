@@ -1,0 +1,222 @@
+{
+  "secCode": "3989",
+  "issuerName": "シェアリングテクノロジー株式会社",
+  "updated_at": "2026/12/26 17:22 JST",
+  "latestDate": "2026-12-22",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "AVI JAPAN OPPORTUNITY TRUST PLC(常任代理人 株式会社みずほ銀行決済営業部)",
+      "shares": 6191900,
+      "ratio": 25.87,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "東海東京証券株式会社",
+      "shares": 1767200,
+      "ratio": 7.38,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "BNY GCM CLIENT ACCOUNT JPRD AC ISG(FE-AC)(常任代理人 株式会社三菱UFJ銀行)",
+      "shares": 1751629,
+      "ratio": 7.31,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "和田 修治",
+      "shares": 1495500,
+      "ratio": 6.24,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "JP JPMSE LUX RE UBS AG LONDON BRANCH EQ CO(常任代理人 株式会社三菱UFJ銀行)",
+      "shares": 1215000,
+      "ratio": 5.07,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "NOMURA INTERNATIONAL PLC A/C JAPAN FLOW(常任代理人 野村證券株式会社)",
+      "shares": 1093983,
+      "ratio": 4.57,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "日本マスタートラスト信託銀行株式会社(信託口)",
+      "shares": 1063000,
+      "ratio": 4.44,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "SG/UCITS V/INV(常任代理人 香港上海銀行東京支店)",
+      "shares": 886800,
+      "ratio": 3.7,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "野村證券株式会社",
+      "shares": 690621,
+      "ratio": 2.88,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "THE BANK OF NEW YORK MELLON 140044(常任代理人 株式会社みずほ銀行決済営業部)",
+      "shares": 486400,
+      "ratio": 2.03,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "financial": 29.57,
+      "securities": 7.38,
+      "foreign": 18.98,
+      "individual": 6.24,
+      "trust": 4.44,
+      "corporate": 2.88
+    },
+    "individual_total": 6.24,
+    "top10_total": 69.49
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-22",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第20期(2025/10/01－2026/09/30)",
+      "docID": "S100ZOSU",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "AVI JAPAN OPPORTUNITY TRUST PLC(常任代理人 株式会社みずほ銀行決済営業部)",
+          "shares": 6191900,
+          "ratio": 25.87,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "東海東京証券株式会社",
+          "shares": 1767200,
+          "ratio": 7.38,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "BNY GCM CLIENT ACCOUNT JPRD AC ISG(FE-AC)(常任代理人 株式会社三菱UFJ銀行)",
+          "shares": 1751629,
+          "ratio": 7.31,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "和田 修治",
+          "shares": 1495500,
+          "ratio": 6.24,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "JP JPMSE LUX RE UBS AG LONDON BRANCH EQ CO(常任代理人 株式会社三菱UFJ銀行)",
+          "shares": 1215000,
+          "ratio": 5.07,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "NOMURA INTERNATIONAL PLC A/C JAPAN FLOW(常任代理人 野村證券株式会社)",
+          "shares": 1093983,
+          "ratio": 4.57,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "日本マスタートラスト信託銀行株式会社(信託口)",
+          "shares": 1063000,
+          "ratio": 4.44,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "SG/UCITS V/INV(常任代理人 香港上海銀行東京支店)",
+          "shares": 886800,
+          "ratio": 3.7,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "野村證券株式会社",
+          "shares": 690621,
+          "ratio": 2.88,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "THE BANK OF NEW YORK MELLON 140044(常任代理人 株式会社みずほ銀行決済営業部)",
+          "shares": 486400,
+          "ratio": 2.03,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "financial": 29.57,
+          "securities": 7.38,
+          "foreign": 18.98,
+          "individual": 6.24,
+          "trust": 4.44,
+          "corporate": 2.88
+        },
+        "individual_total": 6.24,
+        "top10_total": 69.49
+      }
+    }
+  ]
+}

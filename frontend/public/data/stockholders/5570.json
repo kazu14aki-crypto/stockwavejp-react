@@ -1,0 +1,214 @@
+{
+  "secCode": "5570",
+  "issuerName": "株式会社ジェノバ",
+  "updated_at": "2026/12/26 17:22 JST",
+  "latestDate": "2026-12-22",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "南　安子",
+      "shares": 2613000,
+      "ratio": 19.61,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "南　尚子",
+      "shares": 2612000,
+      "ratio": 19.61,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "株式会社トプコン",
+      "shares": 1500000,
+      "ratio": 11.26,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "株式会社パスコ",
+      "shares": 875000,
+      "ratio": 6.57,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "戸上　敏",
+      "shares": 400000,
+      "ratio": 3.0,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "菅原　光一",
+      "shares": 293000,
+      "ratio": 2.2,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "小曽根　毅",
+      "shares": 203800,
+      "ratio": 1.53,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "中村　敏英",
+      "shares": 195000,
+      "ratio": 1.46,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "有限会社ゼンショウ",
+      "shares": 161000,
+      "ratio": 1.21,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "株式会社玖珂総業",
+      "shares": 150000,
+      "ratio": 1.13,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 47.41,
+      "corporate": 20.17
+    },
+    "individual_total": 47.41,
+    "top10_total": 67.58
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-22",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第26期(2025/10/01－2026/09/30)",
+      "docID": "S100ZPY7",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "南　安子",
+          "shares": 2613000,
+          "ratio": 19.61,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "南　尚子",
+          "shares": 2612000,
+          "ratio": 19.61,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "株式会社トプコン",
+          "shares": 1500000,
+          "ratio": 11.26,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "株式会社パスコ",
+          "shares": 875000,
+          "ratio": 6.57,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "戸上　敏",
+          "shares": 400000,
+          "ratio": 3.0,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "菅原　光一",
+          "shares": 293000,
+          "ratio": 2.2,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "小曽根　毅",
+          "shares": 203800,
+          "ratio": 1.53,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "中村　敏英",
+          "shares": 195000,
+          "ratio": 1.46,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "有限会社ゼンショウ",
+          "shares": 161000,
+          "ratio": 1.21,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "株式会社玖珂総業",
+          "shares": 150000,
+          "ratio": 1.13,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 47.41,
+          "corporate": 20.17
+        },
+        "individual_total": 47.41,
+        "top10_total": 67.58
+      }
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "secCode": "241A",
+  "issuerName": "株式会社ＲＯＸＸ",
+  "updated_at": "2026/12/26 17:23 JST",
+  "latestDate": "2026-12-22",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "中嶋　汰朗",
+      "shares": 1209827,
+      "ratio": 16.61,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "パーソルキャリア株式会社",
+      "shares": 440000,
+      "ratio": 6.04,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "山田　浩輝",
+      "shares": 355000,
+      "ratio": 4.87,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "株式会社日本カストディ銀行（信託口）",
+      "shares": 332200,
+      "ratio": 4.56,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "KxShareHW投資事業有限責任組合",
+      "shares": 310956,
+      "ratio": 4.27,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "株式会社カルティブ",
+      "shares": 282100,
+      "ratio": 3.87,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "株式会社SBI証券",
+      "shares": 209468,
+      "ratio": 2.88,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "株式会社サイバーエージェント",
+      "shares": 200000,
+      "ratio": 2.75,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "OneCapital1号投資事業有限責任組合",
+      "shares": 176611,
+      "ratio": 2.42,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "株式会社ウィルグループ",
+      "shares": 163220,
+      "ratio": 2.24,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 21.48,
+      "corporate": 14.9,
+      "trust": 4.56,
+      "other": 6.69,
+      "securities": 2.88
+    },
+    "individual_total": 21.48,
+    "top10_total": 50.51
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-22",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第13期(2025/10/01－2026/09/30)",
+      "docID": "S100ZPMJ",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "中嶋　汰朗",
+          "shares": 1209827,
+          "ratio": 16.61,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "パーソルキャリア株式会社",
+          "shares": 440000,
+          "ratio": 6.04,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "山田　浩輝",
+          "shares": 355000,
+          "ratio": 4.87,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "株式会社日本カストディ銀行（信託口）",
+          "shares": 332200,
+          "ratio": 4.56,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "KxShareHW投資事業有限責任組合",
+          "shares": 310956,
+          "ratio": 4.27,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "株式会社カルティブ",
+          "shares": 282100,
+          "ratio": 3.87,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "株式会社SBI証券",
+          "shares": 209468,
+          "ratio": 2.88,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "株式会社サイバーエージェント",
+          "shares": 200000,
+          "ratio": 2.75,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "OneCapital1号投資事業有限責任組合",
+          "shares": 176611,
+          "ratio": 2.42,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "株式会社ウィルグループ",
+          "shares": 163220,
+          "ratio": 2.24,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 21.48,
+          "corporate": 14.9,
+          "trust": 4.56,
+          "other": 6.69,
+          "securities": 2.88
+        },
+        "individual_total": 21.48,
+        "top10_total": 50.51
+      }
+    }
+  ]
+}

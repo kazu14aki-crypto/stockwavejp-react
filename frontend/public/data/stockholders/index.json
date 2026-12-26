@@ -1,7 +1,601 @@
 {
-  "updated_at": "2026/12/22",
-  "count": 2255,
+  "updated_at": "2026/12/26",
+  "count": 2329,
   "items": [
+    {
+      "secCode": "335A",
+      "issuerName": "株式会社ミライロ",
+      "latestDate": "2026-12-25",
+      "holderCount": 10,
+      "topHolder": "垣内　俊哉",
+      "topHolderCategory": "individual",
+      "individualTotal": 59.66
+    },
+    {
+      "secCode": "253A",
+      "issuerName": "株式会社ＥＴＳグループ",
+      "latestDate": "2026-12-25",
+      "holderCount": 10,
+      "topHolder": "アムス・インターナショナル株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 16.14
+    },
+    {
+      "secCode": "3691",
+      "issuerName": "株式会社デジタルプラス",
+      "latestDate": "2026-12-25",
+      "holderCount": 10,
+      "topHolder": "菊池　誠晃",
+      "topHolderCategory": "individual",
+      "individualTotal": 43.44
+    },
+    {
+      "secCode": "368A",
+      "issuerName": "株式会社北里",
+      "latestDate": "2026-12-25",
+      "holderCount": 10,
+      "topHolder": "北里商事株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 0
+    },
+    {
+      "secCode": "3726",
+      "issuerName": "株式会社フォーシーズＨＤ",
+      "latestDate": "2026-12-25",
+      "holderCount": 10,
+      "topHolder": "DENBA JAPAN株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 10.59
+    },
+    {
+      "secCode": "242A",
+      "issuerName": "株式会社リプライオリティ",
+      "latestDate": "2026-12-25",
+      "holderCount": 10,
+      "topHolder": "株式会社Ｌｉｂｅｒｔｙｈｉｌｌ",
+      "topHolderCategory": "corporate",
+      "individualTotal": 30.75
+    },
+    {
+      "secCode": "648A",
+      "issuerName": "株式会社ルクレ",
+      "latestDate": "2026-12-25",
+      "holderCount": 10,
+      "topHolder": "TAK株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 49.38
+    },
+    {
+      "secCode": "2652",
+      "issuerName": "株式会社まんだらけ",
+      "latestDate": "2026-12-25",
+      "holderCount": 10,
+      "topHolder": "古　川　益　蔵",
+      "topHolderCategory": "individual",
+      "individualTotal": 40.5
+    },
+    {
+      "secCode": "3920",
+      "issuerName": "アイビーシー株式会社",
+      "latestDate": "2026-12-25",
+      "holderCount": 10,
+      "topHolder": "加藤　裕之",
+      "topHolderCategory": "individual",
+      "individualTotal": 44.03
+    },
+    {
+      "secCode": "4445",
+      "issuerName": "リビン・テクノロジーズ株式会社",
+      "latestDate": "2026-12-25",
+      "holderCount": 10,
+      "topHolder": "川合商会株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 39.85
+    },
+    {
+      "secCode": "9259",
+      "issuerName": "株式会社タカヨシホールディングス",
+      "latestDate": "2026-12-25",
+      "holderCount": 10,
+      "topHolder": "株式会社スプリング",
+      "topHolderCategory": "corporate",
+      "individualTotal": 19.43
+    },
+    {
+      "secCode": "8798",
+      "issuerName": "株式会社アドバンスクリエイト",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "ライフネット生命保険株式会社",
+      "topHolderCategory": "financial",
+      "individualTotal": 3.63
+    },
+    {
+      "secCode": "656A",
+      "issuerName": "Ａｌｌｇａｎｉｚｅ　Ｈｏｌｄｉｎｇｓ株式会社",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "イ・チャンス",
+      "topHolderCategory": "individual",
+      "individualTotal": 40.21
+    },
+    {
+      "secCode": "6198",
+      "issuerName": "株式会社キャリア",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "川嶋　一郎",
+      "topHolderCategory": "individual",
+      "individualTotal": 52.66
+    },
+    {
+      "secCode": "7030",
+      "issuerName": "株式会社スプリックス",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "有限会社フラットストーン",
+      "topHolderCategory": "corporate",
+      "individualTotal": 20.22
+    },
+    {
+      "secCode": "3495",
+      "issuerName": "香陵住販株式会社",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "薄井　宗明",
+      "topHolderCategory": "individual",
+      "individualTotal": 40.03
+    },
+    {
+      "secCode": "3674",
+      "issuerName": "株式会社オークファン",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "武永　修一",
+      "topHolderCategory": "individual",
+      "individualTotal": 49.36
+    },
+    {
+      "secCode": "9342",
+      "issuerName": "株式会社スマサポ",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "株式会社CABO DA ROCA",
+      "topHolderCategory": "corporate",
+      "individualTotal": 24.25
+    },
+    {
+      "secCode": "9562",
+      "issuerName": "ビジネスコーチ株式会社",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "有限会社コーチ・エフ",
+      "topHolderCategory": "corporate",
+      "individualTotal": 14.99
+    },
+    {
+      "secCode": "7041",
+      "issuerName": "ＣＲＧホールディングス株式会社",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "井上　弘",
+      "topHolderCategory": "individual",
+      "individualTotal": 43.78
+    },
+    {
+      "secCode": "4765",
+      "issuerName": "ＳＢＩグローバルアセットマネジメント株式会社",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "ＳＢＩアセットマネジメントグループ\n株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 2.7
+    },
+    {
+      "secCode": "652A",
+      "issuerName": "トグルホールディングス株式会社",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "Funi㈱",
+      "topHolderCategory": "other",
+      "individualTotal": 39.57
+    },
+    {
+      "secCode": "3359",
+      "issuerName": "株式会社ｃｏｔｔａ",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "黒須　綾希子",
+      "topHolderCategory": "individual",
+      "individualTotal": 37.74
+    },
+    {
+      "secCode": "9470",
+      "issuerName": "株式会社学研ホールディングス",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "公益財団法人古岡奨学会",
+      "topHolderCategory": "foundation",
+      "individualTotal": 1.76
+    },
+    {
+      "secCode": "6087",
+      "issuerName": "株式会社アビスト",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "株式会社プロシード",
+      "topHolderCategory": "corporate",
+      "individualTotal": 10.13
+    },
+    {
+      "secCode": "264A",
+      "issuerName": "株式会社Ｓｃｈｏｏ",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "SAAFホールディングス株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 21.43
+    },
+    {
+      "secCode": "7066",
+      "issuerName": "株式会社ピアズ",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "株式会社３－ＳＨＩＮＥ",
+      "topHolderCategory": "corporate",
+      "individualTotal": 14.56
+    },
+    {
+      "secCode": "259A",
+      "issuerName": "株式会社ケイ・ウノ",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "有限会社秀吉",
+      "topHolderCategory": "corporate",
+      "individualTotal": 34.3
+    },
+    {
+      "secCode": "2485",
+      "issuerName": "株式会社ティア",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "株式会社夢現",
+      "topHolderCategory": "corporate",
+      "individualTotal": 6.62
+    },
+    {
+      "secCode": "4188",
+      "issuerName": "三菱ケミカルグループ株式会社",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "日本マスタートラスト信託銀行株式会社信託口",
+      "topHolderCategory": "trust",
+      "individualTotal": 0
+    },
+    {
+      "secCode": "6703",
+      "issuerName": "沖電気工業株式会社",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "日本マスタートラスト信託銀行株式会社（信託口）",
+      "topHolderCategory": "trust",
+      "individualTotal": 0
+    },
+    {
+      "secCode": "3672",
+      "issuerName": "株式会社オルトプラスホールディングス",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "ジーイエット株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 11.43
+    },
+    {
+      "secCode": "7076",
+      "issuerName": "名南Ｍ＆Ａ株式会社",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "株式会社名南経営ホールディングス\n（注）１",
+      "topHolderCategory": "corporate",
+      "individualTotal": 7.21
+    },
+    {
+      "secCode": "4393",
+      "issuerName": "株式会社バンク・オブ・イノベーション",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "樋口　智裕",
+      "topHolderCategory": "individual",
+      "individualTotal": 53.08
+    },
+    {
+      "secCode": "622A",
+      "issuerName": "株式会社テクノクラフト",
+      "latestDate": "2026-12-24",
+      "holderCount": 10,
+      "topHolder": "Ｐ＆Ｃ株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 0
+    },
+    {
+      "secCode": "4196",
+      "issuerName": "株式会社ネオマーケティング",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "株式会社エムスリードリームインベスター",
+      "topHolderCategory": "corporate",
+      "individualTotal": 27.6
+    },
+    {
+      "secCode": "9330",
+      "issuerName": "株式会社揚羽",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "湊　剛宏",
+      "topHolderCategory": "individual",
+      "individualTotal": 38.99
+    },
+    {
+      "secCode": "3624",
+      "issuerName": "アクセルマーク株式会社",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "株式会社コンヴァノ",
+      "topHolderCategory": "corporate",
+      "individualTotal": 4.35
+    },
+    {
+      "secCode": "6191",
+      "issuerName": "株式会社エアトリ",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "株式会社大石インターナショナル",
+      "topHolderCategory": "corporate",
+      "individualTotal": 1.7
+    },
+    {
+      "secCode": "4937",
+      "issuerName": "株式会社Ｗａｑｏｏ",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "SBCメディカルグループ株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 12.57
+    },
+    {
+      "secCode": "9564",
+      "issuerName": "株式会社ＦＣＥ",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "株式会社デュケレ",
+      "topHolderCategory": "corporate",
+      "individualTotal": 5.34
+    },
+    {
+      "secCode": "621A",
+      "issuerName": "株式会社オーディオストック",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "株式会社ウエストテイルズ",
+      "topHolderCategory": "corporate",
+      "individualTotal": 5.9
+    },
+    {
+      "secCode": "6094",
+      "issuerName": "株式会社フリークアウト・ホールディングス",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "DAIWA CM SINGAPORE LTD - NOMINEE MOTHERS OF INVENTION PTE LTD（常任代理人 大和証券株式会社）",
+      "topHolderCategory": "securities",
+      "individualTotal": 1.63
+    },
+    {
+      "secCode": "1438",
+      "issuerName": "株式会社岐阜造園",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "積水ハウス株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 27.27
+    },
+    {
+      "secCode": "9248",
+      "issuerName": "人・夢・技術グループ株式会社",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "人・夢・技術グループ社員持株会",
+      "topHolderCategory": "employee",
+      "individualTotal": 2.51
+    },
+    {
+      "secCode": "5533",
+      "issuerName": "株式会社エリッツホールディングス",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "槙野　常美",
+      "topHolderCategory": "individual",
+      "individualTotal": 55.6
+    },
+    {
+      "secCode": "9212",
+      "issuerName": "Ｇｒｅｅｎ　Ｅａｒｔｈ　Ｉｎｓｔｉｔｕｔｅ株式会社",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "株式会社SBI証券",
+      "topHolderCategory": "securities",
+      "individualTotal": 8.69
+    },
+    {
+      "secCode": "5444",
+      "issuerName": "大和工業株式会社",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "井上　浩行",
+      "topHolderCategory": "individual",
+      "individualTotal": 32.82
+    },
+    {
+      "secCode": "9225",
+      "issuerName": "ブリッジコンサルティンググループ株式会社",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "宮崎　良一",
+      "topHolderCategory": "individual",
+      "individualTotal": 28.59
+    },
+    {
+      "secCode": "9244",
+      "issuerName": "株式会社デジタリフト",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "百本　正博",
+      "topHolderCategory": "individual",
+      "individualTotal": 35.91
+    },
+    {
+      "secCode": "5843",
+      "issuerName": "ニッポンインシュア株式会社",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "豊島不動産株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 21.06
+    },
+    {
+      "secCode": "4055",
+      "issuerName": "ティアンドエスグループ株式会社",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "武川　義浩",
+      "topHolderCategory": "individual",
+      "individualTotal": 38.62
+    },
+    {
+      "secCode": "9941",
+      "issuerName": "太洋物産株式会社",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "木野　将徳",
+      "topHolderCategory": "individual",
+      "individualTotal": 18.0
+    },
+    {
+      "secCode": "3187",
+      "issuerName": "株式会社ミラタップ",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "山根　良太",
+      "topHolderCategory": "individual",
+      "individualTotal": 30.5
+    },
+    {
+      "secCode": "1446",
+      "issuerName": "株式会社キャンディル",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "株式会社サカイ引越センター",
+      "topHolderCategory": "corporate",
+      "individualTotal": 24.76
+    },
+    {
+      "secCode": "4427",
+      "issuerName": "株式会社ＥｄｕＬａｂ",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "株式会社ZE1",
+      "topHolderCategory": "corporate",
+      "individualTotal": 16.69
+    },
+    {
+      "secCode": "4071",
+      "issuerName": "株式会社プラスアルファ・コンサルティング",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "株式会社ラクス",
+      "topHolderCategory": "corporate",
+      "individualTotal": 22.79
+    },
+    {
+      "secCode": "680A",
+      "issuerName": "パイフォトニクス株式会社",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "株式会社ホロライト",
+      "topHolderCategory": "corporate",
+      "individualTotal": 15.4
+    },
+    {
+      "secCode": "4320",
+      "issuerName": "株式会社ＣＥホールディングス",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "ＳＫ－０３株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 15.29
+    },
+    {
+      "secCode": "9376",
+      "issuerName": "株式会社ユーラシア旅行社",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "井上　利男",
+      "topHolderCategory": "individual",
+      "individualTotal": 69.94
+    },
+    {
+      "secCode": "4424",
+      "issuerName": "株式会社Ａｍａｚｉａ",
+      "latestDate": "2026-12-23",
+      "holderCount": 10,
+      "topHolder": "佐久間　亮輔",
+      "topHolderCategory": "individual",
+      "individualTotal": 65.37
+    },
+    {
+      "secCode": "6080",
+      "issuerName": "Ｍ＆Ａキャピタルパートナーズ株式会社",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "中村  悟",
+      "topHolderCategory": "individual",
+      "individualTotal": 50.35
+    },
+    {
+      "secCode": "6466",
+      "issuerName": "株式会社ＴＶＥ",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "西華産業株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 0
+    },
+    {
+      "secCode": "7356",
+      "issuerName": "Ｒｅｔｔｙ株式会社",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "武田 和也",
+      "topHolderCategory": "individual",
+      "individualTotal": 60.21
+    },
+    {
+      "secCode": "9249",
+      "issuerName": "日本エコシステム株式会社",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "松福株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 10.12
+    },
+    {
+      "secCode": "710A",
+      "issuerName": "株式会社ＧＲＯＷＴＨ　ＶＥＲＳＥ",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "吉村英毅・ミダスＣ有限責任事業組合",
+      "topHolderCategory": "other",
+      "individualTotal": 5.0
+    },
     {
       "secCode": "7643",
       "issuerName": "株式会社ダイイチ",
@@ -30,6 +624,24 @@
       "individualTotal": 3.95
     },
     {
+      "secCode": "6563",
+      "issuerName": "株式会社みらいワークス",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "岡本　祥治",
+      "topHolderCategory": "individual",
+      "individualTotal": 62.09
+    },
+    {
+      "secCode": "5570",
+      "issuerName": "株式会社ジェノバ",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "南　安子",
+      "topHolderCategory": "individual",
+      "individualTotal": 47.41
+    },
+    {
       "secCode": "7072",
       "issuerName": "株式会社インティメート・マージャー",
       "latestDate": "2026-12-22",
@@ -37,6 +649,114 @@
       "topHolder": "株式会社フリークアウト・ホールディングス",
       "topHolderCategory": "corporate",
       "individualTotal": 14.75
+    },
+    {
+      "secCode": "4421",
+      "issuerName": "株式会社ディ・アイ・システム",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "株式会社ＮＡＭ",
+      "topHolderCategory": "corporate",
+      "individualTotal": 23.41
+    },
+    {
+      "secCode": "2120",
+      "issuerName": "株式会社ＬＩＦＵＬＬ",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "井上 高志",
+      "topHolderCategory": "individual",
+      "individualTotal": 34.42
+    },
+    {
+      "secCode": "4487",
+      "issuerName": "株式会社スペースマーケット",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "重松　大輔",
+      "topHolderCategory": "individual",
+      "individualTotal": 29.83
+    },
+    {
+      "secCode": "3687",
+      "issuerName": "株式会社フィックスターズ",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "三木　聡",
+      "topHolderCategory": "individual",
+      "individualTotal": 19.34
+    },
+    {
+      "secCode": "6233",
+      "issuerName": "ＫＬＡＳＳ株式会社",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "頃安　憲司",
+      "topHolderCategory": "individual",
+      "individualTotal": 45.66
+    },
+    {
+      "secCode": "241A",
+      "issuerName": "株式会社ＲＯＸＸ",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "中嶋　汰朗",
+      "topHolderCategory": "individual",
+      "individualTotal": 21.48
+    },
+    {
+      "secCode": "2370",
+      "issuerName": "株式会社メディネット",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "木村　佳司",
+      "topHolderCategory": "individual",
+      "individualTotal": 6.14
+    },
+    {
+      "secCode": "2961",
+      "issuerName": "日本調理機株式会社",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "日本調理機従業員持株会",
+      "topHolderCategory": "employee",
+      "individualTotal": 31.81
+    },
+    {
+      "secCode": "3989",
+      "issuerName": "シェアリングテクノロジー株式会社",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "AVI JAPAN OPPORTUNITY TRUST PLC(常任代理人 株式会社みずほ銀行決済営業部)",
+      "topHolderCategory": "financial",
+      "individualTotal": 6.24
+    },
+    {
+      "secCode": "3965",
+      "issuerName": "株式会社キャピタル・アセット・プランニング",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "合同会社フィンテックマネジメント",
+      "topHolderCategory": "corporate",
+      "individualTotal": 15.51
+    },
+    {
+      "secCode": "3992",
+      "issuerName": "株式会社ニーズウェル",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "株式会社オーディーシー",
+      "topHolderCategory": "corporate",
+      "individualTotal": 9.96
+    },
+    {
+      "secCode": "3900",
+      "issuerName": "株式会社クラウドワークス",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "吉田　浩一郎",
+      "topHolderCategory": "individual",
+      "individualTotal": 31.79
     },
     {
       "secCode": "231A",
@@ -66,6 +786,24 @@
       "individualTotal": 56.71
     },
     {
+      "secCode": "5921",
+      "issuerName": "川岸工業株式会社",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "伊藤忠丸紅住商テクノスチール株式会社",
+      "topHolderCategory": "corporate",
+      "individualTotal": 6.26
+    },
+    {
+      "secCode": "6046",
+      "issuerName": "株式会社リンクバル",
+      "latestDate": "2026-12-22",
+      "holderCount": 10,
+      "topHolder": "株式会社Ｋａｚｙ",
+      "topHolderCategory": "corporate",
+      "individualTotal": 28.67
+    },
+    {
       "secCode": "9554",
       "issuerName": "株式会社ＡＶｉＣ",
       "latestDate": "2026-12-22",
@@ -82,15 +820,6 @@
       "topHolder": "上野山 勝也",
       "topHolderCategory": "individual",
       "individualTotal": 38.99
-    },
-    {
-      "secCode": "6466",
-      "issuerName": "株式会社ＴＶＥ",
-      "latestDate": "2026-12-21",
-      "holderCount": 10,
-      "topHolder": "西華産業株式会社",
-      "topHolderCategory": "corporate",
-      "individualTotal": 0
     },
     {
       "secCode": "6143",
@@ -2377,15 +3106,6 @@
       "topHolder": "ゴールドマン・サックス・インターナショナル（常任代理人　ゴールドマン・サックス証券株式会社）",
       "topHolderCategory": "securities",
       "individualTotal": 0
-    },
-    {
-      "secCode": "9941",
-      "issuerName": "太洋物産株式会社",
-      "latestDate": "2026-11-11",
-      "holderCount": 10,
-      "topHolder": "ORCHID PLUS PTE.LTD.　　　　　　　　　　　　\n（常任代理人　福和　明子）",
-      "topHolderCategory": "corporate",
-      "individualTotal": 16.42
     },
     {
       "secCode": "9414",
@@ -5682,15 +6402,6 @@
       "individualTotal": 47.53
     },
     {
-      "secCode": "8798",
-      "issuerName": "株式会社アドバンスクリエイト",
-      "latestDate": "2026-08-14",
-      "holderCount": 10,
-      "topHolder": "ライフネット生命保険株式会社",
-      "topHolderCategory": "financial",
-      "individualTotal": 2.27
-    },
-    {
       "secCode": "7256",
       "issuerName": "河西工業株式会社",
       "latestDate": "2026-08-14",
@@ -6616,15 +7327,6 @@
       "topHolder": "津吹　憲男",
       "topHolderCategory": "individual",
       "individualTotal": 18.71
-    },
-    {
-      "secCode": "6233",
-      "issuerName": "ＫＬＡＳＳ株式会社",
-      "latestDate": "2026-07-07",
-      "holderCount": 10,
-      "topHolder": "頃安　憲司",
-      "topHolderCategory": "individual",
-      "individualTotal": 45.03
     },
     {
       "secCode": "6867",
@@ -10344,15 +11046,6 @@
       "individualTotal": 0
     },
     {
-      "secCode": "5444",
-      "issuerName": "大和工業株式会社",
-      "latestDate": "2026-06-25",
-      "holderCount": 10,
-      "topHolder": "井上　浩行",
-      "topHolderCategory": "individual",
-      "individualTotal": 32.82
-    },
-    {
       "secCode": "6495",
       "issuerName": "株式会社宮入バルブ製作所",
       "latestDate": "2026-06-25",
@@ -13870,15 +14563,6 @@
       "topHolder": "㈱東芝",
       "topHolderCategory": "individual",
       "individualTotal": 52.12
-    },
-    {
-      "secCode": "368A",
-      "issuerName": "株式会社北里コーポレーション",
-      "latestDate": "2026-06-24",
-      "holderCount": 10,
-      "topHolder": "北里商事株式会社",
-      "topHolderCategory": "corporate",
-      "individualTotal": 0
     },
     {
       "secCode": "6981",
@@ -20016,24 +20700,6 @@
       "holderCount": 10,
       "topHolder": "ナティクシス　エスエイ　アズ　トラスティー　フォー　フィデューシー　ニュートン　701910(常任代理人 株式会社みずほ銀行決済営業部) 　　　　　　(注)",
       "topHolderCategory": "financial",
-      "individualTotal": 0
-    },
-    {
-      "secCode": "4188",
-      "issuerName": "三菱ケミカルグループ株式会社",
-      "latestDate": "2026-06-22",
-      "holderCount": 10,
-      "topHolder": "日本マスタートラスト信託銀行株式会社信託口",
-      "topHolderCategory": "trust",
-      "individualTotal": 0
-    },
-    {
-      "secCode": "6703",
-      "issuerName": "沖電気工業株式会社",
-      "latestDate": "2026-06-22",
-      "holderCount": 10,
-      "topHolder": "日本マスタートラスト信託銀行株式会社（信託口）",
-      "topHolderCategory": "trust",
       "individualTotal": 0
     },
     {

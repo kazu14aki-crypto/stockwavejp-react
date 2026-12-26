@@ -1,0 +1,218 @@
+{
+  "secCode": "2961",
+  "issuerName": "日本調理機株式会社",
+  "updated_at": "2026/12/26 17:22 JST",
+  "latestDate": "2026-12-22",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "日本調理機従業員持株会",
+      "shares": 492796,
+      "ratio": 11.04,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "株式会社マルゼン",
+      "shares": 455600,
+      "ratio": 10.21,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "有限会社第一エア工業",
+      "shares": 400316,
+      "ratio": 8.97,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "田中　幸子",
+      "shares": 364328,
+      "ratio": 8.16,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "齋藤　徳子",
+      "shares": 357476,
+      "ratio": 8.01,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "齋藤　隆哉",
+      "shares": 323440,
+      "ratio": 7.24,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "田中　成和",
+      "shares": 149756,
+      "ratio": 3.35,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "佐藤　由美子",
+      "shares": 119600,
+      "ratio": 2.68,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "光通信ＫＫ投資事業有限責任組合",
+      "shares": 109100,
+      "ratio": 2.44,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "西山　智康",
+      "shares": 105752,
+      "ratio": 2.37,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "employee": 11.04,
+      "corporate": 19.18,
+      "individual": 31.81,
+      "other": 2.44
+    },
+    "individual_total": 31.81,
+    "top10_total": 64.47
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-22",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第88期(2025/10/01－2026/09/30)",
+      "docID": "S100ZP7B",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "日本調理機従業員持株会",
+          "shares": 492796,
+          "ratio": 11.04,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "株式会社マルゼン",
+          "shares": 455600,
+          "ratio": 10.21,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "有限会社第一エア工業",
+          "shares": 400316,
+          "ratio": 8.97,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "田中　幸子",
+          "shares": 364328,
+          "ratio": 8.16,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "齋藤　徳子",
+          "shares": 357476,
+          "ratio": 8.01,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "齋藤　隆哉",
+          "shares": 323440,
+          "ratio": 7.24,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "田中　成和",
+          "shares": 149756,
+          "ratio": 3.35,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "佐藤　由美子",
+          "shares": 119600,
+          "ratio": 2.68,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "光通信ＫＫ投資事業有限責任組合",
+          "shares": 109100,
+          "ratio": 2.44,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "西山　智康",
+          "shares": 105752,
+          "ratio": 2.37,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "employee": 11.04,
+          "corporate": 19.18,
+          "individual": 31.81,
+          "other": 2.44
+        },
+        "individual_total": 31.81,
+        "top10_total": 64.47
+      }
+    }
+  ]
+}
