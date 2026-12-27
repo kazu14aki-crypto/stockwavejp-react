@@ -1,0 +1,216 @@
+{
+  "secCode": "6563",
+  "issuerName": "株式会社みらいワークス",
+  "updated_at": "2026/12/26 17:22 JST",
+  "latestDate": "2026-12-22",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "岡本　祥治",
+      "shares": 2807700,
+      "ratio": 53.62,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "株式会社日本カストディ銀行（信託口）",
+      "shares": 118800,
+      "ratio": 2.26,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "楽天証券株式会社共有口",
+      "shares": 111700,
+      "ratio": 2.13,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "榊原　三郎",
+      "shares": 100000,
+      "ratio": 1.91,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "五味　大輔",
+      "shares": 97000,
+      "ratio": 1.85,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "久納　克宣",
+      "shares": 67400,
+      "ratio": 1.28,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "前田　信男",
+      "shares": 65100,
+      "ratio": 1.24,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "品川　広志",
+      "shares": 60000,
+      "ratio": 1.14,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "東原　弘樹",
+      "shares": 55000,
+      "ratio": 1.05,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "株式会社ＳＢＩ証券",
+      "shares": 54331,
+      "ratio": 1.03,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 62.09,
+      "trust": 2.26,
+      "securities": 3.16
+    },
+    "individual_total": 62.09,
+    "top10_total": 67.51
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-22",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第15期(2025/10/01－2026/09/30)",
+      "docID": "S100ZPT9",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "岡本　祥治",
+          "shares": 2807700,
+          "ratio": 53.62,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "株式会社日本カストディ銀行（信託口）",
+          "shares": 118800,
+          "ratio": 2.26,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "楽天証券株式会社共有口",
+          "shares": 111700,
+          "ratio": 2.13,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "榊原　三郎",
+          "shares": 100000,
+          "ratio": 1.91,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "五味　大輔",
+          "shares": 97000,
+          "ratio": 1.85,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "久納　克宣",
+          "shares": 67400,
+          "ratio": 1.28,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "前田　信男",
+          "shares": 65100,
+          "ratio": 1.24,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "品川　広志",
+          "shares": 60000,
+          "ratio": 1.14,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "東原　弘樹",
+          "shares": 55000,
+          "ratio": 1.05,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "株式会社ＳＢＩ証券",
+          "shares": 54331,
+          "ratio": 1.03,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 62.09,
+          "trust": 2.26,
+          "securities": 3.16
+        },
+        "individual_total": 62.09,
+        "top10_total": 67.51
+      }
+    }
+  ]
+}

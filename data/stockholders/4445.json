@@ -1,0 +1,216 @@
+{
+  "secCode": "4445",
+  "issuerName": "リビン・テクノロジーズ株式会社",
+  "updated_at": "2026/12/26 17:19 JST",
+  "latestDate": "2026-12-25",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "川合商会株式会社",
+      "shares": 1000000,
+      "ratio": 42.3,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "川合　大無",
+      "shares": 895400,
+      "ratio": 37.87,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "今　秀信",
+      "shares": 17200,
+      "ratio": 0.72,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "リビン・テクノロジーズ従業員持株会",
+      "shares": 8700,
+      "ratio": 0.36,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "山田　雄太",
+      "shares": 8000,
+      "ratio": 0.33,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "貞松　成",
+      "shares": 7000,
+      "ratio": 0.29,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "小櫻　耕一",
+      "shares": 6536,
+      "ratio": 0.27,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "social investment株式会社",
+      "shares": 6000,
+      "ratio": 0.25,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "白崎　豊",
+      "shares": 5200,
+      "ratio": 0.21,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "井上　光子",
+      "shares": 4000,
+      "ratio": 0.16,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 42.55,
+      "individual": 39.85,
+      "employee": 0.36
+    },
+    "individual_total": 39.85,
+    "top10_total": 82.76
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-25",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第23期(2025/10/01－2026/09/30)",
+      "docID": "S100ZQRU",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "川合商会株式会社",
+          "shares": 1000000,
+          "ratio": 42.3,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "川合　大無",
+          "shares": 895400,
+          "ratio": 37.87,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "今　秀信",
+          "shares": 17200,
+          "ratio": 0.72,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "リビン・テクノロジーズ従業員持株会",
+          "shares": 8700,
+          "ratio": 0.36,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "山田　雄太",
+          "shares": 8000,
+          "ratio": 0.33,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "貞松　成",
+          "shares": 7000,
+          "ratio": 0.29,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "小櫻　耕一",
+          "shares": 6536,
+          "ratio": 0.27,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "social investment株式会社",
+          "shares": 6000,
+          "ratio": 0.25,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "白崎　豊",
+          "shares": 5200,
+          "ratio": 0.21,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "井上　光子",
+          "shares": 4000,
+          "ratio": 0.16,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 42.55,
+          "individual": 39.85,
+          "employee": 0.36
+        },
+        "individual_total": 39.85,
+        "top10_total": 82.76
+      }
+    }
+  ]
+}

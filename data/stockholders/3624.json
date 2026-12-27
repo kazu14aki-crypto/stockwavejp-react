@@ -1,0 +1,218 @@
+{
+  "secCode": "3624",
+  "issuerName": "アクセルマーク株式会社",
+  "updated_at": "2026/12/26 17:21 JST",
+  "latestDate": "2026-12-23",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社コンヴァノ",
+      "shares": 45000000,
+      "ratio": 68.9,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "遠藤　英子",
+      "shares": 1064100,
+      "ratio": 1.63,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "楽天証券株式会社共有口",
+      "shares": 1042700,
+      "ratio": 1.6,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "新沼　吾史",
+      "shares": 555500,
+      "ratio": 0.85,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "水上　広志",
+      "shares": 280000,
+      "ratio": 0.43,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "後藤　みどり",
+      "shares": 250500,
+      "ratio": 0.38,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "NOMURA INTERNATIONAL PLC A/C JAPAN FLOW（常任代理人　野村證券株式会社）",
+      "shares": 248187,
+      "ratio": 0.38,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "黒木　紀光",
+      "shares": 242000,
+      "ratio": 0.37,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "熊谷　正昭",
+      "shares": 241000,
+      "ratio": 0.37,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "安本　匠",
+      "shares": 211900,
+      "ratio": 0.32,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 68.9,
+      "individual": 4.35,
+      "securities": 1.6,
+      "foreign": 0.38
+    },
+    "individual_total": 4.35,
+    "top10_total": 75.23
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-23",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第34期(2025/10/01－2026/09/30)",
+      "docID": "S100ZPYW",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社コンヴァノ",
+          "shares": 45000000,
+          "ratio": 68.9,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "遠藤　英子",
+          "shares": 1064100,
+          "ratio": 1.63,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "楽天証券株式会社共有口",
+          "shares": 1042700,
+          "ratio": 1.6,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "新沼　吾史",
+          "shares": 555500,
+          "ratio": 0.85,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "水上　広志",
+          "shares": 280000,
+          "ratio": 0.43,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "後藤　みどり",
+          "shares": 250500,
+          "ratio": 0.38,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "NOMURA INTERNATIONAL PLC A/C JAPAN FLOW（常任代理人　野村證券株式会社）",
+          "shares": 248187,
+          "ratio": 0.38,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "黒木　紀光",
+          "shares": 242000,
+          "ratio": 0.37,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "熊谷　正昭",
+          "shares": 241000,
+          "ratio": 0.37,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "安本　匠",
+          "shares": 211900,
+          "ratio": 0.32,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 68.9,
+          "individual": 4.35,
+          "securities": 1.6,
+          "foreign": 0.38
+        },
+        "individual_total": 4.35,
+        "top10_total": 75.23
+      }
+    }
+  ]
+}

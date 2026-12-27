@@ -1,0 +1,218 @@
+{
+  "secCode": "680A",
+  "issuerName": "パイフォトニクス株式会社",
+  "updated_at": "2026/12/26 17:21 JST",
+  "latestDate": "2026-12-23",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社ホロライト",
+      "shares": 1570000,
+      "ratio": 55.9,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "池田　貴裕",
+      "shares": 250000,
+      "ratio": 8.9,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "学校法人光産業創成大学院大学",
+      "shares": 250000,
+      "ratio": 8.9,
+      "category": "foundation",
+      "category_label": "財団・学校法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "株式会社フォウス",
+      "shares": 250000,
+      "ratio": 8.9,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "日本テクノロジーベンチャーパートナーズY１号投資事業組合",
+      "shares": 250000,
+      "ratio": 8.9,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "小池　隆",
+      "shares": 100000,
+      "ratio": 3.6,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "片岡　卓治",
+      "shares": 30000,
+      "ratio": 1.1,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "袴田　尚夫",
+      "shares": 30000,
+      "ratio": 1.1,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "長岡　賢一",
+      "shares": 20000,
+      "ratio": 0.7,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "豊田合成株式会社",
+      "shares": 20000,
+      "ratio": 0.7,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 65.5,
+      "individual": 15.4,
+      "foundation": 8.9,
+      "other": 8.9
+    },
+    "individual_total": 15.4,
+    "top10_total": 98.7
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-23",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第20期(2025/10/01－2026/09/30)",
+      "docID": "S100ZPY0",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社ホロライト",
+          "shares": 1570000,
+          "ratio": 55.9,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "池田　貴裕",
+          "shares": 250000,
+          "ratio": 8.9,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "学校法人光産業創成大学院大学",
+          "shares": 250000,
+          "ratio": 8.9,
+          "category": "foundation",
+          "category_label": "財団・学校法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "株式会社フォウス",
+          "shares": 250000,
+          "ratio": 8.9,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "日本テクノロジーベンチャーパートナーズY１号投資事業組合",
+          "shares": 250000,
+          "ratio": 8.9,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "小池　隆",
+          "shares": 100000,
+          "ratio": 3.6,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "片岡　卓治",
+          "shares": 30000,
+          "ratio": 1.1,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "袴田　尚夫",
+          "shares": 30000,
+          "ratio": 1.1,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "長岡　賢一",
+          "shares": 20000,
+          "ratio": 0.7,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "豊田合成株式会社",
+          "shares": 20000,
+          "ratio": 0.7,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 65.5,
+          "individual": 15.4,
+          "foundation": 8.9,
+          "other": 8.9
+        },
+        "individual_total": 15.4,
+        "top10_total": 98.7
+      }
+    }
+  ]
+}

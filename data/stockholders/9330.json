@@ -1,0 +1,216 @@
+{
+  "secCode": "9330",
+  "issuerName": "株式会社揚羽",
+  "updated_at": "2026/12/26 17:21 JST",
+  "latestDate": "2026-12-23",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "湊　剛宏",
+      "shares": 510000,
+      "ratio": 35.56,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "株式会社ポルト",
+      "shares": 300000,
+      "ratio": 20.92,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "ＡＩフュージョンキャピタルグループ株式会社",
+      "shares": 28100,
+      "ratio": 1.96,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "楽天証券株式会社共有口",
+      "shares": 14200,
+      "ratio": 0.99,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "関口　貴士",
+      "shares": 13800,
+      "ratio": 0.96,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "株式会社サイブリッジ",
+      "shares": 13400,
+      "ratio": 0.93,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "藤堂　修",
+      "shares": 11000,
+      "ratio": 0.77,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "隅田　哲晴",
+      "shares": 9000,
+      "ratio": 0.63,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "功刀　文宏",
+      "shares": 7900,
+      "ratio": 0.55,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "忽滑谷　勉",
+      "shares": 7400,
+      "ratio": 0.52,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 38.99,
+      "corporate": 23.81,
+      "securities": 0.99
+    },
+    "individual_total": 38.99,
+    "top10_total": 63.79
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-23",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第26期(2025/10/01－2026/09/30)",
+      "docID": "S100ZQ7A",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "湊　剛宏",
+          "shares": 510000,
+          "ratio": 35.56,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "株式会社ポルト",
+          "shares": 300000,
+          "ratio": 20.92,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "ＡＩフュージョンキャピタルグループ株式会社",
+          "shares": 28100,
+          "ratio": 1.96,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "楽天証券株式会社共有口",
+          "shares": 14200,
+          "ratio": 0.99,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "関口　貴士",
+          "shares": 13800,
+          "ratio": 0.96,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "株式会社サイブリッジ",
+          "shares": 13400,
+          "ratio": 0.93,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "藤堂　修",
+          "shares": 11000,
+          "ratio": 0.77,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "隅田　哲晴",
+          "shares": 9000,
+          "ratio": 0.63,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "功刀　文宏",
+          "shares": 7900,
+          "ratio": 0.55,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "忽滑谷　勉",
+          "shares": 7400,
+          "ratio": 0.52,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 38.99,
+          "corporate": 23.81,
+          "securities": 0.99
+        },
+        "individual_total": 38.99,
+        "top10_total": 63.79
+      }
+    }
+  ]
+}

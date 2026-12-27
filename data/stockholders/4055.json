@@ -1,0 +1,218 @@
+{
+  "secCode": "4055",
+  "issuerName": "ティアンドエスグループ株式会社",
+  "updated_at": "2026/12/26 17:21 JST",
+  "latestDate": "2026-12-23",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "武川　義浩",
+      "shares": 1860100,
+      "ratio": 24.87,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "日下　理",
+      "shares": 530000,
+      "ratio": 7.08,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "渡辺　照男",
+      "shares": 446400,
+      "ratio": 5.96,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "合同会社尚創",
+      "shares": 381700,
+      "ratio": 5.1,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "合同会社ＲＩＮＧＯ",
+      "shares": 190900,
+      "ratio": 2.55,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "合同会社ＴＹ＆Ｄ",
+      "shares": 190900,
+      "ratio": 2.55,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "ティアンドエスグループ従業員持株会",
+      "shares": 61200,
+      "ratio": 0.81,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "野村證券株式会社",
+      "shares": 58348,
+      "ratio": 0.78,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "矢ノ下　美樹",
+      "shares": 53400,
+      "ratio": 0.71,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "楽天証券株式会社共有口",
+      "shares": 52400,
+      "ratio": 0.7,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 38.62,
+      "corporate": 10.98,
+      "employee": 0.81,
+      "securities": 0.7
+    },
+    "individual_total": 38.62,
+    "top10_total": 51.11
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-23",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第11期(2025/10/01－2026/09/30)",
+      "docID": "S100ZPW3",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "武川　義浩",
+          "shares": 1860100,
+          "ratio": 24.87,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "日下　理",
+          "shares": 530000,
+          "ratio": 7.08,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "渡辺　照男",
+          "shares": 446400,
+          "ratio": 5.96,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "合同会社尚創",
+          "shares": 381700,
+          "ratio": 5.1,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "合同会社ＲＩＮＧＯ",
+          "shares": 190900,
+          "ratio": 2.55,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "合同会社ＴＹ＆Ｄ",
+          "shares": 190900,
+          "ratio": 2.55,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "ティアンドエスグループ従業員持株会",
+          "shares": 61200,
+          "ratio": 0.81,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "野村證券株式会社",
+          "shares": 58348,
+          "ratio": 0.78,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "矢ノ下　美樹",
+          "shares": 53400,
+          "ratio": 0.71,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "楽天証券株式会社共有口",
+          "shares": 52400,
+          "ratio": 0.7,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 38.62,
+          "corporate": 10.98,
+          "employee": 0.81,
+          "securities": 0.7
+        },
+        "individual_total": 38.62,
+        "top10_total": 51.11
+      }
+    }
+  ]
+}

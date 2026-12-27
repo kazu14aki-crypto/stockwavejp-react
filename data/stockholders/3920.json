@@ -1,0 +1,220 @@
+{
+  "secCode": "3920",
+  "issuerName": "アイビーシー株式会社",
+  "updated_at": "2026/12/26 17:19 JST",
+  "latestDate": "2026-12-25",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "加藤　裕之",
+      "shares": 2064200,
+      "ratio": 37.14,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "プラスフジ株式会社",
+      "shares": 500000,
+      "ratio": 9.0,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "光通信ＫＫ投資事業有限責任組合",
+      "shares": 364600,
+      "ratio": 6.56,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "ＵＨ　Ｐａｒｔｎｅｒｓ　２投資事業有限責任組合",
+      "shares": 298600,
+      "ratio": 5.37,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "石村　藤夫",
+      "shares": 130000,
+      "ratio": 2.34,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "ＢＮＹＭＳＡＮＶ　ＲＥ　ＢＮＹＭＳＡＮＶＤＵＢ　ＲＥ　ＡＯＮ　ＣＣＦ\n（常任代理人　株式会社三菱ＵＦＪ銀行）",
+      "shares": 122800,
+      "ratio": 2.21,
+      "category": "financial",
+      "category_label": "銀行・保険",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "槇田　重夫",
+      "shares": 91900,
+      "ratio": 1.65,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "ＭＳＩＰ　ＣＬＩＥＮＴ　ＳＥＣＵＲＩＴＩＥＳ\n（常任代理人　モルガン・スタンレーＭＵＦＧ証券株式会社）",
+      "shares": 82497,
+      "ratio": 1.48,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "瀬野　陽介",
+      "shares": 82102,
+      "ratio": 1.48,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "宇高　淳郎",
+      "shares": 79000,
+      "ratio": 1.42,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 44.03,
+      "corporate": 9.0,
+      "other": 11.93,
+      "financial": 2.21,
+      "securities": 1.48
+    },
+    "individual_total": 44.03,
+    "top10_total": 68.65
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-25",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第24期(2025/10/01－2026/09/30)",
+      "docID": "S100ZQH5",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "加藤　裕之",
+          "shares": 2064200,
+          "ratio": 37.14,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "プラスフジ株式会社",
+          "shares": 500000,
+          "ratio": 9.0,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "光通信ＫＫ投資事業有限責任組合",
+          "shares": 364600,
+          "ratio": 6.56,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "ＵＨ　Ｐａｒｔｎｅｒｓ　２投資事業有限責任組合",
+          "shares": 298600,
+          "ratio": 5.37,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "石村　藤夫",
+          "shares": 130000,
+          "ratio": 2.34,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "ＢＮＹＭＳＡＮＶ　ＲＥ　ＢＮＹＭＳＡＮＶＤＵＢ　ＲＥ　ＡＯＮ　ＣＣＦ\n（常任代理人　株式会社三菱ＵＦＪ銀行）",
+          "shares": 122800,
+          "ratio": 2.21,
+          "category": "financial",
+          "category_label": "銀行・保険",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "槇田　重夫",
+          "shares": 91900,
+          "ratio": 1.65,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "ＭＳＩＰ　ＣＬＩＥＮＴ　ＳＥＣＵＲＩＴＩＥＳ\n（常任代理人　モルガン・スタンレーＭＵＦＧ証券株式会社）",
+          "shares": 82497,
+          "ratio": 1.48,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "瀬野　陽介",
+          "shares": 82102,
+          "ratio": 1.48,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "宇高　淳郎",
+          "shares": 79000,
+          "ratio": 1.42,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 44.03,
+          "corporate": 9.0,
+          "other": 11.93,
+          "financial": 2.21,
+          "securities": 1.48
+        },
+        "individual_total": 44.03,
+        "top10_total": 68.65
+      }
+    }
+  ]
+}

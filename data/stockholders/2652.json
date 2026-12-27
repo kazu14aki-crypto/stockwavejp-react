@@ -1,0 +1,218 @@
+{
+  "secCode": "2652",
+  "issuerName": "株式会社まんだらけ",
+  "updated_at": "2026/12/26 17:19 JST",
+  "latestDate": "2026-12-25",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "古　川　益　蔵",
+      "shares": 10748000,
+      "ratio": 33.62,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "有限会社カイカイキキ",
+      "shares": 1138000,
+      "ratio": 3.56,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "西　田　貴　美",
+      "shares": 550000,
+      "ratio": 1.72,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "赤　岡　卓　哉",
+      "shares": 546000,
+      "ratio": 1.71,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+      "shares": 470000,
+      "ratio": 1.47,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "まんだらけ従業員持株会",
+      "shares": 446000,
+      "ratio": 1.4,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "古　川　北　斗",
+      "shares": 412000,
+      "ratio": 1.29,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "大　軒　紀　之",
+      "shares": 367000,
+      "ratio": 1.15,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "野村信託銀行株式会社（投信口）",
+      "shares": 346000,
+      "ratio": 1.08,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "古　川　せ　お　に",
+      "shares": 322000,
+      "ratio": 1.01,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "individual": 40.5,
+      "corporate": 3.56,
+      "trust": 2.55,
+      "employee": 1.4
+    },
+    "individual_total": 40.5,
+    "top10_total": 48.01
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-25",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第40期(2025/10/01－2026/09/30)",
+      "docID": "S100ZQV8",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "古　川　益　蔵",
+          "shares": 10748000,
+          "ratio": 33.62,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "有限会社カイカイキキ",
+          "shares": 1138000,
+          "ratio": 3.56,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "西　田　貴　美",
+          "shares": 550000,
+          "ratio": 1.72,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "赤　岡　卓　哉",
+          "shares": 546000,
+          "ratio": 1.71,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+          "shares": 470000,
+          "ratio": 1.47,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "まんだらけ従業員持株会",
+          "shares": 446000,
+          "ratio": 1.4,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "古　川　北　斗",
+          "shares": 412000,
+          "ratio": 1.29,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "大　軒　紀　之",
+          "shares": 367000,
+          "ratio": 1.15,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "野村信託銀行株式会社（投信口）",
+          "shares": 346000,
+          "ratio": 1.08,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "古　川　せ　お　に",
+          "shares": 322000,
+          "ratio": 1.01,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "individual": 40.5,
+          "corporate": 3.56,
+          "trust": 2.55,
+          "employee": 1.4
+        },
+        "individual_total": 40.5,
+        "top10_total": 48.01
+      }
+    }
+  ]
+}

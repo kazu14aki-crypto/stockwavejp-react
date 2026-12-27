@@ -1,0 +1,218 @@
+{
+  "secCode": "3672",
+  "issuerName": "株式会社オルトプラスホールディングス",
+  "updated_at": "2026/12/26 17:20 JST",
+  "latestDate": "2026-12-24",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "ジーイエット株式会社",
+      "shares": 21441000,
+      "ratio": 23.68,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "G Future Fund１号投資事業有限責任組合",
+      "shares": 8197000,
+      "ratio": 9.05,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "岡崎　太輔",
+      "shares": 8000000,
+      "ratio": 8.84,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "楽天証券株式会社共有口",
+      "shares": 3968000,
+      "ratio": 4.38,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "石井　武",
+      "shares": 1810000,
+      "ratio": 2.0,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "NHNテコラス株式会社",
+      "shares": 1111000,
+      "ratio": 1.23,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "GMOクリック証券株式会社",
+      "shares": 1057000,
+      "ratio": 1.17,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "株式会社SBI証券",
+      "shares": 594000,
+      "ratio": 0.66,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "三菱UFJeスマート証券株式会社",
+      "shares": 578000,
+      "ratio": 0.64,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "前田　喜美子",
+      "shares": 530000,
+      "ratio": 0.59,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 24.91,
+      "foreign": 9.05,
+      "individual": 11.43,
+      "securities": 6.85
+    },
+    "individual_total": 11.43,
+    "top10_total": 52.24
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-24",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第17期(2025/10/01－2026/09/30)",
+      "docID": "S100ZQ44",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "ジーイエット株式会社",
+          "shares": 21441000,
+          "ratio": 23.68,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "G Future Fund１号投資事業有限責任組合",
+          "shares": 8197000,
+          "ratio": 9.05,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "岡崎　太輔",
+          "shares": 8000000,
+          "ratio": 8.84,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "楽天証券株式会社共有口",
+          "shares": 3968000,
+          "ratio": 4.38,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "石井　武",
+          "shares": 1810000,
+          "ratio": 2.0,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "NHNテコラス株式会社",
+          "shares": 1111000,
+          "ratio": 1.23,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "GMOクリック証券株式会社",
+          "shares": 1057000,
+          "ratio": 1.17,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "株式会社SBI証券",
+          "shares": 594000,
+          "ratio": 0.66,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "三菱UFJeスマート証券株式会社",
+          "shares": 578000,
+          "ratio": 0.64,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "前田　喜美子",
+          "shares": 530000,
+          "ratio": 0.59,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 24.91,
+          "foreign": 9.05,
+          "individual": 11.43,
+          "securities": 6.85
+        },
+        "individual_total": 11.43,
+        "top10_total": 52.24
+      }
+    }
+  ]
+}

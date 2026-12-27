@@ -1,0 +1,218 @@
+{
+  "secCode": "7076",
+  "issuerName": "名南Ｍ＆Ａ株式会社",
+  "updated_at": "2026/12/26 17:20 JST",
+  "latestDate": "2026-12-24",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社名南経営ホールディングス\n（注）１",
+      "shares": 1686800,
+      "ratio": 53.57,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "水野　克也",
+      "shares": 78600,
+      "ratio": 2.5,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "鈴木　智博",
+      "shares": 40000,
+      "ratio": 1.27,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "加藤　丈博",
+      "shares": 32500,
+      "ratio": 1.03,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "名南Ｍ＆Ａ役員持株会",
+      "shares": 31500,
+      "ratio": 1.0,
+      "category": "employee",
+      "category_label": "従業員持株会",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "小西　美代子",
+      "shares": 30000,
+      "ratio": 0.95,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "池田　達彦",
+      "shares": 25600,
+      "ratio": 0.81,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "MSIP CLIENT SECURITIES\n（常任代理人 モルガン・スタンレーMUFG証券株式会社）",
+      "shares": 23000,
+      "ratio": 0.73,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "株式会社ＴＫＳ",
+      "shares": 21400,
+      "ratio": 0.68,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "野沢　有二",
+      "shares": 20600,
+      "ratio": 0.65,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 54.25,
+      "individual": 7.21,
+      "employee": 1.0,
+      "securities": 0.73
+    },
+    "individual_total": 7.21,
+    "top10_total": 63.19
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-24",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第12期(2025/10/01－2026/09/30)",
+      "docID": "S100ZQFL",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社名南経営ホールディングス\n（注）１",
+          "shares": 1686800,
+          "ratio": 53.57,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "水野　克也",
+          "shares": 78600,
+          "ratio": 2.5,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "鈴木　智博",
+          "shares": 40000,
+          "ratio": 1.27,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "加藤　丈博",
+          "shares": 32500,
+          "ratio": 1.03,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "名南Ｍ＆Ａ役員持株会",
+          "shares": 31500,
+          "ratio": 1.0,
+          "category": "employee",
+          "category_label": "従業員持株会",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "小西　美代子",
+          "shares": 30000,
+          "ratio": 0.95,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "池田　達彦",
+          "shares": 25600,
+          "ratio": 0.81,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "MSIP CLIENT SECURITIES\n（常任代理人 モルガン・スタンレーMUFG証券株式会社）",
+          "shares": 23000,
+          "ratio": 0.73,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "株式会社ＴＫＳ",
+          "shares": 21400,
+          "ratio": 0.68,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "野沢　有二",
+          "shares": 20600,
+          "ratio": 0.65,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 54.25,
+          "individual": 7.21,
+          "employee": 1.0,
+          "securities": 0.73
+        },
+        "individual_total": 7.21,
+        "top10_total": 63.19
+      }
+    }
+  ]
+}

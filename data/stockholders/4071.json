@@ -1,0 +1,218 @@
+{
+  "secCode": "4071",
+  "issuerName": "株式会社プラスアルファ・コンサルティング",
+  "updated_at": "2026/12/26 17:21 JST",
+  "latestDate": "2026-12-23",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "株式会社ラクス",
+      "shares": 9411000,
+      "ratio": 22.43,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "三室　克哉",
+      "shares": 5193000,
+      "ratio": 12.37,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "鈴村　賢治",
+      "shares": 4373000,
+      "ratio": 10.42,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+      "shares": 2813000,
+      "ratio": 6.7,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "合同会社アルファスタイル",
+      "shares": 2370000,
+      "ratio": 5.64,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "プラスエナジー合同会社",
+      "shares": 2250000,
+      "ratio": 5.36,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "株式会社マイナビ",
+      "shares": 1275000,
+      "ratio": 3.04,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "STATE STREET BANK AND TRUST COMPANY 505301\n（常任代理人　株式会社みずほ銀行決済営業部）",
+      "shares": 1214000,
+      "ratio": 2.89,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "STATE STREET BANK AND TRUST COMPANY 505025\n（常任代理人　株式会社みずほ銀行決済営業部）",
+      "shares": 831000,
+      "ratio": 1.98,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "GOLDMAN SACHS INTERNATIONAL\n（常任代理人　ゴールドマン・サックス証券株式会社）",
+      "shares": 554000,
+      "ratio": 1.32,
+      "category": "foreign",
+      "category_label": "外国機関投資家",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 36.47,
+      "individual": 22.79,
+      "trust": 6.7,
+      "foreign": 6.19
+    },
+    "individual_total": 22.79,
+    "top10_total": 72.15
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-23",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第20期(2025/10/01－2026/09/30)",
+      "docID": "S100ZPZ1",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "株式会社ラクス",
+          "shares": 9411000,
+          "ratio": 22.43,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "三室　克哉",
+          "shares": 5193000,
+          "ratio": 12.37,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "鈴村　賢治",
+          "shares": 4373000,
+          "ratio": 10.42,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "日本マスタートラスト信託銀行株式会社（信託口）",
+          "shares": 2813000,
+          "ratio": 6.7,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "合同会社アルファスタイル",
+          "shares": 2370000,
+          "ratio": 5.64,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "プラスエナジー合同会社",
+          "shares": 2250000,
+          "ratio": 5.36,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "株式会社マイナビ",
+          "shares": 1275000,
+          "ratio": 3.04,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "STATE STREET BANK AND TRUST COMPANY 505301\n（常任代理人　株式会社みずほ銀行決済営業部）",
+          "shares": 1214000,
+          "ratio": 2.89,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "STATE STREET BANK AND TRUST COMPANY 505025\n（常任代理人　株式会社みずほ銀行決済営業部）",
+          "shares": 831000,
+          "ratio": 1.98,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "GOLDMAN SACHS INTERNATIONAL\n（常任代理人　ゴールドマン・サックス証券株式会社）",
+          "shares": 554000,
+          "ratio": 1.32,
+          "category": "foreign",
+          "category_label": "外国機関投資家",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 36.47,
+          "individual": 22.79,
+          "trust": 6.7,
+          "foreign": 6.19
+        },
+        "individual_total": 22.79,
+        "top10_total": 72.15
+      }
+    }
+  ]
+}

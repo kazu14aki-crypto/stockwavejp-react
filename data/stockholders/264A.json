@@ -1,0 +1,220 @@
+{
+  "secCode": "264A",
+  "issuerName": "株式会社Ｓｃｈｏｏ",
+  "updated_at": "2026/12/26 17:20 JST",
+  "latestDate": "2026-12-24",
+  "latest": [
+    {
+      "rank": 1,
+      "name": "SAAFホールディングス株式会社",
+      "shares": 2394000,
+      "ratio": 19.5,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 2,
+      "name": "森 健志郎",
+      "shares": 2380840,
+      "ratio": 19.39,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 3,
+      "name": "IF GROWTH OPPORTUNITY FUND 1 , L.P\n（常任代理人：ＳＭＢＣ日興証券株式会社）",
+      "shares": 852140,
+      "ratio": 6.94,
+      "category": "securities",
+      "category_label": "証券会社",
+      "is_founder_family": false
+    },
+    {
+      "rank": 4,
+      "name": "BIG２号投資事業有限責任組合",
+      "shares": 726350,
+      "ratio": 5.92,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 5,
+      "name": "あおぞらHYBRID2号投資事業有限責任組合",
+      "shares": 479640,
+      "ratio": 3.91,
+      "category": "other",
+      "category_label": "その他",
+      "is_founder_family": false
+    },
+    {
+      "rank": 6,
+      "name": "株式会社日本カストディ銀行（信託口）",
+      "shares": 327600,
+      "ratio": 2.67,
+      "category": "trust",
+      "category_label": "信託口（国内機関・年金/投信）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 7,
+      "name": "中西 孝之",
+      "shares": 250000,
+      "ratio": 2.04,
+      "category": "individual",
+      "category_label": "個人（創業者一族の可能性）",
+      "is_founder_family": false
+    },
+    {
+      "rank": 8,
+      "name": "株式会社レギネ",
+      "shares": 160700,
+      "ratio": 1.31,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 9,
+      "name": "中国電力株式会社",
+      "shares": 126900,
+      "ratio": 1.03,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    },
+    {
+      "rank": 10,
+      "name": "三喜商事株式会社",
+      "shares": 126900,
+      "ratio": 1.03,
+      "category": "corporate",
+      "category_label": "事業法人",
+      "is_founder_family": false
+    }
+  ],
+  "latestSummary": {
+    "by_category": {
+      "corporate": 22.87,
+      "individual": 21.43,
+      "securities": 6.94,
+      "other": 9.83,
+      "trust": 2.67
+    },
+    "individual_total": 21.43,
+    "top10_total": 63.74
+  },
+  "history": [
+    {
+      "submitDate": "2026-12-24",
+      "docType": "120",
+      "docTypeName": "有価証券報告書－第15期(2025/10/01－2026/09/30)",
+      "docID": "S100ZQMU",
+      "shareholders": [
+        {
+          "rank": 1,
+          "name": "SAAFホールディングス株式会社",
+          "shares": 2394000,
+          "ratio": 19.5,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 2,
+          "name": "森 健志郎",
+          "shares": 2380840,
+          "ratio": 19.39,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 3,
+          "name": "IF GROWTH OPPORTUNITY FUND 1 , L.P\n（常任代理人：ＳＭＢＣ日興証券株式会社）",
+          "shares": 852140,
+          "ratio": 6.94,
+          "category": "securities",
+          "category_label": "証券会社",
+          "is_founder_family": false
+        },
+        {
+          "rank": 4,
+          "name": "BIG２号投資事業有限責任組合",
+          "shares": 726350,
+          "ratio": 5.92,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 5,
+          "name": "あおぞらHYBRID2号投資事業有限責任組合",
+          "shares": 479640,
+          "ratio": 3.91,
+          "category": "other",
+          "category_label": "その他",
+          "is_founder_family": false
+        },
+        {
+          "rank": 6,
+          "name": "株式会社日本カストディ銀行（信託口）",
+          "shares": 327600,
+          "ratio": 2.67,
+          "category": "trust",
+          "category_label": "信託口（国内機関・年金/投信）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 7,
+          "name": "中西 孝之",
+          "shares": 250000,
+          "ratio": 2.04,
+          "category": "individual",
+          "category_label": "個人（創業者一族の可能性）",
+          "is_founder_family": false
+        },
+        {
+          "rank": 8,
+          "name": "株式会社レギネ",
+          "shares": 160700,
+          "ratio": 1.31,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 9,
+          "name": "中国電力株式会社",
+          "shares": 126900,
+          "ratio": 1.03,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        },
+        {
+          "rank": 10,
+          "name": "三喜商事株式会社",
+          "shares": 126900,
+          "ratio": 1.03,
+          "category": "corporate",
+          "category_label": "事業法人",
+          "is_founder_family": false
+        }
+      ],
+      "summary": {
+        "by_category": {
+          "corporate": 22.87,
+          "individual": 21.43,
+          "securities": 6.94,
+          "other": 9.83,
+          "trust": 2.67
+        },
+        "individual_total": 21.43,
+        "top10_total": 63.74
+      }
+    }
+  ]
+}
