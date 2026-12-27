@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T08:40:15+09:00",
+  "updated_at": "2026-12-28T08:59:43+09:00",
   "source": "金融庁 EDINETコードリスト",
   "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-  "count": 3754,
+  "count": 3753,
   "stocks": [
     {
       "ticker": "1300.T",
@@ -9113,16 +9113,6 @@
       "name": "株式会社クロス・マーケティンググループ",
       "market": "上場",
       "industry": "情報・通信業",
-      "filer_type": "内国法人・組合",
-      "themes": [],
-      "curated": false
-    },
-    {
-      "ticker": "3676.T",
-      "code": "3676",
-      "name": "株式会社デジタルハーツホールディングス",
-      "market": "上場",
-      "industry": "サービス業",
       "filer_type": "内国法人・組合",
       "themes": [],
       "curated": false
@@ -24570,7 +24560,7 @@
     {
       "ticker": "6800.T",
       "code": "6800",
-      "name": "株式会社ヨコオ",
+      "name": "パイフォトニクス株式会社",
       "market": "上場",
       "industry": "電気機器",
       "filer_type": "内国法人・組合",
@@ -24920,6 +24910,16 @@
       "curated": false
     },
     {
+      "ticker": "6860.T",
+      "code": "6860",
+      "name": "株式会社IGホールディングス",
+      "market": "上場",
+      "industry": "卸売業",
+      "filer_type": "内国法人・組合",
+      "themes": [],
+      "curated": false
+    },
+    {
       "ticker": "6861.T",
       "code": "6861",
       "name": "キーエンス",
@@ -25001,9 +25001,9 @@
     {
       "ticker": "6870.T",
       "code": "6870",
-      "name": "日本フェンオール株式会社",
+      "name": "株式会社コスモルート",
       "market": "上場",
-      "industry": "電気機器",
+      "industry": "情報・通信業",
       "filer_type": "内国法人・組合",
       "themes": [],
       "curated": false
@@ -26394,9 +26394,9 @@
     {
       "ticker": "7110.T",
       "code": "7110",
-      "name": "株式会社クラシコム",
+      "name": "ユニテックフーズ株式会社",
       "market": "上場",
-      "industry": "小売業",
+      "industry": "食料品",
       "filer_type": "内国法人・組合",
       "themes": [],
       "curated": false
@@ -35384,16 +35384,6 @@
       "ticker": "9245.T",
       "code": "9245",
       "name": "株式会社リベロ",
-      "market": "上場",
-      "industry": "サービス業",
-      "filer_type": "内国法人・組合",
-      "themes": [],
-      "curated": false
-    },
-    {
-      "ticker": "9246.T",
-      "code": "9246",
-      "name": "株式会社プロジェクトホールディングス",
       "market": "上場",
       "industry": "サービス業",
       "filer_type": "内国法人・組合",
