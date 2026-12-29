@@ -1,7 +1,61 @@
 {
-  "updated_at": "2026/12/26",
-  "count": 2329,
+  "updated_at": "2026/12/29",
+  "count": 2334,
   "items": [
+    {
+      "secCode": "2667",
+      "issuerName": "株式会社イメージワン",
+      "latestDate": "2026-12-28",
+      "holderCount": 10,
+      "topHolder": "株式会社ＳＢＩ証券",
+      "topHolderCategory": "securities",
+      "individualTotal": 4.2
+    },
+    {
+      "secCode": "3710",
+      "issuerName": "ジョルダン株式会社",
+      "latestDate": "2026-12-28",
+      "holderCount": 10,
+      "topHolder": "佐　藤　俊　和",
+      "topHolderCategory": "individual",
+      "individualTotal": 69.44
+    },
+    {
+      "secCode": "3067",
+      "issuerName": "株式会社東京一番フーズ",
+      "latestDate": "2026-12-28",
+      "holderCount": 10,
+      "topHolder": "株式会社なにわ",
+      "topHolderCategory": "corporate",
+      "individualTotal": 14.92
+    },
+    {
+      "secCode": "6731",
+      "issuerName": "株式会社ピクセラ",
+      "latestDate": "2026-12-28",
+      "holderCount": 10,
+      "topHolder": "楽天証券株式会社",
+      "topHolderCategory": "securities",
+      "individualTotal": 4.76
+    },
+    {
+      "secCode": "4754",
+      "issuerName": "株式会社トスネット",
+      "latestDate": "2026-12-28",
+      "holderCount": 10,
+      "topHolder": "有限会社元気",
+      "topHolderCategory": "corporate",
+      "individualTotal": 3.02
+    },
+    {
+      "secCode": "2388",
+      "issuerName": "株式会社ウェッジホールディングス",
+      "latestDate": "2026-12-28",
+      "holderCount": 10,
+      "topHolder": "SIX SIS LTD.（常任代理人株式会社三菱UFJ銀行）",
+      "topHolderCategory": "financial",
+      "individualTotal": 3.49
+    },
     {
       "secCode": "335A",
       "issuerName": "株式会社ミライロ",
@@ -1378,15 +1432,6 @@
       "topHolder": "株式会社麻生",
       "topHolderCategory": "corporate",
       "individualTotal": 0
-    },
-    {
-      "secCode": "4754",
-      "issuerName": "株式会社トスネット",
-      "latestDate": "2026-12-17",
-      "holderCount": 10,
-      "topHolder": "有限会社元気",
-      "topHolderCategory": "corporate",
-      "individualTotal": 3.02
     },
     {
       "secCode": "9823",
